@@ -1,0 +1,32 @@
+{
+  "name": "@brajesh31-dev/yume-library-ui",
+  "version": "0.1.0",
+  "description": "Six original manga library UI components with actual local catalog, bookmark, loan model, typography and export.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "gallery.css",
+    "gallery.js",
+    "README.md",
+    "DESIGN.md",
+    "LICENSE",
+    "art",
+    "shelf-index",
+    "page-marker",
+    "loan-desk",
+    "reading-desk",
+    "bookplate",
+    "reading-notes"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/yume-library-ui.git"
+  },
+  "keywords": [
+    "anime",
+    "manga",
+    "library",
+    "reading",
+    "ui"
+  ]
+}
