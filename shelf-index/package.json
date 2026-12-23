@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/yume-shelf-index",
+  "version": "0.1.0",
+  "description": "Search fictional book titles and authors, filter genres, sort actual page counts and toggle favorites. No real library records.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "shelf-index.css",
+    "shelf-index.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "shelf-index"
+  }
+}
