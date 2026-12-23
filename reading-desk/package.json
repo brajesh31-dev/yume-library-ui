@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/yume-reading-desk",
+  "version": "0.1.0",
+  "description": "Adjust real typography, line spacing, text width, and paper contrast on an original passage; CSS export matches the actual settings.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "reading-desk.css",
+    "reading-desk.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "reading-desk"
+  }
+}
