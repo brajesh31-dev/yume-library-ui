@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/yume-reading-notes",
+  "version": "0.1.0",
+  "description": "Create, edit and search local notes, remove and undo, export actual UTF8 personal reflections. Original fictional examples; data in memory.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "reading-notes.css",
+    "reading-notes.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "reading-notes"
+  }
+}
