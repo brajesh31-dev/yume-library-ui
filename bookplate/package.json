@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/yume-bookplate",
+  "version": "0.1.0",
+  "description": "Personalize an original decorative bookplate with name, emblem, ink and border. Export self-contained SVG, no real credential.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "bookplate.css",
+    "bookplate.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "bookplate"
+  }
+}
