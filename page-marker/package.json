@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/yume-page-marker",
+  "version": "0.1.0",
+  "description": "Track bounded page count and real progress, save and restore a local session mark and export JSON.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "page-marker.css",
+    "page-marker.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "page-marker"
+  }
+}
