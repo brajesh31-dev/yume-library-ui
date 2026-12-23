@@ -1,0 +1,4 @@
+# Yume Library design
+An original quiet library manga with walnut spines, warm parchment, burgundy ribbon accents, soft lavender and moss. Original expressive readers and librarians interact with tangible book-related objects: a searchable shelf, physical page block, loan slips, typeset reading page, decorative bookplate and ruled margin notebook. The gallery is a cloth-bound anthology with companion collection shelf.
+
+Actual local state drives the physical forms. Catalog filters control book spines; page counts move the ribbon and progress; date arithmetic produces model loan slips; real style properties adjust the original reading passage; personalized SVG contains its label and emblem; notebook entries and exported reflections are identical. Keyboard and touch controls, reduced-motion support, no real library records or uploads.
