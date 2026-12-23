@@ -1,0 +1,19 @@
+{
+  "name": "@brajesh31-dev/yume-loan-desk",
+  "version": "0.1.0",
+  "description": "Fictional local checkout, actual UTC calendar day addition, return, undo and JSON export. No real library transaction.",
+  "license": "MIT",
+  "files": [
+    "index.html",
+    "loan-desk.css",
+    "loan-desk.js",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "loan-desk"
+  }
+}
