@@ -1,0 +1,15 @@
+{
+  "component": "jacket-margin-proof",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#width",
+      "value": "20"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Invalid trim"
+  }
+}
