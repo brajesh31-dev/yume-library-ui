@@ -40,7 +40,69 @@ const root = path.resolve(__dirname, '..'),
       });
       await page.goto('http://127.0.0.1:' + server.address().port + '/');
       assert.equal(await page.locator('.card').count(), 6);
-      assert.equal(await page.locator('.collection a').count(), 9);
+      // The static directory has exact demo and source links for verified-live projects.
+      const expectedLibraries = [
+        ['koma-press-ui', 180],
+        ['hushgrid-ui', 8],
+        ['komorebi-field-ui', 12],
+        ['aozora-station-ui', 8],
+        ['hibiki-studio-ui', 8],
+        ['yoru-lantern-ui', 6],
+        ['sora-observatory-ui', 6],
+        ['kintsugi-atelier-ui', 6],
+        ['mori-neko-cafe-ui', 6],
+        ['yume-library-ui', 6],
+        ['apothecary-diaries-fan-ui', 25],
+        ['blue-box-fan-ui', 25],
+        ['ranma-half-fan-ui', 25],
+        ['frieren-fan-ui', 25],
+        ['black-clover-fan-ui', 25],
+        ['dragon-ball-super-fan-ui', 25],
+        ['firefly-wedding-fan-ui', 25],
+        ['ramparts-of-ice-fan-ui', 25],
+        ['magical-girl-raising-project-restart-fan-ui', 25],
+        ['student-council-fan-ui', 25],
+        ['rezero-fan-ui', 25],
+        ['witch-hat-atelier-fan-ui', 25],
+        ['wistoria-fan-ui', 25],
+        ['slime-fan-ui', 25],
+        ['dr-stone-fan-ui', 25],
+        ['love-unseen-fan-ui', 25],
+        ['classroom-of-the-elite-fan-ui', 25],
+        ['agents-of-four-seasons-fan-ui', 25],
+        ['polar-opposites-fan-ui', 25],
+        ['inept-villainess-fan-ui', 25],
+        ['jaadugar-fan-ui', 25],
+        ['akane-banashi-fan-ui', 25],
+        ['ascendance-of-a-bookworm-fan-ui', 25],
+        ['chitose-ramune-fan-ui', 25],
+        ['aoashi-fan-ui', 25],
+        ['one-piece-fan-ui', 25],
+        ['bleach-fan-ui', 25],
+        ['cold-sato-san-fan-ui', 25],
+        ['detective-is-already-dead-fan-ui', 58],
+      ];
+      const collectionItems = page.locator('.collection-list > li');
+      assert.equal(await collectionItems.count(), 39);
+      const actualLibraries = await collectionItems.evaluateAll((items) =>
+        items.map((item) => ({
+          slug: item.dataset.library,
+          controls: Number(item.dataset.controls),
+          demo: item.querySelector('.collection-demo').getAttribute('href'),
+          source: item.querySelector('.collection-source').getAttribute('href')
+        }))
+      );
+      assert.deepEqual(actualLibraries, expectedLibraries.map(([slug, controls]) => ({
+        slug,
+        controls,
+        demo: 'https://brajesh31-dev.github.io/' + slug + '/',
+        source: 'https://github.com/brajesh31-dev/' + slug
+      })));
+      assert.equal(await page.locator('.collection-demo').count(), 39);
+      assert.equal(await page.locator('.collection-source').count(), 39);
+      assert.equal(await page.locator('#collection-count').textContent(), '39 libraries · 1,004 controls');
+      assert.equal(await page.locator('#collection-original li').count(), 10);
+      assert.equal(await page.locator('#collection-trending li').count(), 29);
       assert.equal(
         await page.locator('img').evaluateAll(async (imgs) => {
           imgs.forEach((i) => (i.loading = 'eager'));
@@ -53,6 +115,36 @@ const root = path.resolve(__dirname, '..'),
         await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
         true
       );
+      // Independently filter the collection without changing the six chapter controls.
+      const collectionSearch = page.getByLabel('Find a library');
+      const collectionGroup = page.getByLabel('Collection wave');
+      await collectionGroup.selectOption('original');
+      assert.equal(await page.locator('.collection-list > li:visible').count(), 10);
+      assert.equal(await page.locator('#collection-count').textContent(), '10 libraries · 246 controls');
+      assert.equal(await page.locator('#collection-trending').isVisible(), false);
+      await collectionSearch.fill('courier');
+      assert.equal(await page.locator('.collection-list > li:visible').count(), 1);
+      assert.equal(await page.locator('#collection-count').textContent(), '1 library · 8 controls');
+      assert.equal(await page.locator('.collection-demo:visible').getAttribute('href'), 'https://brajesh31-dev.github.io/hushgrid-ui/');
+      await collectionGroup.selectOption('trending');
+      assert.equal(await page.locator('#collection-empty').isVisible(), true);
+      assert.equal(await page.locator('#collection-count').textContent(), '0 libraries · 0 controls');
+      await collectionSearch.fill('');
+      assert.equal(await page.locator('.collection-list > li:visible').count(), 29);
+      assert.equal(await page.locator('#collection-count').textContent(), '29 libraries · 758 controls');
+      await collectionSearch.fill('Detective');
+      assert.equal(await page.locator('#collection-count').textContent(), '1 library · 58 controls');
+      assert.equal(await page.locator('.collection-source:visible').getAttribute('href'),
+        'https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui');
+      await collectionSearch.fill('Wild Boss');
+      assert.equal(await page.locator('#collection-empty').isVisible(), true);
+      await page.getByRole('button', { name: 'Clear collection filters' }).press('Enter');
+      assert.equal(await collectionSearch.inputValue(), '');
+      assert.equal(await collectionGroup.inputValue(), 'all');
+      assert.equal(await page.locator('#collection-count').textContent(), '39 libraries · 1,004 controls');
+      assert.equal(await page.locator('.collection-list > li:visible').count(), 39);
+      assert.equal(await page.evaluate(() => document.activeElement.id), 'collection-search');
+      assert.equal(await page.locator('.card:visible').count(), 6);
       await page.getByLabel('Find a chapter').fill('typography');
       assert.equal(await page.locator('.card:visible').count(), 1);
       assert.equal(await page.locator('#count').textContent(), '1 chapter found');
