@@ -1,0 +1,15 @@
+{
+  "component": "paper-swatch-index",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#query",
+      "value": "unknown"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "0 SWATCHES"
+  }
+}
