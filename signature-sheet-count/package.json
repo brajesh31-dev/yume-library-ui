@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-signature-sheet-count",
+  "version": "0.1.0",
+  "description": "Calculate whole toy booklet signatures and blank paper slots.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "signature-sheet-count.css",
+    "signature-sheet-count.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "signature-sheet-count"
+  }
+}
