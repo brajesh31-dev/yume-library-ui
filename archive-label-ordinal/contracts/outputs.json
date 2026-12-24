@@ -1,0 +1,34 @@
+{
+  "component": "archive-label-ordinal",
+  "outputs": [
+    {
+      "id": "archive-label-ordinal",
+      "tag": "main",
+      "attributes": {}
+    },
+    {
+      "id": "story-line",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "summary",
+      "tag": "strong",
+      "attributes": {
+        "role": "status"
+      }
+    },
+    {
+      "id": "list",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
