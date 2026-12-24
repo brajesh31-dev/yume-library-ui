@@ -1,0 +1,21 @@
+{
+  "component": "exhibit-emblem-conflict",
+  "title": "Exhibit Emblem Conflict",
+  "description": "Choose first Moon and second Bird, ready Moon/Bird. Select second Moon, duplicate.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#first",
+      "value": "Moon"
+    },
+    {
+      "kind": "value",
+      "selector": "#second",
+      "value": "Bird"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Moon / Bird"
+  }
+}
