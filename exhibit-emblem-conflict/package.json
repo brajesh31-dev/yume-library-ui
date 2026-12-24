@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-exhibit-emblem-conflict",
+  "version": "0.1.0",
+  "description": "Compare two exhibit paper emblem choices and mark duplicate conflict.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "exhibit-emblem-conflict.css",
+    "exhibit-emblem-conflict.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "exhibit-emblem-conflict"
+  }
+}
