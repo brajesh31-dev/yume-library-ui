@@ -1,6 +1,6 @@
 # Exhibit Emblem Conflict: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#result` → **Moon / Bird** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#result` → **Moon / Bird** after the actions below.
 
 1. Value `#first` with value `Moon`.
 2. Value `#second` with value `Bird`.
