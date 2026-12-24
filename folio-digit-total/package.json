@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-folio-digit-total",
+  "version": "0.1.0",
+  "description": "Compute a toy sum of four decorative sample digits.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "folio-digit-total.css",
+    "folio-digit-total.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "folio-digit-total"
+  }
+}
