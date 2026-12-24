@@ -1,0 +1,21 @@
+{
+  "component": "catalog-card-grid",
+  "title": "Catalog Card Grid",
+  "description": "Choose four columns and three rows, twelve cards. Both one yields one.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#cols",
+      "value": "4"
+    },
+    {
+      "kind": "value",
+      "selector": "#rows",
+      "value": "3"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "12 CARDS"
+  }
+}
