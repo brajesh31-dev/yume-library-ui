@@ -1,0 +1,17 @@
+{
+  "slug": "shelf-index",
+  "title": "Shelf Index",
+  "category": "Fictional catalog",
+  "description": "Search invented titles and authors, filter and sort static sample spines.",
+  "package": "@brajesh31-dev/yume-shelf-index",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "shelf-index.css",
+  "script": "shelf-index.js",
+  "art": "assets/shelf-librarian.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
