@@ -1,0 +1,14 @@
+{
+  "component": "archive-caption-notes",
+  "controlDefaults": {
+    "caption": {
+      "maxlength": "40",
+      "value": "Moon paper"
+    },
+    "add": {},
+    "undo": {
+      "disabled": null
+    }
+  },
+  "stateDescription": "Local sample caption records, increasing ID, trimmed text; removed full object pushed history and restored in ID order."
+}
