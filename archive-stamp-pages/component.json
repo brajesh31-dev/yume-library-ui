@@ -1,0 +1,17 @@
+{
+  "slug": "archive-stamp-pages",
+  "title": "Archive Stamp Pages",
+  "category": "Archive / paper",
+  "description": "Decorate eight local paper pages with named motif and undo.",
+  "package": "@brajesh31-dev/yume-archive-stamp-pages",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "archive-stamp-pages.css",
+  "script": "archive-stamp-pages.js",
+  "art": "assets/archive-stamp-pages.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
