@@ -1,0 +1,65 @@
+{
+  "component": "page-marker",
+  "controls": [
+    {
+      "id": "title",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "60",
+        "value": "Lanterns at Dawn"
+      }
+    },
+    {
+      "id": "total",
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "1",
+        "max": "2000",
+        "value": "180"
+      }
+    },
+    {
+      "id": "current",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "180",
+        "value": "48"
+      }
+    },
+    {
+      "id": "next",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Next page"
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Save mark"
+    },
+    {
+      "id": "restore",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Restore saved mark"
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Download mark"
+    }
+  ]
+}
