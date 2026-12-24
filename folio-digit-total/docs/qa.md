@@ -1,6 +1,6 @@
 # Folio Digit Total: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#result` → **11 toy points** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#result` → **11 toy points** after the actions below.
 
 1. Value `#digits` with value `8021`.
 
