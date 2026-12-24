@@ -1,0 +1,17 @@
+{
+  "slug": "emblem-motif-pairs",
+  "title": "Emblem Motif Pairs",
+  "category": "Puzzle / ornament",
+  "description": "Match three pairs of abstract paper motif cards.",
+  "package": "@brajesh31-dev/yume-emblem-motif-pairs",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "emblem-motif-pairs.css",
+  "script": "emblem-motif-pairs.js",
+  "art": "assets/emblem-motif-pairs.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
