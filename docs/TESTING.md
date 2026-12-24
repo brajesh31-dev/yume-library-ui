@@ -71,3 +71,7 @@ Fixed toy plate40×65, width and height orientation swaps when rotated; both inc
 **Accessibility:** Native labeled controls and explicit textual feedback work independently of decorative illustration; keyboard focus and layout need browser verification.
 
 **Boundary:** Fictional local library stationery only; no actual reading history, loan, personal record, protected text or external service. Review [source guide](../archive-label-plate-fit/README.md), [fixture](../archive-label-plate-fit/examples/scenario.json) and [actual selector contract](../archive-label-plate-fit/API.md).
+
+## Edition 1 browser gate
+
+The original six functional browser cases and gallery assertions still execute at 930, 390 and 320 CSS pixels. The approved gallery inventory assertions now describe 25 local chapters and the intended 40-library / 1,054 deployment snapshot. The new browser suite activates native labelled buttons and checkboxes with Space, uses native click, fill and selectOption actions, and evaluates two actual output states for each new model at each of the three widths: 57 responsive cases, 114 state assertions. Each case requires decoded illustrations, no horizontal overflow and no console or failed-response errors. The boundary JSON follows the representative fixture in the same page, and the deterministic VM contract uses the same data. Actual embedding examples are also gated before the artifact and again against the assembled site. The expected source and built checks are not claims of a pass: hosted CI must execute them before Pages may deploy.
