@@ -1,0 +1,15 @@
+{
+  "component": "archive-label-plate-fit",
+  "title": "Archive Label Plate Fit",
+  "description": "Default60×30 does not fit; rotate to30×60 fits. Increase original width70, rotated height70 invalid.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#rotate"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Fits plate"
+  }
+}
