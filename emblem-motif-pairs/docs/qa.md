@@ -1,6 +1,6 @@
 # Emblem Motif Pairs: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#summary` → **1/3 PAIRS** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#summary` → **1/3 PAIRS** after the actions below.
 
 1. Named `Card 1: Hidden`.
 2. Named `Card 4: Hidden`.
