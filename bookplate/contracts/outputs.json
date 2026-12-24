@@ -1,0 +1,64 @@
+{
+  "component": "bookplate",
+  "outputs": [
+    {
+      "id": "press",
+      "tag": "main",
+      "attributes": {}
+    },
+    {
+      "id": "speech",
+      "tag": "figcaption",
+      "attributes": {}
+    },
+    {
+      "id": "card",
+      "tag": "svg",
+      "attributes": {
+        "role": "img"
+      }
+    },
+    {
+      "id": "card-title",
+      "tag": "title",
+      "attributes": {}
+    },
+    {
+      "id": "leaf",
+      "tag": "symbol",
+      "attributes": {}
+    },
+    {
+      "id": "moon",
+      "tag": "symbol",
+      "attributes": {}
+    },
+    {
+      "id": "book",
+      "tag": "symbol",
+      "attributes": {}
+    },
+    {
+      "id": "border",
+      "tag": "rect",
+      "attributes": {}
+    },
+    {
+      "id": "motif-use",
+      "tag": "use",
+      "attributes": {}
+    },
+    {
+      "id": "owner",
+      "tag": "text",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
