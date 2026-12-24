@@ -1,0 +1,34 @@
+{
+  "component": "page-marker",
+  "controlDefaults": {
+    "title": {
+      "maxlength": "60",
+      "value": "Lanterns at Dawn"
+    },
+    "total": {
+      "type": "number",
+      "min": "1",
+      "max": "2000",
+      "value": "180"
+    },
+    "current": {
+      "type": "range",
+      "min": "0",
+      "max": "180",
+      "value": "48"
+    },
+    "next": {
+      "type": "button"
+    },
+    "save": {
+      "type": "button"
+    },
+    "restore": {
+      "type": "button"
+    },
+    "export": {
+      "type": "button"
+    }
+  },
+  "stateDescription": "Current modeled page divided by bounded total produces percentage. Saved snapshot includes fictional title and page, restored by named action. Clamp when total falls below current."
+}
