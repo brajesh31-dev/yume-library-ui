@@ -41,7 +41,26 @@
       'Local reflections',
       'Write, edit, search and export your own reading notes.',
       'margin-writer.webp'
-    ]
+    ],
+    ["jacket-margin-proof", "Jacket Margin Proof", "Print / geometry", "Calculate usable cover rectangle after symmetric paper trim.", "jacket-margin-proof.webp"],
+    ["signature-sheet-count", "Signature Sheet Count", "Print / arithmetic", "Calculate whole toy booklet signatures and blank paper slots.", "signature-sheet-count.webp"],
+    ["paper-swatch-index", "Paper Swatch Index", "Archive / paper", "Filter fixed sample paper swatch labels by shade and literal title.", "paper-swatch-index.webp"],
+    ["archive-stamp-pages", "Archive Stamp Pages", "Archive / paper", "Decorate eight local paper pages with named motif and undo.", "archive-stamp-pages.webp"],
+    ["archive-label-ordinal", "Archive Label Ordinal", "Archive / paper", "Sort a static set of fictional paper labels alphabetically or by ordinal.", "archive-label-ordinal.webp"],
+    ["catalog-card-grid", "Catalog Card Grid", "Print / layout", "Arrange fictional catalog card proof in rectangular grid.", "catalog-card-grid.webp"],
+    ["binding-ribbon-allocation", "Binding Ribbon Allocation", "Print / arithmetic", "Allocate decorative paper ribbon length between two motifs and remainder.", "binding-ribbon-allocation.webp"],
+    ["spine-ink-sample", "Spine Ink Sample", "Print / ornament", "Interpolate three-channel digital spine color between two fixed swatches.", "spine-ink-sample.webp"],
+    ["pagination-proof", "Pagination Proof", "Print / arithmetic", "Display correct start and end page range for a selected mock print section.", "pagination-proof.webp"],
+    ["chapter-caption-sequence", "Chapter Caption Sequence", "Puzzle / ornament", "Reorder three original paper-work captions and check sample sequence.", "chapter-caption-sequence.webp"],
+    ["emblem-motif-pairs", "Emblem Motif Pairs", "Puzzle / ornament", "Match three pairs of abstract paper motif cards.", "emblem-motif-pairs.webp"],
+    ["journal-label-checklist", "Journal Label Checklist", "Archive / paper", "Mark fixed fictional journal design checklist and clear flags.", "journal-label-checklist.webp"],
+    ["repair-paper-stock", "Repair Paper Stock", "Archive / arithmetic", "Compare fictional sheet storage count and spare capacity.", "repair-paper-stock.webp"],
+    ["folio-digit-total", "Folio Digit Total", "Archive / arithmetic", "Compute a toy sum of four decorative sample digits.", "folio-digit-total.webp"],
+    ["archive-strip-remainder", "Archive Strip Remainder", "Print / arithmetic", "Count whole narrow strips from a sample paper sheet and remainder.", "archive-strip-remainder.webp"],
+    ["archive-caption-notes", "Archive Caption Notes", "Archive / paper", "Add, remove and restore purely fictional decorative paper captions.", "archive-caption-notes.webp"],
+    ["exhibit-emblem-conflict", "Exhibit Emblem Conflict", "Archive / paper", "Compare two exhibit paper emblem choices and mark duplicate conflict.", "exhibit-emblem-conflict.webp"],
+    ["paper-ribbon-comparison", "Paper Ribbon Comparison", "Print / geometry", "Compare two decorative paper ribbon lengths and signed difference.", "paper-ribbon-comparison.webp"],
+    ["archive-label-plate-fit", "Archive Label Plate Fit", "Print / geometry", "Check whether sample paper label fits a plate with optional rotation.", "archive-label-plate-fit.webp"]
   ];
   const q = (s) => document.querySelector(s),
     iframe = q('#demo'),
