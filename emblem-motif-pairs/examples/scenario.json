@@ -1,0 +1,19 @@
+{
+  "component": "emblem-motif-pairs",
+  "title": "Emblem Motif Pairs",
+  "description": "Open Card1 and Card4 to match Leaf; one pair. Reset zero.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Card 1: Hidden"
+    },
+    {
+      "kind": "named",
+      "selector": "Card 4: Hidden"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/3 PAIRS"
+  }
+}
