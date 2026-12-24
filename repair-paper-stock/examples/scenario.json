@@ -1,0 +1,21 @@
+{
+  "component": "repair-paper-stock",
+  "title": "Repair Paper Stock",
+  "description": "Set slots18 sheets10, eight spare. Sheets25, seven over.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#slots",
+      "value": "18"
+    },
+    {
+      "kind": "value",
+      "selector": "#sheets",
+      "value": "10"
+    }
+  ],
+  "expected": {
+    "selector": "#remain",
+    "text": "8 spare slots"
+  }
+}
