@@ -1,0 +1,3 @@
+'use strict';
+const assert=require('node:assert/strict');
+module.exports={name:"page-marker",run:async(page,base)=>{await page.goto(base+'/page-marker/examples/index.html');await page.locator('#run').waitFor();await page.waitForFunction(()=>!document.querySelector('#run').disabled);await page.locator('#run').click();await page.waitForFunction(()=>document.querySelector('#result').dataset.pass!==undefined);assert.equal(await page.locator('#result').getAttribute('data-pass'),'true');assert.equal(await page.locator('#result').textContent(),"PASS: 25.0% READ");assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)}};
