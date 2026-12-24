@@ -1,0 +1,21 @@
+{
+  "component": "paper-swatch-index",
+  "title": "Paper Swatch Index",
+  "description": "Choose Blue and search River, one matching swatch. Unknown query gives zero.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#shade",
+      "value": "Blue"
+    },
+    {
+      "kind": "value",
+      "selector": "#query",
+      "value": "River"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 SWATCHES"
+  }
+}
