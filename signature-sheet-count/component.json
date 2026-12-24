@@ -1,0 +1,17 @@
+{
+  "slug": "signature-sheet-count",
+  "title": "Signature Sheet Count",
+  "category": "Print / arithmetic",
+  "description": "Calculate whole toy booklet signatures and blank paper slots.",
+  "package": "@brajesh31-dev/yume-signature-sheet-count",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "signature-sheet-count.css",
+  "script": "signature-sheet-count.js",
+  "art": "assets/signature-sheet-count.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
