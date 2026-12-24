@@ -1,0 +1,26 @@
+{
+  "component": "pagination-proof",
+  "title": "Pagination Proof",
+  "description": "Choose total21, per8, group3: 17–21. Group4 reports no such group.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#total",
+      "value": "21"
+    },
+    {
+      "kind": "value",
+      "selector": "#per",
+      "value": "8"
+    },
+    {
+      "kind": "value",
+      "selector": "#group",
+      "value": "3"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "17–21"
+  }
+}
