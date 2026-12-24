@@ -1,11 +1,52 @@
 # Archive Label Ordinal
 
+![Original original Archive Label Ordinal illustration](assets/archive-label-ordinal.webp)
+
 Sort a static set of fictional paper labels alphabetically or by ordinal.
+
+- [Usage](docs/usage.md) · [State](docs/state.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md)
+- [API](API.md) · [Design](docs/design.md) · [QA](docs/qa.md) · [Troubleshooting](docs/troubleshooting.md)
+- [Executable embedding example](examples/index.html) · [Fixture](examples/scenario.json)
+
+## Actual local model
 
 Sort copied array by title or integer ordinal. Original source array remains stable.
 
+## Worked practice
+
 Select ordinal; Leaf slip / 1 first. Title order first Aurora card / 8.
 
-Native labeled controls and explicit textual feedback work independently of decorative illustration; keyboard focus and layout need browser verification. Fictional local library stationery only; no actual reading history, loan, personal record, protected text or external service.
+The independently executable example applies this sample from a fresh document:
 
-Original generated illustration and original local software. Open index.html. No audio or external services.
+1. Value `#sort` with value `number`.
+
+Expected output: **Leaf slip / 1** from `#list .card`. Read the text summary and inspect the visible model before repeating. Do not interpret a failed selector or stale value as proof of functionality. Reload the page to restore baseline. The original six components and their existing tests remain byte-identical; only the collection inventory has expanded. Old gallery count assertions still require separate review; new fixtures augment, not replace, original tests.
+
+## Accessibility and boundary
+
+Native labeled controls and explicit textual feedback work independently of decorative illustration; keyboard focus and layout need browser verification.
+
+Fictional local library stationery only; no actual reading history, loan, personal record, protected text or external service. No accounts, network API, production integration or sensitive input. The original generated illustrative scene does not convey actual controls, real measurements or authority. Never rely on decorative cues for validation.
+
+## Integration
+
+Serve the entire edition using a local HTTP server:
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+Open `archive-label-ordinal/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+
+```sh
+npm pack ./archive-label-ordinal --offline --ignore-scripts --pack-destination .
+npm install --offline ./brajesh31-dev-yume-archive-label-ordinal-0.1.0.tgz --ignore-scripts
+```
+
+Package and registry verification are pending and were deliberately not run in this source-only candidate. After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+
+```sh
+npm install @brajesh31-dev/yume-archive-label-ordinal@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original illustrated WebP, while the software license exclusion remains.
