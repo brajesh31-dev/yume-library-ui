@@ -1,0 +1,28 @@
+name: Premium source-only contracts
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: yume-source-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Native model and source contracts, frozen live directory
+        run: |
+          node tools/verify-premium-contracts.cjs
+          node tools/verify-doc-links.cjs
+          node tools/verify-security.cjs
+          node tools/verify-new-models.cjs
+          node tools/verify-fixture-inputs.cjs
+          node tools/verify-directory-snapshot.cjs
+          node tools/build-pages.cjs _site
