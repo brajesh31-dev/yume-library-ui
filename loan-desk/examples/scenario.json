@@ -1,0 +1,25 @@
+{
+  "component": "loan-desk",
+  "title": "Loan Slip",
+  "description": "Use imaginary date 2028-02-25 and seven days, create model loan; one of four loan records. Return and undo.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#date",
+      "value": "2028-02-25"
+    },
+    {
+      "kind": "value",
+      "selector": "#days",
+      "value": "7"
+    },
+    {
+      "kind": "named",
+      "selector": "Create model loan"
+    }
+  ],
+  "expected": {
+    "selector": "#count",
+    "text": "1 / 4 LOANS"
+  }
+}
