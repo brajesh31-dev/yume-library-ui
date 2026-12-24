@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-emblem-motif-pairs",
+  "version": "0.1.0",
+  "description": "Match three pairs of abstract paper motif cards.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "emblem-motif-pairs.css",
+    "emblem-motif-pairs.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "emblem-motif-pairs"
+  }
+}
