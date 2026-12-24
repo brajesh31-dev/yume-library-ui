@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-archive-stamp-pages",
+  "version": "0.1.0",
+  "description": "Decorate eight local paper pages with named motif and undo.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "archive-stamp-pages.css",
+    "archive-stamp-pages.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "archive-stamp-pages"
+  }
+}
