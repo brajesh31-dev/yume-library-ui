@@ -1,0 +1,4 @@
+(()=>{
+const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)],txt=(s,v)=>q(s).textContent=v,summary=s=>txt('#summary',s),say=s=>txt('#story-line','“'+s+'”'),status=s=>txt('#status',s);function el(t,s='',c=''){const e=document.createElement(t);e.textContent=s;if(c)e.className=c;return e}function btn(s,fn){const b=el('button',s);b.type='button';b.onclick=fn;return b}
+const a=['Cover label','Margin proof','Ink swatch','Ribbon sample','Title card'];function update(){summary(qa('input').filter(x=>x.checked).length+'/5 READY');say('A paper design checklist.')}q('#tasks').replaceChildren(...a.map(n=>{let l=el('label','','check'),b=el('input');b.type='checkbox';b.setAttribute('aria-label',n);b.onchange=update;l.append(b,el('span',n));return l}));q('#clear').onclick=()=>{qa('input').forEach(x=>x.checked=false);update()};update();
+})();
