@@ -1,0 +1,35 @@
+{
+  "component": "pagination-proof",
+  "controls": [
+    {
+      "id": "total",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "80",
+        "value": "42"
+      }
+    },
+    {
+      "id": "per",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "2",
+        "max": "12",
+        "value": "8"
+      }
+    },
+    {
+      "id": "group",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1",
+        "max": "20",
+        "value": "1"
+      }
+    }
+  ]
+}
