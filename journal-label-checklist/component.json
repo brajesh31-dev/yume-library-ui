@@ -1,0 +1,17 @@
+{
+  "slug": "journal-label-checklist",
+  "title": "Journal Label Checklist",
+  "category": "Archive / paper",
+  "description": "Mark fixed fictional journal design checklist and clear flags.",
+  "package": "@brajesh31-dev/yume-journal-label-checklist",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "journal-label-checklist.css",
+  "script": "journal-label-checklist.js",
+  "art": "assets/journal-label-checklist.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
