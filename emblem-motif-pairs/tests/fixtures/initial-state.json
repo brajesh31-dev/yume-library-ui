@@ -1,0 +1,7 @@
+{
+  "component": "emblem-motif-pairs",
+  "controlDefaults": {
+    "reset": {}
+  },
+  "stateDescription": "Fixed six motif cards; first and second reveal, mismatch clears when next action, matched set persists, reset restores all."
+}
