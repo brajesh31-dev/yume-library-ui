@@ -1,6 +1,6 @@
 # Archive Stamp Pages: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#summary` → **1/8 MARKED** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#summary` → **1/8 MARKED** after the actions below.
 
 1. Named `Page 1: Empty`.
 2. Value `#motif` with value `Moon`.
