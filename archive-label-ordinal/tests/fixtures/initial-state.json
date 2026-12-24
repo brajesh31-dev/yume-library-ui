@@ -1,0 +1,7 @@
+{
+  "component": "archive-label-ordinal",
+  "controlDefaults": {
+    "sort": {}
+  },
+  "stateDescription": "Sort copied array by title or integer ordinal. Original source array remains stable."
+}
