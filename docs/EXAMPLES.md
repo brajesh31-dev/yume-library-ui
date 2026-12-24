@@ -1,6 +1,6 @@
 # Executable local fixture examples
 
-Use a loopback HTTP server from repository root. Examples load actual standalone iframes, fetch local scenario JSON and dispatch native input/change or click actions. Start fresh and compare exact output. The existing browser test suite remains unchanged; the independent example suite tests its own actual behavior. Do not report pass without browser execution.
+Use a loopback HTTP server from repository root. Examples load actual standalone iframes, fetch local scenario JSON and dispatch native input/change or click actions. Start fresh and compare exact output. The original six functional suites remain unchanged; the gallery count data is corrected under approval, and the independent example suite tests its own actual behavior. Do not report pass without browser execution.
 
 ## Shelf Index
 
