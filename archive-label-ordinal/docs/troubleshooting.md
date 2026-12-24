@@ -1,0 +1,11 @@
+# Archive Label Ordinal: reproducible troubleshooting
+
+**Unexpected output:** begin with a fresh standalone page, not an existing gallery iframe. Practice: Select ordinal; Leaf slip / 1 first. Title order first Aurora card / 8.
+
+The expected independent fixture result is Leaf slip / 1; inspect `#list .card` after native events. Model: Sort copied array by title or integer ordinal. Original source array remains stable.
+
+**Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
+
+**Visual issue:** verify decode of the component WebP or neutral SVG replacement and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. Native labeled controls and explicit textual feedback work independently of decorative illustration; keyboard focus and layout need browser verification.
+
+**Local export limit:** Fictional local library stationery only; no actual reading history, loan, personal record, protected text or external service. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
