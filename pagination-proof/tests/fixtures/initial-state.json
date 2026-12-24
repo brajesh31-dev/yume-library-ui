@@ -1,0 +1,24 @@
+{
+  "component": "pagination-proof",
+  "controlDefaults": {
+    "total": {
+      "type": "range",
+      "min": "1",
+      "max": "80",
+      "value": "42"
+    },
+    "per": {
+      "type": "range",
+      "min": "2",
+      "max": "12",
+      "value": "8"
+    },
+    "group": {
+      "type": "range",
+      "min": "1",
+      "max": "20",
+      "value": "1"
+    }
+  },
+  "stateDescription": "One-indexed group start=(i−1)p+1, end limited to total; group beyond available pages invalid."
+}
