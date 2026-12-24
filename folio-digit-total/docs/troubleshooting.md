@@ -1,0 +1,11 @@
+# Folio Digit Total: reproducible troubleshooting
+
+**Unexpected output:** begin with a fresh standalone page, not an existing gallery iframe. Practice: Enter 8021: eleven toy points. Three digits gives invalid sample.
+
+The expected independent fixture result is 11 toy points; inspect `#result` after native events. Model: Validate exactly four ASCII digits then add values; leading zero retained input. No credential, ISBN or authenticity check.
+
+**Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
+
+**Visual issue:** verify decode of the component WebP or neutral SVG replacement and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. Native labeled controls and explicit textual feedback work independently of decorative illustration; keyboard focus and layout need browser verification.
+
+**Local export limit:** Fictional local library stationery only; no actual reading history, loan, personal record, protected text or external service. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
