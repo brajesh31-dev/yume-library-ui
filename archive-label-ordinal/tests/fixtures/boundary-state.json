@@ -1,0 +1,15 @@
+{
+  "component": "archive-label-ordinal",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#sort",
+      "value": "title"
+    }
+  ],
+  "expected": {
+    "selector": "#list .card",
+    "text": "Aurora card / 8"
+  }
+}
