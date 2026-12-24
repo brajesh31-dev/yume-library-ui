@@ -1,0 +1,18 @@
+{
+  "component": "shelf-index",
+  "controlDefaults": {
+    "search": {
+      "type": "search",
+      "placeholder": "Moon, Aria…"
+    },
+    "genre": {},
+    "sort": {},
+    "favorites": {
+      "type": "checkbox"
+    },
+    "clear": {
+      "type": "button"
+    }
+  },
+  "stateDescription": "Fixed invented book array filtered by literal case-insensitive search and exact genre; sort changes order without mutating source. Favorite flags stay local and reset restores filters."
+}
