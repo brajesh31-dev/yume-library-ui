@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-archive-label-ordinal",
+  "version": "0.1.0",
+  "description": "Sort a static set of fictional paper labels alphabetically or by ordinal.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "archive-label-ordinal.css",
+    "archive-label-ordinal.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "archive-label-ordinal"
+  }
+}
