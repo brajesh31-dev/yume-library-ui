@@ -1,0 +1,31 @@
+{
+  "component": "archive-label-plate-fit",
+  "controls": [
+    {
+      "id": "width",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "10",
+        "max": "70",
+        "value": "60"
+      }
+    },
+    {
+      "id": "height",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "10",
+        "max": "70",
+        "value": "30"
+      }
+    },
+    {
+      "id": "rotate",
+      "tag": "button",
+      "attributes": {},
+      "label": "Rotate label"
+    }
+  ]
+}
