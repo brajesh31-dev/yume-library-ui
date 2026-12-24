@@ -1,6 +1,6 @@
 # Signature Sheet Count: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#result` → **3 signatures / 3 blanks** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#result` → **3 signatures / 3 blanks** after the actions below.
 
 1. Value `#pages` with value `21`.
 2. Value `#per` with value `8`.
