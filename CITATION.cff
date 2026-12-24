@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you reference the original software, cite the exact revision."
+title: "Yume Library UI — Walnut Paper Anthology"
+type: software
+authors:
+  - name: Tech Dev Club
+version: 0.1.0
+repository-code: "https://github.com/brajesh31-dev/yume-library-ui"
+url: "https://brajesh31-dev.github.io/yume-library-ui/"
+license: MIT
+abstract: "Unofficial local software. MIT excludes underlying anime property and fan illustrations."
