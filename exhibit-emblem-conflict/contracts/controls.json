@@ -1,0 +1,49 @@
+{
+  "component": "exhibit-emblem-conflict",
+  "controls": [
+    {
+      "id": "first",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Leaf",
+          "label": "Leaf",
+          "selected": false
+        },
+        {
+          "value": "Moon",
+          "label": "Moon",
+          "selected": false
+        },
+        {
+          "value": "Bird",
+          "label": "Bird",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "Moon",
+          "label": "Moon",
+          "selected": false
+        },
+        {
+          "value": "Leaf",
+          "label": "Leaf",
+          "selected": false
+        },
+        {
+          "value": "Bird",
+          "label": "Bird",
+          "selected": false
+        }
+      ]
+    }
+  ]
+}
