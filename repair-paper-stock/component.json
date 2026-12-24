@@ -1,0 +1,17 @@
+{
+  "slug": "repair-paper-stock",
+  "title": "Repair Paper Stock",
+  "category": "Archive / arithmetic",
+  "description": "Compare fictional sheet storage count and spare capacity.",
+  "package": "@brajesh31-dev/yume-repair-paper-stock",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "repair-paper-stock.css",
+  "script": "repair-paper-stock.js",
+  "art": "assets/repair-paper-stock.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
