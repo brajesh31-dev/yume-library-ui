@@ -1,0 +1,16 @@
+{
+  "component": "spine-ink-sample",
+  "title": "Spine Ink Sample",
+  "description": "At 50%, RGB110,91,88; quarter RGB75,72,82. Endpoints exact.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#mix",
+      "value": "25"
+    }
+  ],
+  "expected": {
+    "selector": "#rgb",
+    "text": "RGB 75, 72, 82"
+  }
+}
