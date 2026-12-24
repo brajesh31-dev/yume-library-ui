@@ -1,0 +1,19 @@
+{
+  "component": "archive-label-plate-fit",
+  "controlDefaults": {
+    "width": {
+      "type": "range",
+      "min": "10",
+      "max": "70",
+      "value": "60"
+    },
+    "height": {
+      "type": "range",
+      "min": "10",
+      "max": "70",
+      "value": "30"
+    },
+    "rotate": {}
+  },
+  "stateDescription": "Fixed toy plate40×65, width and height orientation swaps when rotated; both inclusive limits required."
+}
