@@ -1,6 +1,6 @@
 # Archive Strip Remainder: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#result` → **6 strips / 11 mm left** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#result` → **6 strips / 11 mm left** after the actions below.
 
 1. Value `#sheet` with value `83`.
 2. Value `#strip` with value `12`.
