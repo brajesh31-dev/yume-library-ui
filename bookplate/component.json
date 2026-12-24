@@ -1,0 +1,17 @@
+{
+  "slug": "bookplate",
+  "title": "Bookplate Press",
+  "category": "Vector bookplate",
+  "description": "Personalize an original decorative local emblem.",
+  "package": "@brajesh31-dev/yume-bookplate",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "bookplate.css",
+  "script": "bookplate.js",
+  "art": "assets/bookplate-artist.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
