@@ -1,0 +1,17 @@
+{
+  "slug": "page-marker",
+  "title": "Ribbon Mark",
+  "category": "Reading progress",
+  "description": "Change model page counts and save/restore fictional sample marker.",
+  "package": "@brajesh31-dev/yume-page-marker",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "page-marker.css",
+  "script": "page-marker.js",
+  "art": "assets/window-reader.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
