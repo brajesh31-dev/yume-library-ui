@@ -1,0 +1,34 @@
+{
+  "component": "spine-ink-sample",
+  "outputs": [
+    {
+      "id": "spine-ink-sample",
+      "tag": "main",
+      "attributes": {}
+    },
+    {
+      "id": "story-line",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "summary",
+      "tag": "strong",
+      "attributes": {
+        "role": "status"
+      }
+    },
+    {
+      "id": "rgb",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
