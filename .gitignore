@@ -1,0 +1,11 @@
+node_modules/
+.test-browsers/
+.tmp-npm-cache/
+*.tgz
+dist/
+_site/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
