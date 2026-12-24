@@ -1,0 +1,17 @@
+{
+  "slug": "jacket-margin-proof",
+  "title": "Jacket Margin Proof",
+  "category": "Print / geometry",
+  "description": "Calculate usable cover rectangle after symmetric paper trim.",
+  "package": "@brajesh31-dev/yume-jacket-margin-proof",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "jacket-margin-proof.css",
+  "script": "jacket-margin-proof.js",
+  "art": "assets/jacket-margin-proof.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
