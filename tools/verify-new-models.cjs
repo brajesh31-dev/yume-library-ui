@@ -41,33 +41,13 @@ function fresh(c){
  }
  return {query,action,fixture:read(c.exampleScenario)};
 }
-const C=id=>({kind:'click',selector:'#'+id}),V=(id,value)=>({kind:'value',selector:'#'+id,value}),N=name=>({kind:'named',selector:name});
-const extra={
-'jacket-margin-proof':{ops:[V('width','20')],target:'#result',text:'Invalid trim'},
-'signature-sheet-count':{ops:[V('pages','16')],target:'#result',text:'2 signatures / 0 blanks'},
-'paper-swatch-index':{ops:[V('query','unknown')],target:'#summary',text:'0 SWATCHES'},
-'archive-stamp-pages':{ops:[C('undo')],target:'#summary',text:'0/8 MARKED'},
-'archive-label-ordinal':{ops:[V('sort','title')],target:'#list .card',text:'Aurora card / 8'},
-'catalog-card-grid':{ops:[V('cols','1'),V('rows','1')],target:'#summary',text:'1 CARDS'},
-'binding-ribbon-allocation':{ops:[V('rose','30'),V('blue','30')],target:'#left',text:'Over 30 cm'},
-'spine-ink-sample':{ops:[V('mix','100')],target:'#rgb',text:'RGB 180, 130, 100'},
-'pagination-proof':{ops:[V('group','4')],target:'#result',text:'No such group'},
-'chapter-caption-sequence':{ops:[C('reset'),C('check')],target:'#summary',text:'TRY AGAIN'},
-'emblem-motif-pairs':{ops:[C('reset')],target:'#summary',text:'0/3 PAIRS'},
-'journal-label-checklist':{ops:[C('clear')],target:'#summary',text:'0/5 READY'},
-'repair-paper-stock':{ops:[V('sheets','25')],target:'#remain',text:'7 sheets over'},
-'folio-digit-total':{ops:[V('digits','123')],target:'#result',text:'Invalid sample'},
-'archive-strip-remainder':{ops:[V('sheet','60')],target:'#result',text:'5 strips / 0 mm left'},
-'archive-caption-notes':{ops:[N('Remove 2'),V('caption',''),C('add')],target:'#summary',text:'1 CAPTIONS'},
-'exhibit-emblem-conflict':{ops:[V('second','Moon')],target:'#result',text:'Duplicate emblem'},
-'paper-ribbon-comparison':{ops:[V('b','50')],target:'#result',text:'Equal lengths'},
-'archive-label-plate-fit':{ops:[V('width','70')],target:'#result',text:'Does not fit'}
-};
+
 let n=0;for(const c of catalog.components.filter(c=>newSlugs.has(c.slug))){
  const h=fresh(c);for(const a of h.fixture.actions)h.action(a);
  assert.equal(h.query(h.fixture.expected.selector)?.textContent.trim(),h.fixture.expected.text,c.slug+' fixture');
- for(const a of extra[c.slug].ops)h.action(a);
- assert.equal(h.query(extra[c.slug].target)?.textContent.trim(),extra[c.slug].text,c.slug+' boundary');
+ const boundary=require('../'+c.slug+'/tests/fixtures/boundary-state.json');assert.equal(boundary.component,c.slug);
+ for(const a of boundary.actions)h.action(a);
+ assert.equal(h.query(boundary.expected.selector)?.textContent.trim(),boundary.expected.text,c.slug+' boundary');
  n++;console.log(c.slug+' fixture and boundary model assertions passed (VM stub, not browser)');
 }
 assert.equal(n,19);console.log('19 new model fixtures + 19 boundary assertions passed without browser/audio/network.');
