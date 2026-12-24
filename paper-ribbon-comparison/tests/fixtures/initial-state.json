@@ -1,0 +1,18 @@
+{
+  "component": "paper-ribbon-comparison",
+  "controlDefaults": {
+    "a": {
+      "type": "range",
+      "min": "10",
+      "max": "100",
+      "value": "60"
+    },
+    "b": {
+      "type": "range",
+      "min": "10",
+      "max": "100",
+      "value": "45"
+    }
+  },
+  "stateDescription": "Signed difference identifies longer ribbon; zero yields equal; absolute value displays magnitude."
+}
