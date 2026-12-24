@@ -39,7 +39,7 @@ const root = path.resolve(__dirname, '..'),
         if (r.status() >= 400) errors.push(r.status() + ' ' + r.url());
       });
       await page.goto('http://127.0.0.1:' + server.address().port + '/');
-      assert.equal(await page.locator('.card').count(), 6);
+      assert.equal(await page.locator('.card').count(), 25);
       // The static directory has exact demo and source links for verified-live projects.
       const expectedLibraries = [
         ['koma-press-ui', 180],
@@ -51,7 +51,7 @@ const root = path.resolve(__dirname, '..'),
         ['sora-observatory-ui', 6],
         ['kintsugi-atelier-ui', 6],
         ['mori-neko-cafe-ui', 6],
-        ['yume-library-ui', 6],
+        ['yume-library-ui', 25],
         ['apothecary-diaries-fan-ui', 25],
         ['blue-box-fan-ui', 25],
         ['ranma-half-fan-ui', 25],
@@ -101,7 +101,7 @@ const root = path.resolve(__dirname, '..'),
       })));
       assert.equal(await page.locator('.collection-demo').count(), 40);
       assert.equal(await page.locator('.collection-source').count(), 40);
-      assert.equal(await page.locator('#collection-count').textContent(), '40 libraries · 1,035 controls');
+      assert.equal(await page.locator('#collection-count').textContent(), '40 libraries · 1,054 controls');
       assert.equal(await page.locator('#collection-original li').count(), 10);
       assert.equal(await page.locator('#collection-trending li').count(), 30);
       assert.equal(
@@ -116,12 +116,12 @@ const root = path.resolve(__dirname, '..'),
         await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
         true
       );
-      // Independently filter the collection without changing the six chapter controls.
+      // Independently filter the collection without changing the chapter controls.
       const collectionSearch = page.getByLabel('Find a library');
       const collectionGroup = page.getByLabel('Collection wave');
       await collectionGroup.selectOption('original');
       assert.equal(await page.locator('.collection-list > li:visible').count(), 10);
-      assert.equal(await page.locator('#collection-count').textContent(), '10 libraries · 246 controls');
+      assert.equal(await page.locator('#collection-count').textContent(), '10 libraries · 265 controls');
       assert.equal(await page.locator('#collection-trending').isVisible(), false);
       await collectionSearch.fill('courier');
       assert.equal(await page.locator('.collection-list > li:visible').count(), 1);
@@ -148,10 +148,10 @@ const root = path.resolve(__dirname, '..'),
       await page.getByRole('button', { name: 'Clear collection filters' }).press('Enter');
       assert.equal(await collectionSearch.inputValue(), '');
       assert.equal(await collectionGroup.inputValue(), 'all');
-      assert.equal(await page.locator('#collection-count').textContent(), '40 libraries · 1,035 controls');
+      assert.equal(await page.locator('#collection-count').textContent(), '40 libraries · 1,054 controls');
       assert.equal(await page.locator('.collection-list > li:visible').count(), 40);
       assert.equal(await page.evaluate(() => document.activeElement.id), 'collection-search');
-      assert.equal(await page.locator('.card:visible').count(), 6);
+      assert.equal(await page.locator('.card:visible').count(), 25);
       await page.getByLabel('Find a chapter').fill('typography');
       assert.equal(await page.locator('.card:visible').count(), 1);
       assert.equal(await page.locator('#count').textContent(), '1 chapter found');
@@ -162,7 +162,7 @@ const root = path.resolve(__dirname, '..'),
       await page.getByLabel('Find a chapter').fill('nonexistent');
       assert.equal(await page.locator('.card:visible').count(), 0);
       await page.getByLabel('Find a chapter').fill('');
-      assert.equal(await page.locator('.card:visible').count(), 6);
+      assert.equal(await page.locator('.card:visible').count(), 25);
       await page.getByRole('button', { name: 'Try Shelf Index' }).click();
       await page.frameLocator('#demo').locator('#books').waitFor();
       await page.frameLocator('#demo').locator('#search').fill('Aria Moss');
