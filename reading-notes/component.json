@@ -1,0 +1,17 @@
+{
+  "slug": "reading-notes",
+  "title": "Margin Notes",
+  "category": "Local reflections",
+  "description": "Write, edit, search and export fictional sample notes.",
+  "package": "@brajesh31-dev/yume-reading-notes",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "reading-notes.css",
+  "script": "reading-notes.js",
+  "art": "assets/margin-writer.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
