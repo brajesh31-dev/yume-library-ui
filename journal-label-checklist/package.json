@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-journal-label-checklist",
+  "version": "0.1.0",
+  "description": "Mark fixed fictional journal design checklist and clear flags.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "journal-label-checklist.css",
+    "journal-label-checklist.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "journal-label-checklist"
+  }
+}
