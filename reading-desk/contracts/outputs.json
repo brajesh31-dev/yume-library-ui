@@ -1,0 +1,52 @@
+{
+  "component": "reading-desk",
+  "outputs": [
+    {
+      "id": "desk",
+      "tag": "main",
+      "attributes": {}
+    },
+    {
+      "id": "speech",
+      "tag": "figcaption",
+      "attributes": {}
+    },
+    {
+      "id": "theme-label",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "sheet",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "text",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "size-out",
+      "tag": "output",
+      "attributes": {}
+    },
+    {
+      "id": "line-out",
+      "tag": "output",
+      "attributes": {}
+    },
+    {
+      "id": "width-out",
+      "tag": "output",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
