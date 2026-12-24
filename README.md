@@ -17,4 +17,10 @@ Each standalone has independent HTML, CSS, JavaScript, an original WebP, README,
 
 Serve the root with a local static server. Use `npm pack .` or `npm pack ./shelf-index` for local archives. The GitHub Pages workflow gates deployment on browser and clean offline installation tests. No package registry publication.
 
-The live anthology also links to the nine companion collections, making all ten available from the final library.
+## Collection directory
+
+[Open the illustrated collection index](https://brajesh31-dev.github.io/yume-library-ui/#collection-title). This is a verified-live snapshot of 39 repositories and 1,004 working controls: 10 original manga libraries (246 controls) and 29 trending-anime fan libraries (758 controls). Each entry has a text design reference, its public live gallery, its source repository, and the actual component count.
+
+Filter the original/trending wave or search by title, repository slug, or visual theme; the count of matching libraries and their total controls updates immediately. Clear collection filters restores all entries. The full link directory remains readable without scripting. The six original Yume chapter cards retain their independent search and live preview. This directory does not claim unfinished upgrades or package/release availability for the linked repositories.
+
+All fan projects are unofficial; the separate repositories retain their own rights notices. No official art or extra artwork is added here.
