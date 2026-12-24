@@ -1,0 +1,12 @@
+{
+  "component": "spine-ink-sample",
+  "controlDefaults": {
+    "mix": {
+      "type": "range",
+      "min": "0",
+      "max": "100",
+      "value": "50"
+    }
+  },
+  "stateDescription": "Linear interpolation of three independent 8-bit sample channels, round nearest integer at bounded fraction."
+}
