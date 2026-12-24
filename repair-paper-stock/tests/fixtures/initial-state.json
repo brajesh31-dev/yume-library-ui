@@ -1,0 +1,18 @@
+{
+  "component": "repair-paper-stock",
+  "controlDefaults": {
+    "slots": {
+      "type": "range",
+      "min": "5",
+      "max": "40",
+      "value": "20"
+    },
+    "sheets": {
+      "type": "range",
+      "min": "0",
+      "max": "40",
+      "value": "12"
+    }
+  },
+  "stateDescription": "Subtract sample count from capacity, distinguish spare and over; state never silently clamps. Not actual repair instructions."
+}
