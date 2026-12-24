@@ -1,0 +1,16 @@
+{
+  "component": "reading-desk",
+  "title": "Reading Lamp",
+  "description": "Set sample size24 and observe 24 px output. Restore page to default18. Do not supply protected text.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#size",
+      "value": "24"
+    }
+  ],
+  "expected": {
+    "selector": "#size-out",
+    "text": "24 px"
+  }
+}
