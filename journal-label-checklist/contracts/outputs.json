@@ -1,0 +1,34 @@
+{
+  "component": "journal-label-checklist",
+  "outputs": [
+    {
+      "id": "journal-label-checklist",
+      "tag": "main",
+      "attributes": {}
+    },
+    {
+      "id": "story-line",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "summary",
+      "tag": "strong",
+      "attributes": {
+        "role": "status"
+      }
+    },
+    {
+      "id": "tasks",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
