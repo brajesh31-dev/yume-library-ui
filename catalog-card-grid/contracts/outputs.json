@@ -1,0 +1,34 @@
+{
+  "component": "catalog-card-grid",
+  "outputs": [
+    {
+      "id": "catalog-card-grid",
+      "tag": "main",
+      "attributes": {}
+    },
+    {
+      "id": "story-line",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "summary",
+      "tag": "strong",
+      "attributes": {
+        "role": "status"
+      }
+    },
+    {
+      "id": "grid",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
