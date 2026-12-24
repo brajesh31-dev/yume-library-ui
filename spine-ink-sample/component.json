@@ -1,0 +1,17 @@
+{
+  "slug": "spine-ink-sample",
+  "title": "Spine Ink Sample",
+  "category": "Print / ornament",
+  "description": "Interpolate three-channel digital spine color between two fixed swatches.",
+  "package": "@brajesh31-dev/yume-spine-ink-sample",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "spine-ink-sample.css",
+  "script": "spine-ink-sample.js",
+  "art": "assets/spine-ink-sample.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
