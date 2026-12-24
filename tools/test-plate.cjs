@@ -45,6 +45,37 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       assert.match(data, /Moon &lt; leaf &amp; book/);
       assert.match(data, /href="#moon"/);
       assert.match(data, /#355b47/);
+      // The SVG reference must be selected only from the fixed local symbol catalog.
+      await page.locator('#motif').selectOption('book');
+      assert.equal(await page.locator('#motif-use').getAttribute('href'), '#book');
+      await page.locator('#motif').selectOption('leaf');
+      assert.equal(await page.locator('#motif-use').getAttribute('href'), '#leaf');
+      const markup = '<g id="inert-marker">literal</g>';
+      await page.locator('#name').fill(markup);
+      assert.equal(await page.locator('#owner').textContent(), markup);
+      assert.equal(await page.locator('#owner').locator('*').count(), 0);
+      assert.equal(await page.locator('#speech').textContent(), '“A bookplate for ' + markup + '. ”');
+      assert.equal(await page.locator('#card-title').textContent(), 'Decorative bookplate for ' + markup);
+      // An unexpected DOM option must not become an arbitrary SVG href.
+      await page.locator('#motif').evaluate((select, value) => {
+        const option = document.createElement('option');
+        option.value = value;
+        option.textContent = 'Unexpected test option';
+        select.appendChild(option);
+        select.value = value;
+        select.dispatchEvent(new Event('change', { bubbles: true }));
+      }, markup);
+      assert.equal(await page.locator('#motif-use').getAttribute('href'), '#leaf');
+      const safeSvg = await download('Download SVG', 'yume-bookplate.svg');
+      const proof = await page.evaluate((source) => {
+        const svg = new DOMParser().parseFromString(source, 'image/svg+xml');
+        return {
+          owner: svg.getElementById('owner').textContent,
+          href: svg.getElementById('motif-use').getAttribute('href'),
+          nodes: svg.querySelectorAll('#inert-marker, parsererror').length
+        };
+      }, safeSvg);
+      assert.deepEqual(proof, { owner: markup, href: '#leaf', nodes: 0 });
       await page.getByRole('button', { name: 'Restore bookplate' }).click();
       assert.equal(await page.locator('#name').inputValue(), 'My little library');
       await page.screenshot({ path: '/tmp/yume-plate-' + width + '.png', fullPage: true });
