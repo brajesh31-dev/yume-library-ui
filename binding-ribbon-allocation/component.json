@@ -1,0 +1,17 @@
+{
+  "slug": "binding-ribbon-allocation",
+  "title": "Binding Ribbon Allocation",
+  "category": "Print / arithmetic",
+  "description": "Allocate decorative paper ribbon length between two motifs and remainder.",
+  "package": "@brajesh31-dev/yume-binding-ribbon-allocation",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "binding-ribbon-allocation.css",
+  "script": "binding-ribbon-allocation.js",
+  "art": "assets/binding-ribbon-allocation.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
