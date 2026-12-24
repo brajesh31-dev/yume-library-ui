@@ -1,0 +1,60 @@
+{
+  "component": "page-marker",
+  "outputs": [
+    {
+      "id": "marker",
+      "tag": "main",
+      "attributes": {}
+    },
+    {
+      "id": "speech",
+      "tag": "figcaption",
+      "attributes": {}
+    },
+    {
+      "id": "progress-text",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "read-block",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "ribbon",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "page-label",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "progress",
+      "tag": "progress",
+      "attributes": {
+        "max": "1",
+        "value": "0"
+      }
+    },
+    {
+      "id": "remaining",
+      "tag": "p",
+      "attributes": {}
+    },
+    {
+      "id": "current-out",
+      "tag": "output",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
