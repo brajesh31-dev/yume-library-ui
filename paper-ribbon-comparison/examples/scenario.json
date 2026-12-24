@@ -1,0 +1,21 @@
+{
+  "component": "paper-ribbon-comparison",
+  "title": "Paper Ribbon Comparison",
+  "description": "First50 second70:20 mm second longer. Both50 equal.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#a",
+      "value": "50"
+    },
+    {
+      "kind": "value",
+      "selector": "#b",
+      "value": "70"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "20 mm second longer"
+  }
+}
