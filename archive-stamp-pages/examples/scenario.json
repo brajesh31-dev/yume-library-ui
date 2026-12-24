@@ -1,0 +1,28 @@
+{
+  "component": "archive-stamp-pages",
+  "title": "Archive Stamp Pages",
+  "description": "Stamp page1 Leaf and page2 Moon; undo returns exactly one stamped.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Page 1: Empty"
+    },
+    {
+      "kind": "value",
+      "selector": "#motif",
+      "value": "Moon"
+    },
+    {
+      "kind": "named",
+      "selector": "Page 2: Empty"
+    },
+    {
+      "kind": "click",
+      "selector": "#undo"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1/8 MARKED"
+  }
+}
