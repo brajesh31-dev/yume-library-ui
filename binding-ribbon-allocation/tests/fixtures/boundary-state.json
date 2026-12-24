@@ -1,0 +1,20 @@
+{
+  "component": "binding-ribbon-allocation",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#rose",
+      "value": "30"
+    },
+    {
+      "kind": "value",
+      "selector": "#blue",
+      "value": "30"
+    }
+  ],
+  "expected": {
+    "selector": "#left",
+    "text": "Over 30 cm"
+  }
+}
