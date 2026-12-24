@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-archive-label-plate-fit",
+  "version": "0.1.0",
+  "description": "Check whether sample paper label fits a plate with optional rotation.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "archive-label-plate-fit.css",
+    "archive-label-plate-fit.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "archive-label-plate-fit"
+  }
+}
