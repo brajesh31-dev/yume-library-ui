@@ -1,6 +1,6 @@
 # Margin Notes: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#count` → **0 / 2 NOTES** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#count` → **0 / 2 NOTES** after the actions below.
 
 1. Value `#search` with value `nonexistent sample`.
 
