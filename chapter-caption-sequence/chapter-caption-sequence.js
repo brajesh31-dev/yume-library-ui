@@ -1,0 +1,4 @@
+(()=>{
+const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)],txt=(s,v)=>q(s).textContent=v,summary=s=>txt('#summary',s),say=s=>txt('#story-line','“'+s+'”'),status=s=>txt('#status',s);function el(t,s='',c=''){const e=document.createElement(t);e.textContent=s;if(c)e.className=c;return e}function btn(s,fn){const b=el('button',s);b.type='button';b.onclick=fn;return b}
+const goal=['Choose paper','Place label','Store folio'],initial=['Place label','Choose paper','Store folio'];let a=[...initial];function draw(){q('#list').replaceChildren(...a.map((n,i)=>{let c=el('div',n,'card'),b=btn('Up '+n,()=>{[a[i-1],a[i]]=[a[i],a[i-1]];draw()});b.disabled=!i;c.append(b);return c}));summary('CHECK ORDER');say('Three original design captions.')}q('#check').onclick=()=>summary(a.every((v,i)=>v===goal[i])?'CORRECT':'TRY AGAIN');q('#reset').onclick=()=>{a=[...initial];draw()};draw();
+})();
