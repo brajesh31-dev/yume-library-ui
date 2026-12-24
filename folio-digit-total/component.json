@@ -1,0 +1,17 @@
+{
+  "slug": "folio-digit-total",
+  "title": "Folio Digit Total",
+  "category": "Archive / arithmetic",
+  "description": "Compute a toy sum of four decorative sample digits.",
+  "package": "@brajesh31-dev/yume-folio-digit-total",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "folio-digit-total.css",
+  "script": "folio-digit-total.js",
+  "art": "assets/folio-digit-total.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
