@@ -1,4 +1,52 @@
 # Reading Lamp
-Adjust real typography, line spacing, text width, and paper contrast on an original passage; CSS export matches the actual settings.
 
-Standalone local HTML, CSS, JS and original manga artwork. No runtime dependencies.
+![Original original Reading Lamp illustration](assets/typography-reader.webp)
+
+Set local font, size, spacing, width and paper display.
+
+- [Usage](docs/usage.md) · [State](docs/state.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md)
+- [API](API.md) · [Design](docs/design.md) · [QA](docs/qa.md) · [Troubleshooting](docs/troubleshooting.md)
+- [Executable embedding example](examples/index.html) · [Fixture](examples/scenario.json)
+
+## Actual local model
+
+Local display settings control CSS variables/properties for fixed original sample text. Size, spacing, width, type family and theme are independent; restore returns original choices.
+
+## Worked practice
+
+Set sample size24 and observe 24 px output. Restore page to default18. Do not supply protected text.
+
+The independently executable example applies this sample from a fresh document:
+
+1. Value `#size` with value `24`.
+
+Expected output: **24 px** from `#size-out`. Read the text summary and inspect the visible model before repeating. Do not interpret a failed selector or stale value as proof of functionality. Reload the page to restore baseline. The original six components and their existing tests remain byte-identical; only the collection inventory has expanded. Old gallery count assertions still require separate review; new fixtures augment, not replace, original tests.
+
+## Accessibility and boundary
+
+Native inputs and textual display size, accessible layout requires later browser checks.
+
+Original sample reading display only; no protected text, reading logs or external data. No accounts, network API, production integration or sensitive input. The original generated illustrative scene does not convey actual controls, real measurements or authority. Never rely on decorative cues for validation.
+
+## Integration
+
+Serve the entire edition using a local HTTP server:
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+Open `reading-desk/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+
+```sh
+npm pack ./reading-desk --offline --ignore-scripts --pack-destination .
+npm install --offline ./brajesh31-dev-yume-reading-desk-0.1.0.tgz --ignore-scripts
+```
+
+Package and registry verification are pending and were deliberately not run in this source-only candidate. After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+
+```sh
+npm install @brajesh31-dev/yume-reading-desk@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original illustrated WebP, while the software license exclusion remains.
