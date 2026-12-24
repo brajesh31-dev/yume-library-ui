@@ -1,0 +1,17 @@
+{
+  "slug": "chapter-caption-sequence",
+  "title": "Chapter Caption Sequence",
+  "category": "Puzzle / ornament",
+  "description": "Reorder three original paper-work captions and check sample sequence.",
+  "package": "@brajesh31-dev/yume-chapter-caption-sequence",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "chapter-caption-sequence.css",
+  "script": "chapter-caption-sequence.js",
+  "art": "assets/chapter-caption-sequence.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
