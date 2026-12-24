@@ -2,9 +2,9 @@
 
 ![Original illustrated walnut paper anthology cover](art/library-cover.webp)
 
-**Local candidate: 25 independently functioning source controls · 26 original generated manga illustrations · static local software with no runtime dependencies**
+**Edition 1: 25 independently functioning source controls · 26 original generated manga illustrations · static local software with no runtime dependencies**
 
-**Verified-live directory remains 40 repositories / 1,035 controls. The nineteen new Yume controls are unpublished and are not included in that snapshot.**
+**Edition 1 contains 25 controls toward the planned final 97-control library. The 40-repository directory will total 1,054 live controls only after this edition passes its gated Pages deployment; prior live snapshot was 1,035.**
 
 [Live gallery](https://brajesh31-dev.github.io/yume-library-ui/) · [Source repository](https://github.com/brajesh31-dev/yume-library-ui)
 
@@ -341,7 +341,7 @@ Compute a toy sum of four decorative sample digits. Validate exactly four ASCII 
 
 ## Architecture and verification
 
-Each component folder retains the original standalone HTML, stylesheet, script and illustration bytes. The script uses a local closure and the companion DOM, so the component itself is not a global framework API. The machine-readable catalog lists entrypoints, assets, packages, scenarios and tests. The new independent contracts capture source-declared control attributes and output selectors. New example fixtures specify concrete actions and exact expected text. Original browser tests and original runtime code remain unchanged.
+Each component folder retains the original standalone HTML, stylesheet, script and illustration bytes. The script uses a local closure and the companion DOM, so the component itself is not a global framework API. The machine-readable catalog lists entrypoints, assets, packages, scenarios and tests. The new independent contracts capture source-declared control attributes and output selectors. New example fixtures specify concrete actions and exact expected text. The six original functional browser tests and original component runtime remain byte-identical; only approved gallery data assertions were adjusted.
 
 For integration, retain relative paths and use a separate iframe:
 
@@ -365,7 +365,7 @@ node tools/verify-fixture-inputs.cjs
 node tools/verify-directory-snapshot.cjs
 ```
 
-The original browser suite still tests the original six and gallery at 930, 390 and 320 CSS pixels. The old gallery contains three frozen six-card assertions; they remain unchanged pending separate approval. No expanded live publication or release is permitted until those actual checks are reconciled and pass. The independent example suite is defined to check each real iframe at all three widths once the runtime is available, including reduced motion. Static contracts exercise file integrity, not actual browser behavior. Package installations remain untested here. A future neutral code-only stage and the current built Pages artifact need their own actual browser checks. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
+The original browser suite still tests the original six and gallery at 930, 390 and 320 CSS pixels. The old gallery contains three chapter-card count expectations now corrected from six to 25 under explicit approval, preserving all original functional, accessibility and security checks. The existing official Pages CI gates deployment on all old six and gallery tests plus all 19 new native interaction and example tests. Deployment remains unverified until CI and live bytes are observed. The independent example suite is defined to check each real iframe at all three widths once the runtime is available, including reduced motion. Static contracts exercise file integrity, not actual browser behavior. Package installations remain untested here. A future neutral code-only stage and the current built Pages artifact need their own actual browser checks. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
 
 ## Accessibility and design
 
@@ -375,9 +375,9 @@ Use native labels and visible focus rings. Textual status, counts, validation an
 
 All production components are dependency-free and local. They do not send data externally, make payments, open real locks, create real reading records or perform actual event booking. Some provide explicit offline JSON or decorative SVG downloads. Never enter private data. Preserve the software-only license and neutral archive boundary.
 
-The new development-only browser runtime is integrity-locked; current advisory checks and actual browser QA are still required. The existing original Pages workflow and all prior tests remain exactly unchanged from the approved directory head pending separately authorized local chapter-count correction. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. A future reviewed current advisory check complements, not replaces, real security remediation. No advisory audit was executed in this source-only candidate.
+The new development-only browser runtime is integrity-locked; current advisory checks and actual browser QA are still required. The original Pages workflow is strengthened to gate publication on both original and new responsive suites. The original six component tests are byte-identical. Only the independently verified inventory expectations in the original gallery test were corrected under explicit approval. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. A future reviewed current advisory check complements, not replaces, real security remediation. No advisory audit was executed in this source-only candidate.
 
-The existing Pages workflow remains unchanged; no new CodeQL configuration is introduced. The new premium verification workflow is read-only and source-only. The prior original browser gate stays untouched; before any publication, actual browser, package and current advisory checks remain required. No new registry workflow is enabled. As the original gallery expects six cards, this expanded local candidate remains held until the scope of that necessary test-count correction is approved and actual full QA succeeds. Future release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication; none are activated here. No package release is implied by local verification; visibility and billing are separate account-level facts. Package distribution must not include illustrated raster art. No real library affiliation, real reading records or protected third-party material is included.
+The existing Pages workflow retains the original browser and clean archive gates and adds new native source/browser checks at all three widths, followed by built artifact interaction checks. The independent source-only workflow is read-only. No new registry workflow is enabled. Actual CI and live verification are required before this edition is described as deployed. No local browser, package or registry work was performed for this edition. Future release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication; none are activated here. No package release is implied by local verification; visibility and billing are separate account-level facts. Package distribution must not include illustrated raster art. No real library affiliation, real reading records or protected third-party material is included.
 
 ## Developer documentation
 
@@ -390,8 +390,8 @@ The existing Pages workflow remains unchanged; no new CodeQL configuration is in
 
 ## Collection directory
 
-[Open the illustrated collection index](https://brajesh31-dev.github.io/yume-library-ui/#collection-title). This is a verified-live snapshot of 40 repositories and 1,035 working controls: 10 original manga libraries (246 controls) and 30 trending-anime fan libraries (789 controls). Each entry has a text design reference, its public live gallery, its source repository, and the actual component count.
+[Open the illustrated collection index](https://brajesh31-dev.github.io/yume-library-ui/#collection-title). This edition’s directory snapshot contains 40 repositories and 1,054 working controls on successful deployment: 10 original manga libraries (265 controls) and 30 trending-anime fan libraries (789 controls). The preceding verified-live snapshot contained 1,035; this change adds only Yume’s 19 new controls. Each entry has a text design reference, its public live gallery, its source repository, and the actual component count.
 
-Filter the original/trending wave or search by title, repository slug, or visual theme; the count of matching libraries and their total controls updates immediately. Clear collection filters restores all entries. The full link directory remains readable without scripting. The six original Yume chapter cards retain their independent search and live preview. This directory does not claim unfinished upgrades or package/release availability for the linked repositories.
+Filter the original/trending wave or search by title, repository slug, or visual theme; the count of matching libraries and their total controls updates immediately. Clear collection filters restores all entries. The full link directory remains readable without scripting. The six original Yume controls retain their independent search and live preview alongside nineteen added distinct paper models. This directory does not claim unfinished upgrades or package/release availability for the linked repositories.
 
-All fan projects are unofficial; the separate repositories retain their own rights notices. No official art or extra artwork is added here.
+All fan projects are unofficial; the separate repositories retain their own rights notices. No official art is added; the nineteen original illustrations accompany only Yume’s new local controls.
