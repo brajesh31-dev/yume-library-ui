@@ -1,0 +1,26 @@
+{
+  "component": "jacket-margin-proof",
+  "title": "Jacket Margin Proof",
+  "description": "Set width100, height80, trim10: 4800 mm². Reduce width20 at trim10: invalid.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#width",
+      "value": "100"
+    },
+    {
+      "kind": "value",
+      "selector": "#height",
+      "value": "80"
+    },
+    {
+      "kind": "value",
+      "selector": "#trim",
+      "value": "10"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "4800 mm²"
+  }
+}
