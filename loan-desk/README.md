@@ -22,7 +22,7 @@ The independently executable example applies this sample from a fresh document:
 2. Value `#days` with value `7`.
 3. Named `Create model loan`.
 
-Expected output: **1 / 4 LOANS** from `#count`. Read the text summary and inspect the visible model before repeating. Do not interpret a failed selector or stale value as proof of functionality. Reload the page to restore baseline. The original six components and their existing tests remain byte-identical; only the collection inventory has expanded. Old gallery count assertions still require separate review; new fixtures augment, not replace, original tests.
+Expected output: **1 / 4 LOANS** from `#count`. Read the text summary and inspect the visible model before repeating. Do not interpret a failed selector or stale value as proof of functionality. Reload the page to restore baseline. The original six component runtime and their functional tests remain byte-identical. The gallery inventory expectations were accurately corrected; new tests augment old coverage. Explicitly approved local chapter-card and directory tally expectations now reflect the 25-control edition; new fixtures augment, not replace, original functional tests.
 
 ## Accessibility and boundary
 
