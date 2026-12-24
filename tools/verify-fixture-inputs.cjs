@@ -14,12 +14,14 @@ let n=0;
 for(const c of catalog.components){
  const folder=path.join(root,c.slug),read=p=>JSON.parse(fs.readFileSync(path.join(folder,p),'utf8'));
  const controls=read(c.contracts).controls,fixture=read(c.exampleScenario),outputs=read('contracts/outputs.json').outputs;
+ const boundaryPath='tests/fixtures/boundary-state.json',boundary=fs.existsSync(path.join(folder,boundaryPath))?read(boundaryPath):null;
  const source=fs.readFileSync(path.join(folder,c.script),'utf8');
  const baseline=read('tests/fixtures/initial-state.json');
  assert.deepEqual(baseline.controlDefaults,Object.fromEntries(controls.map(x=>[x.id,x.attributes])));
  assert.ok(fixture.expected.text.trim());
  assert.ok([...controls,...outputs].some(x=>'#'+x.id===fixture.expected.selector.split(' ')[0]));
- for(const a of fixture.actions){
+ if(boundary){assert.equal(boundary.component,c.slug);assert.equal(boundary.after,c.exampleScenario);assert.ok(boundary.expected.text.trim());assert.ok([...controls,...outputs].some(x=>'#'+x.id===boundary.expected.selector.split(' ')[0]));}
+ for(const a of [...fixture.actions,...(boundary?.actions||[])]){
   if(a.kind==='named'){
    const fragment=named[c.slug]?.[a.selector];
    assert.ok(oldTests.includes(a.selector)||fragment&&source.includes(fragment),c.slug+': fixture name not covered by old test or actual generation');
