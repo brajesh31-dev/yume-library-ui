@@ -1,0 +1,22 @@
+{
+  "component": "bookplate",
+  "controlDefaults": {
+    "name": {
+      "maxlength": "45",
+      "value": "My little library"
+    },
+    "motif": {},
+    "ink": {
+      "type": "color",
+      "value": "#874d58"
+    },
+    "border-style": {},
+    "export": {
+      "type": "button"
+    },
+    "reset": {
+      "type": "button"
+    }
+  },
+  "stateDescription": "Decorative owner label assigned as text; predefined motif toggles and ink/border settings derive artwork. Existing runtime unchanged, no new SVG remote sources."
+}
