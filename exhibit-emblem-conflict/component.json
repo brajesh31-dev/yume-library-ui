@@ -1,0 +1,17 @@
+{
+  "slug": "exhibit-emblem-conflict",
+  "title": "Exhibit Emblem Conflict",
+  "category": "Archive / paper",
+  "description": "Compare two exhibit paper emblem choices and mark duplicate conflict.",
+  "package": "@brajesh31-dev/yume-exhibit-emblem-conflict",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "exhibit-emblem-conflict.css",
+  "script": "exhibit-emblem-conflict.js",
+  "art": "assets/exhibit-emblem-conflict.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
