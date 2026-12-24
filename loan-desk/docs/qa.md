@@ -1,6 +1,6 @@
 # Loan Slip: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#count` → **1 / 4 LOANS** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#count` → **1 / 4 LOANS** after the actions below.
 
 1. Value `#date` with value `2028-02-25`.
 2. Value `#days` with value `7`.
