@@ -1,6 +1,6 @@
 # Archive Caption Notes: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#summary` → **2 CAPTIONS** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#summary` → **2 CAPTIONS** after the actions below.
 
 1. Click `#add`.
 2. Named `Remove 2`.
