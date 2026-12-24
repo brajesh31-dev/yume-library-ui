@@ -1,0 +1,15 @@
+{
+  "component": "exhibit-emblem-conflict",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#second",
+      "value": "Moon"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Duplicate emblem"
+  }
+}
