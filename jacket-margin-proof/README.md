@@ -1,11 +1,54 @@
 # Jacket Margin Proof
 
+![Original original Jacket Margin Proof illustration](assets/jacket-margin-proof.webp)
+
 Calculate usable cover rectangle after symmetric paper trim.
+
+- [Usage](docs/usage.md) · [State](docs/state.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md)
+- [API](API.md) · [Design](docs/design.md) · [QA](docs/qa.md) · [Troubleshooting](docs/troubleshooting.md)
+- [Executable embedding example](examples/index.html) · [Fixture](examples/scenario.json)
+
+## Actual local model
 
 Width and height each subtract twice the same trim; positive remaining sides required before area.
 
+## Worked practice
+
 Set width100, height80, trim10: 4800 mm². Reduce width20 at trim10: invalid.
 
-Native labeled controls and explicit textual feedback work independently of decorative illustration; keyboard focus and layout need browser verification. Fictional local library stationery only; no actual reading history, loan, personal record, protected text or external service.
+The independently executable example applies this sample from a fresh document:
 
-Original generated illustration and original local software. Open index.html. No audio or external services.
+1. Value `#width` with value `100`.
+2. Value `#height` with value `80`.
+3. Value `#trim` with value `10`.
+
+Expected output: **4800 mm²** from `#result`. Read the text summary and inspect the visible model before repeating. Do not interpret a failed selector or stale value as proof of functionality. Reload the page to restore baseline. The original six components and their existing tests remain byte-identical; only the collection inventory has expanded. Old gallery count assertions still require separate review; new fixtures augment, not replace, original tests.
+
+## Accessibility and boundary
+
+Native labeled controls and explicit textual feedback work independently of decorative illustration; keyboard focus and layout need browser verification.
+
+Fictional local library stationery only; no actual reading history, loan, personal record, protected text or external service. No accounts, network API, production integration or sensitive input. The original generated illustrative scene does not convey actual controls, real measurements or authority. Never rely on decorative cues for validation.
+
+## Integration
+
+Serve the entire edition using a local HTTP server:
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+Open `jacket-margin-proof/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+
+```sh
+npm pack ./jacket-margin-proof --offline --ignore-scripts --pack-destination .
+npm install --offline ./brajesh31-dev-yume-jacket-margin-proof-0.1.0.tgz --ignore-scripts
+```
+
+Package and registry verification are pending and were deliberately not run in this source-only candidate. After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+
+```sh
+npm install @brajesh31-dev/yume-jacket-margin-proof@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original illustrated WebP, while the software license exclusion remains.
