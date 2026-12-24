@@ -1,0 +1,34 @@
+{
+  "component": "shelf-index",
+  "outputs": [
+    {
+      "id": "shelf",
+      "tag": "main",
+      "attributes": {}
+    },
+    {
+      "id": "speech",
+      "tag": "figcaption",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    },
+    {
+      "id": "count",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "books",
+      "tag": "div",
+      "attributes": {
+        "aria-label": "Matching fictional books"
+      }
+    }
+  ]
+}
