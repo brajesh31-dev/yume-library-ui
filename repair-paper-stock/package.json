@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-repair-paper-stock",
+  "version": "0.1.0",
+  "description": "Compare fictional sheet storage count and spare capacity.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "repair-paper-stock.css",
+    "repair-paper-stock.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "repair-paper-stock"
+  }
+}
