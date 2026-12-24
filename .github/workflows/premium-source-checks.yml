@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - name: Native model and source contracts, frozen live directory
+      - name: Native model and source contracts, edition directory tally
         run: |
           node tools/verify-premium-contracts.cjs
           node tools/verify-doc-links.cjs
