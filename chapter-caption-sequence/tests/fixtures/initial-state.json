@@ -1,0 +1,8 @@
+{
+  "component": "chapter-caption-sequence",
+  "controlDefaults": {
+    "check": {},
+    "reset": {}
+  },
+  "stateDescription": "Three fixed original short craft captions form a permutation. Adjacent upward swap and exact goal comparison; reset preserves fixed labels."
+}
