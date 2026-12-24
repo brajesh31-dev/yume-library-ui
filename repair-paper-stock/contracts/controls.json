@@ -1,0 +1,25 @@
+{
+  "component": "repair-paper-stock",
+  "controls": [
+    {
+      "id": "slots",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "5",
+        "max": "40",
+        "value": "20"
+      }
+    },
+    {
+      "id": "sheets",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "0",
+        "max": "40",
+        "value": "12"
+      }
+    }
+  ]
+}
