@@ -1,0 +1,21 @@
+{
+  "component": "archive-strip-remainder",
+  "title": "Archive Strip Remainder",
+  "description": "Set 83 and 12: six strips and eleven mm left. Set 60 and 12: zero left.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#sheet",
+      "value": "83"
+    },
+    {
+      "kind": "value",
+      "selector": "#strip",
+      "value": "12"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "6 strips / 11 mm left"
+  }
+}
