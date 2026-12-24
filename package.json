@@ -1,7 +1,7 @@
 {
   "name": "@brajesh31-dev/yume-library-ui",
   "version": "0.1.0",
-  "description": "Six original manga library UI components with actual local catalog, bookmark, loan model, typography and export.",
+  "description": "Twenty-five independent illustrated local fictional library and paper models, with a frozen live collection directory.",
   "license": "MIT",
   "files": [
     "index.html",
@@ -16,7 +16,36 @@
     "loan-desk",
     "reading-desk",
     "bookplate",
-    "reading-notes"
+    "reading-notes",
+    "jacket-margin-proof",
+    "signature-sheet-count",
+    "paper-swatch-index",
+    "archive-stamp-pages",
+    "archive-label-ordinal",
+    "catalog-card-grid",
+    "binding-ribbon-allocation",
+    "spine-ink-sample",
+    "pagination-proof",
+    "chapter-caption-sequence",
+    "emblem-motif-pairs",
+    "journal-label-checklist",
+    "repair-paper-stock",
+    "folio-digit-total",
+    "archive-strip-remainder",
+    "archive-caption-notes",
+    "exhibit-emblem-conflict",
+    "paper-ribbon-comparison",
+    "archive-label-plate-fit",
+    "catalog.json",
+    "contracts",
+    "docs",
+    "SECURITY.md",
+    "SUPPORT.md",
+    "CONTRIBUTING.md",
+    "CODE_OF_CONDUCT.md",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "CITATION.cff"
   ],
   "repository": {
     "type": "git",
@@ -28,5 +57,16 @@
     "library",
     "reading",
     "ui"
-  ]
+  ],
+  "private": true,
+  "scripts": {
+    "test": "node tools/verify-premium-contracts.cjs",
+    "test:docs": "node tools/verify-doc-links.cjs",
+    "test:security": "node tools/verify-security.cjs",
+    "test:browser": "node tools/verify-all.cjs",
+    "test:examples": "node tools/test-premium-examples.cjs",
+    "test:model": "node tools/verify-new-models.cjs",
+    "test:fixtures": "node tools/verify-fixture-inputs.cjs",
+    "test:directory": "node tools/verify-directory-snapshot.cjs"
+  }
 }
