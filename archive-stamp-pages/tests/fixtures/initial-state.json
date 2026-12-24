@@ -1,0 +1,10 @@
+{
+  "component": "archive-stamp-pages",
+  "controlDefaults": {
+    "motif": {},
+    "undo": {
+      "disabled": null
+    }
+  },
+  "stateDescription": "Eight optional motif cells, toggle add/clear, full board snapshot before each change; undo restores previous eight states."
+}
