@@ -67,6 +67,7 @@
     "test:examples": "node tools/test-premium-examples.cjs",
     "test:model": "node tools/verify-new-models.cjs",
     "test:fixtures": "node tools/verify-fixture-inputs.cjs",
-    "test:directory": "node tools/verify-directory-snapshot.cjs"
+    "test:directory": "node tools/verify-directory-snapshot.cjs",
+    "test:new-browser": "node tools/test-premium-new-controls.cjs"
   }
 }
