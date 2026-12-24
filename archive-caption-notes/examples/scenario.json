@@ -1,0 +1,23 @@
+{
+  "component": "archive-caption-notes",
+  "title": "Archive Caption Notes",
+  "description": "Add Moon paper, remove ID2, undo returns two captions. Empty caption rejects.",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#add"
+    },
+    {
+      "kind": "named",
+      "selector": "Remove 2"
+    },
+    {
+      "kind": "click",
+      "selector": "#undo"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2 CAPTIONS"
+  }
+}
