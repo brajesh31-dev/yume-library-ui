@@ -1,0 +1,11 @@
+{
+  "component": "emblem-motif-pairs",
+  "controls": [
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Reset cards"
+    }
+  ]
+}
