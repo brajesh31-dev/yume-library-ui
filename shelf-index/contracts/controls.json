@@ -1,0 +1,72 @@
+{
+  "component": "shelf-index",
+  "controls": [
+    {
+      "id": "search",
+      "tag": "input",
+      "attributes": {
+        "type": "search",
+        "placeholder": "Moon, Aria…"
+      }
+    },
+    {
+      "id": "genre",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "",
+          "label": "All genres",
+          "selected": false
+        },
+        {
+          "value": "Fantasy",
+          "label": "Fantasy",
+          "selected": false
+        },
+        {
+          "value": "Slice of life",
+          "label": "Slice of life",
+          "selected": false
+        },
+        {
+          "value": "Mystery",
+          "label": "Mystery",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "sort",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "title",
+          "label": "Title (A–Z)",
+          "selected": false
+        },
+        {
+          "value": "pages",
+          "label": "Page count",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "favorites",
+      "tag": "input",
+      "attributes": {
+        "type": "checkbox"
+      }
+    },
+    {
+      "id": "clear",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Reset filters"
+    }
+  ]
+}
