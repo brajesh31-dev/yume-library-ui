@@ -1,0 +1,4 @@
+(()=>{
+const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)],txt=(s,v)=>q(s).textContent=v,summary=s=>txt('#summary',s),say=s=>txt('#story-line','“'+s+'”'),status=s=>txt('#status',s);function el(t,s='',c=''){const e=document.createElement(t);e.textContent=s;if(c)e.className=c;return e}function btn(s,fn){const b=el('button',s);b.type='button';b.onclick=fn;return b}
+let a=[{id:1,text:'Leaf paper'}],next=2,h=[];function draw(){q('#list').replaceChildren(...a.map(x=>{let c=el('div',x.text,'card');c.append(btn('Remove '+x.id,()=>{h.push(x);a=a.filter(y=>y!==x);draw()}));return c}));summary(a.length+' CAPTIONS');q('#undo').disabled=!h.length;say('Local imaginary stationery labels.')}q('#add').onclick=()=>{let t=q('#caption').value.trim();if(!t){status('Enter sample caption');return}a.push({id:next++,text:t});draw()};q('#undo').onclick=()=>{a.push(h.pop());a.sort((x,y)=>x.id-y.id);draw()};draw();
+})();
