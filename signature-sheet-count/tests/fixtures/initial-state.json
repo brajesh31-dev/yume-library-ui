@@ -1,0 +1,13 @@
+{
+  "component": "signature-sheet-count",
+  "controlDefaults": {
+    "pages": {
+      "type": "range",
+      "min": "1",
+      "max": "96",
+      "value": "17"
+    },
+    "per": {}
+  },
+  "stateDescription": "Ceiling division returns signature count, allocated slots minus requested page count gives blanks. Positive enumerated divisor."
+}
