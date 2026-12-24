@@ -1,6 +1,6 @@
 # Journal Label Checklist: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#summary` → **2/5 READY** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#summary` → **2/5 READY** after the actions below.
 
 1. Named `Cover label`.
 2. Named `Ink swatch`.
