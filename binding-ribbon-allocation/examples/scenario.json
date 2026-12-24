@@ -1,0 +1,21 @@
+{
+  "component": "binding-ribbon-allocation",
+  "title": "Binding Ribbon Allocation",
+  "description": "Set rose12 blue9; nine cm remain. Both30 means over30.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#rose",
+      "value": "12"
+    },
+    {
+      "kind": "value",
+      "selector": "#blue",
+      "value": "9"
+    }
+  ],
+  "expected": {
+    "selector": "#left",
+    "text": "9 cm remaining"
+  }
+}
