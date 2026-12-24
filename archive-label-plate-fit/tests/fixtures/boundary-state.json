@@ -1,0 +1,15 @@
+{
+  "component": "archive-label-plate-fit",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#width",
+      "value": "70"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Does not fit"
+  }
+}
