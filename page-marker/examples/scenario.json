@@ -1,0 +1,21 @@
+{
+  "component": "page-marker",
+  "title": "Ribbon Mark",
+  "description": "Set total200 current50; read 25.0% READ; use only imaginary progress.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#total",
+      "value": "200"
+    },
+    {
+      "kind": "value",
+      "selector": "#current",
+      "value": "50"
+    }
+  ],
+  "expected": {
+    "selector": "#progress-text",
+    "text": "25.0% READ"
+  }
+}
