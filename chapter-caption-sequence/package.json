@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-chapter-caption-sequence",
+  "version": "0.1.0",
+  "description": "Reorder three original paper-work captions and check sample sequence.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "chapter-caption-sequence.css",
+    "chapter-caption-sequence.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "chapter-caption-sequence"
+  }
+}
