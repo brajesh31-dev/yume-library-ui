@@ -1,0 +1,15 @@
+{
+  "component": "paper-ribbon-comparison",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#b",
+      "value": "50"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Equal lengths"
+  }
+}
