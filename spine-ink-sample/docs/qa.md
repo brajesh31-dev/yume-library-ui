@@ -1,6 +1,6 @@
 # Spine Ink Sample: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#rgb` → **RGB 75, 72, 82** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#rgb` → **RGB 75, 72, 82** after the actions below.
 
 1. Value `#mix` with value `25`.
 
