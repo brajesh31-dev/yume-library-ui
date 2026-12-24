@@ -1,0 +1,24 @@
+{
+  "component": "jacket-margin-proof",
+  "controlDefaults": {
+    "width": {
+      "type": "range",
+      "min": "20",
+      "max": "120",
+      "value": "80"
+    },
+    "height": {
+      "type": "range",
+      "min": "20",
+      "max": "120",
+      "value": "100"
+    },
+    "trim": {
+      "type": "range",
+      "min": "0",
+      "max": "30",
+      "value": "5"
+    }
+  },
+  "stateDescription": "Width and height each subtract twice the same trim; positive remaining sides required before area."
+}
