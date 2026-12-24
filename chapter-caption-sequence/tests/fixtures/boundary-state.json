@@ -1,0 +1,18 @@
+{
+  "component": "chapter-caption-sequence",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#reset"
+    },
+    {
+      "kind": "click",
+      "selector": "#check"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "TRY AGAIN"
+  }
+}
