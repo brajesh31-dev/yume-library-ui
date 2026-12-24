@@ -1,0 +1,19 @@
+{
+  "component": "chapter-caption-sequence",
+  "title": "Chapter Caption Sequence",
+  "description": "Move Choose paper up; check correct. Reset and check yields try again.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Up Choose paper"
+    },
+    {
+      "kind": "click",
+      "selector": "#check"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "CORRECT"
+  }
+}
