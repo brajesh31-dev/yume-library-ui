@@ -1,0 +1,36 @@
+{
+  "component": "reading-notes",
+  "controlDefaults": {
+    "book": {
+      "maxlength": "60",
+      "placeholder": "My current book"
+    },
+    "page": {
+      "type": "number",
+      "min": "0",
+      "max": "2000",
+      "placeholder": "Page"
+    },
+    "text": {
+      "maxlength": "500",
+      "placeholder": "Write your own thought…"
+    },
+    "save": {
+      "type": "submit"
+    },
+    "cancel": {
+      "type": "button"
+    },
+    "search": {
+      "type": "search",
+      "placeholder": "Book or reflection"
+    },
+    "undo": {
+      "type": "button"
+    },
+    "download": {
+      "type": "button"
+    }
+  },
+  "stateDescription": "Local fictional notes array with monotonic IDs and separate editing state; search filters visible entries, add/edit/remove/undo retain modeled data; explicit export only."
+}
