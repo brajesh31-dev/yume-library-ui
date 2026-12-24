@@ -1,0 +1,17 @@
+{
+  "slug": "archive-caption-notes",
+  "title": "Archive Caption Notes",
+  "category": "Archive / paper",
+  "description": "Add, remove and restore purely fictional decorative paper captions.",
+  "package": "@brajesh31-dev/yume-archive-caption-notes",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "archive-caption-notes.css",
+  "script": "archive-caption-notes.js",
+  "art": "assets/archive-caption-notes.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
