@@ -1,0 +1,7 @@
+{
+  "component": "journal-label-checklist",
+  "controlDefaults": {
+    "clear": {}
+  },
+  "stateDescription": "Five fixed checkbox flags; derived count and clear action, not reading progress or real records."
+}
