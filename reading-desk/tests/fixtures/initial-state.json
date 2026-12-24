@@ -1,0 +1,33 @@
+{
+  "component": "reading-desk",
+  "controlDefaults": {
+    "size": {
+      "type": "range",
+      "min": "14",
+      "max": "28",
+      "value": "18"
+    },
+    "line": {
+      "type": "range",
+      "min": "1.2",
+      "max": "2.2",
+      "step": ".1",
+      "value": "1.6"
+    },
+    "width": {
+      "type": "range",
+      "min": "24",
+      "max": "60",
+      "value": "44"
+    },
+    "font": {},
+    "theme": {},
+    "download": {
+      "type": "button"
+    },
+    "reset": {
+      "type": "button"
+    }
+  },
+  "stateDescription": "Local display settings control CSS variables/properties for fixed original sample text. Size, spacing, width, type family and theme are independent; restore returns original choices."
+}
