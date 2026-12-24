@@ -1,6 +1,6 @@
 # Paper Ribbon Comparison: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#result` → **20 mm second longer** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#result` → **20 mm second longer** after the actions below.
 
 1. Value `#a` with value `50`.
 2. Value `#b` with value `70`.
