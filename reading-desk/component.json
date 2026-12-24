@@ -1,0 +1,17 @@
+{
+  "slug": "reading-desk",
+  "title": "Reading Lamp",
+  "category": "Typography",
+  "description": "Set local font, size, spacing, width and paper display.",
+  "package": "@brajesh31-dev/yume-reading-desk",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "reading-desk.css",
+  "script": "reading-desk.js",
+  "art": "assets/typography-reader.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
