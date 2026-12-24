@@ -81,9 +81,10 @@ const root = path.resolve(__dirname, '..'),
         ['bleach-fan-ui', 25],
         ['cold-sato-san-fan-ui', 25],
         ['detective-is-already-dead-fan-ui', 58],
+        ['wild-last-boss-fan-ui', 31],
       ];
       const collectionItems = page.locator('.collection-list > li');
-      assert.equal(await collectionItems.count(), 39);
+      assert.equal(await collectionItems.count(), 40);
       const actualLibraries = await collectionItems.evaluateAll((items) =>
         items.map((item) => ({
           slug: item.dataset.library,
@@ -98,11 +99,11 @@ const root = path.resolve(__dirname, '..'),
         demo: 'https://brajesh31-dev.github.io/' + slug + '/',
         source: 'https://github.com/brajesh31-dev/' + slug
       })));
-      assert.equal(await page.locator('.collection-demo').count(), 39);
-      assert.equal(await page.locator('.collection-source').count(), 39);
-      assert.equal(await page.locator('#collection-count').textContent(), '39 libraries · 1,004 controls');
+      assert.equal(await page.locator('.collection-demo').count(), 40);
+      assert.equal(await page.locator('.collection-source').count(), 40);
+      assert.equal(await page.locator('#collection-count').textContent(), '40 libraries · 1,035 controls');
       assert.equal(await page.locator('#collection-original li').count(), 10);
-      assert.equal(await page.locator('#collection-trending li').count(), 29);
+      assert.equal(await page.locator('#collection-trending li').count(), 30);
       assert.equal(
         await page.locator('img').evaluateAll(async (imgs) => {
           imgs.forEach((i) => (i.loading = 'eager'));
@@ -130,19 +131,25 @@ const root = path.resolve(__dirname, '..'),
       assert.equal(await page.locator('#collection-empty').isVisible(), true);
       assert.equal(await page.locator('#collection-count').textContent(), '0 libraries · 0 controls');
       await collectionSearch.fill('');
-      assert.equal(await page.locator('.collection-list > li:visible').count(), 29);
-      assert.equal(await page.locator('#collection-count').textContent(), '29 libraries · 758 controls');
+      assert.equal(await page.locator('.collection-list > li:visible').count(), 30);
+      assert.equal(await page.locator('#collection-count').textContent(), '30 libraries · 789 controls');
       await collectionSearch.fill('Detective');
       assert.equal(await page.locator('#collection-count').textContent(), '1 library · 58 controls');
       assert.equal(await page.locator('.collection-source:visible').getAttribute('href'),
         'https://github.com/brajesh31-dev/detective-is-already-dead-fan-ui');
       await collectionSearch.fill('Wild Boss');
+      assert.equal(await page.locator('#collection-count').textContent(), '1 library · 31 controls');
+      assert.equal(await page.locator('.collection-source:visible').getAttribute('href'),
+        'https://github.com/brajesh31-dev/wild-last-boss-fan-ui');
+      assert.equal(await page.locator('#collection-empty').isVisible(), false);
+      await collectionSearch.fill('no matching collection title');
       assert.equal(await page.locator('#collection-empty').isVisible(), true);
+      assert.equal(await page.locator('#collection-count').textContent(), '0 libraries · 0 controls');
       await page.getByRole('button', { name: 'Clear collection filters' }).press('Enter');
       assert.equal(await collectionSearch.inputValue(), '');
       assert.equal(await collectionGroup.inputValue(), 'all');
-      assert.equal(await page.locator('#collection-count').textContent(), '39 libraries · 1,004 controls');
-      assert.equal(await page.locator('.collection-list > li:visible').count(), 39);
+      assert.equal(await page.locator('#collection-count').textContent(), '40 libraries · 1,035 controls');
+      assert.equal(await page.locator('.collection-list > li:visible').count(), 40);
       assert.equal(await page.evaluate(() => document.activeElement.id), 'collection-search');
       assert.equal(await page.locator('.card:visible').count(), 6);
       await page.getByLabel('Find a chapter').fill('typography');
