@@ -1,0 +1,34 @@
+{
+  "component": "emblem-motif-pairs",
+  "outputs": [
+    {
+      "id": "emblem-motif-pairs",
+      "tag": "main",
+      "attributes": {}
+    },
+    {
+      "id": "story-line",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "summary",
+      "tag": "strong",
+      "attributes": {
+        "role": "status"
+      }
+    },
+    {
+      "id": "cards",
+      "tag": "div",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    }
+  ]
+}
