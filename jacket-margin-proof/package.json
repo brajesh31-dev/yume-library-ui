@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-jacket-margin-proof",
+  "version": "0.1.0",
+  "description": "Calculate usable cover rectangle after symmetric paper trim.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "jacket-margin-proof.css",
+    "jacket-margin-proof.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "jacket-margin-proof"
+  }
+}
