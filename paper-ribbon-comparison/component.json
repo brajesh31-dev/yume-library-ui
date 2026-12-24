@@ -1,0 +1,17 @@
+{
+  "slug": "paper-ribbon-comparison",
+  "title": "Paper Ribbon Comparison",
+  "category": "Print / geometry",
+  "description": "Compare two decorative paper ribbon lengths and signed difference.",
+  "package": "@brajesh31-dev/yume-paper-ribbon-comparison",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "paper-ribbon-comparison.css",
+  "script": "paper-ribbon-comparison.js",
+  "art": "assets/paper-ribbon-comparison.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
