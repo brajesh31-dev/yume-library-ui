@@ -1,0 +1,37 @@
+{
+  "component": "loan-desk",
+  "outputs": [
+    {
+      "id": "loans",
+      "tag": "main",
+      "attributes": {}
+    },
+    {
+      "id": "speech",
+      "tag": "figcaption",
+      "attributes": {}
+    },
+    {
+      "id": "form",
+      "tag": "form",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    },
+    {
+      "id": "count",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "slips",
+      "tag": "div",
+      "attributes": {}
+    }
+  ]
+}
