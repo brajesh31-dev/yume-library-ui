@@ -1,0 +1,17 @@
+{
+  "slug": "pagination-proof",
+  "title": "Pagination Proof",
+  "category": "Print / arithmetic",
+  "description": "Display correct start and end page range for a selected mock print section.",
+  "package": "@brajesh31-dev/yume-pagination-proof",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "pagination-proof.css",
+  "script": "pagination-proof.js",
+  "art": "assets/pagination-proof.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
