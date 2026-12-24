@@ -1,0 +1,10 @@
+{
+  "component": "paper-swatch-index",
+  "controlDefaults": {
+    "query": {
+      "type": "search"
+    },
+    "shade": {}
+  },
+  "stateDescription": "Fixed sample array; case-insensitive substring and exact shade intersection, no deletion or storage."
+}
