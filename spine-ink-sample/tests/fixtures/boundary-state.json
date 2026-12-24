@@ -1,0 +1,15 @@
+{
+  "component": "spine-ink-sample",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#mix",
+      "value": "100"
+    }
+  ],
+  "expected": {
+    "selector": "#rgb",
+    "text": "RGB 180, 130, 100"
+  }
+}
