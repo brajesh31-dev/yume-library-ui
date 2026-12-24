@@ -1,0 +1,17 @@
+{
+  "slug": "archive-label-ordinal",
+  "title": "Archive Label Ordinal",
+  "category": "Archive / paper",
+  "description": "Sort a static set of fictional paper labels alphabetically or by ordinal.",
+  "package": "@brajesh31-dev/yume-archive-label-ordinal",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "archive-label-ordinal.css",
+  "script": "archive-label-ordinal.js",
+  "art": "assets/archive-label-ordinal.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
