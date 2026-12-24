@@ -1,0 +1,19 @@
+{
+  "component": "journal-label-checklist",
+  "title": "Journal Label Checklist",
+  "description": "Mark Cover label and Ink swatch; two ready. Clear zero.",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Cover label"
+    },
+    {
+      "kind": "named",
+      "selector": "Ink swatch"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "2/5 READY"
+  }
+}
