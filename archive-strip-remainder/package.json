@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-archive-strip-remainder",
+  "version": "0.1.0",
+  "description": "Count whole narrow strips from a sample paper sheet and remainder.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "archive-strip-remainder.css",
+    "archive-strip-remainder.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "archive-strip-remainder"
+  }
+}
