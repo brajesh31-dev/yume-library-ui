@@ -1,0 +1,4 @@
+(()=>{
+const q=s=>document.querySelector(s),qa=s=>[...document.querySelectorAll(s)],txt=(s,v)=>q(s).textContent=v,summary=s=>txt('#summary',s),say=s=>txt('#story-line','“'+s+'”'),status=s=>txt('#status',s);function el(t,s='',c=''){const e=document.createElement(t);e.textContent=s;if(c)e.className=c;return e}function btn(s,fn){const b=el('button',s);b.type='button';b.onclick=fn;return b}
+const a=[['Cloud paper','Blue'],['Petal paper','Rose'],['River folio','Blue'],['Evening label','Rose']];function draw(){let s=q('#shade').value,t=q('#query').value.toLowerCase(),b=a.filter(x=>x[0].toLowerCase().includes(t)&&(s==='All'||x[1]===s));q('#list').replaceChildren(...b.map(x=>el('div',x.join(' / '),'card')));summary(b.length+' SWATCHES');say('A printed paper catalog.')}q('#query').oninput=draw;q('#shade').onchange=draw;draw();
+})();
