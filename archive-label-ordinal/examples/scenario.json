@@ -1,0 +1,16 @@
+{
+  "component": "archive-label-ordinal",
+  "title": "Archive Label Ordinal",
+  "description": "Select ordinal; Leaf slip / 1 first. Title order first Aurora card / 8.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#sort",
+      "value": "number"
+    }
+  ],
+  "expected": {
+    "selector": "#list .card",
+    "text": "Leaf slip / 1"
+  }
+}
