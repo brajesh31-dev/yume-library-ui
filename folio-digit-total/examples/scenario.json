@@ -1,0 +1,16 @@
+{
+  "component": "folio-digit-total",
+  "title": "Folio Digit Total",
+  "description": "Enter 8021: eleven toy points. Three digits gives invalid sample.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#digits",
+      "value": "8021"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "11 toy points"
+  }
+}
