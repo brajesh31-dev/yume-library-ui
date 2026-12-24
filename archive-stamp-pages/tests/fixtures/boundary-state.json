@@ -1,0 +1,14 @@
+{
+  "component": "archive-stamp-pages",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#undo"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "0/8 MARKED"
+  }
+}
