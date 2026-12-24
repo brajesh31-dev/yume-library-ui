@@ -1,0 +1,42 @@
+{
+  "component": "reading-notes",
+  "outputs": [
+    {
+      "id": "notes",
+      "tag": "main",
+      "attributes": {}
+    },
+    {
+      "id": "speech",
+      "tag": "figcaption",
+      "attributes": {}
+    },
+    {
+      "id": "form",
+      "tag": "form",
+      "attributes": {}
+    },
+    {
+      "id": "form-title",
+      "tag": "h2",
+      "attributes": {}
+    },
+    {
+      "id": "status",
+      "tag": "p",
+      "attributes": {
+        "role": "status"
+      }
+    },
+    {
+      "id": "count",
+      "tag": "span",
+      "attributes": {}
+    },
+    {
+      "id": "entries",
+      "tag": "div",
+      "attributes": {}
+    }
+  ]
+}
