@@ -1,0 +1,10 @@
+{
+  "component": "folio-digit-total",
+  "controlDefaults": {
+    "digits": {
+      "maxlength": "4",
+      "value": "1234"
+    }
+  },
+  "stateDescription": "Validate exactly four ASCII digits then add values; leading zero retained input. No credential, ISBN or authenticity check."
+}
