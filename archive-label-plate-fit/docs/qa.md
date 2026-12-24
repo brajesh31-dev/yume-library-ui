@@ -1,6 +1,6 @@
 # Archive Label Plate Fit: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#result` → **Fits plate** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#result` → **Fits plate** after the actions below.
 
 1. Click `#rotate`.
 
