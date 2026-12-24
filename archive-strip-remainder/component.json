@@ -1,0 +1,17 @@
+{
+  "slug": "archive-strip-remainder",
+  "title": "Archive Strip Remainder",
+  "category": "Print / arithmetic",
+  "description": "Count whole narrow strips from a sample paper sheet and remainder.",
+  "package": "@brajesh31-dev/yume-archive-strip-remainder",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "archive-strip-remainder.css",
+  "script": "archive-strip-remainder.js",
+  "art": "assets/archive-strip-remainder.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
