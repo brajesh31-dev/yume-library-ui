@@ -1,4 +1,54 @@
 # Loan Slip
-Fictional local checkout, actual UTC calendar day addition, return, undo and JSON export. No real library transaction.
 
-Standalone local HTML, CSS, JS and original manga artwork. No runtime dependencies.
+![Original original Loan Slip illustration](assets/loan-librarian.webp)
+
+Create a fictional loan with calculated due date, return and undo.
+
+- [Usage](docs/usage.md) · [State](docs/state.md) · [Accessibility](docs/accessibility.md) · [Integration](docs/integration.md)
+- [API](API.md) · [Design](docs/design.md) · [QA](docs/qa.md) · [Troubleshooting](docs/troubleshooting.md)
+- [Executable embedding example](examples/index.html) · [Fixture](examples/scenario.json)
+
+## Actual local model
+
+Fixed invented books, local map of sample loans, and date addition on UTC midnight. Return removes one object, undo restores; available options derived from map.
+
+## Worked practice
+
+Use imaginary date 2028-02-25 and seven days, create model loan; one of four loan records. Return and undo.
+
+The independently executable example applies this sample from a fresh document:
+
+1. Value `#date` with value `2028-02-25`.
+2. Value `#days` with value `7`.
+3. Named `Create model loan`.
+
+Expected output: **1 / 4 LOANS** from `#count`. Read the text summary and inspect the visible model before repeating. Do not interpret a failed selector or stale value as proof of functionality. Reload the page to restore baseline. The original six components and their existing tests remain byte-identical; only the collection inventory has expanded. Old gallery count assertions still require separate review; new fixtures augment, not replace, original tests.
+
+## Accessibility and boundary
+
+Native date and duration controls with explicit local count; named return and undo.
+
+A date toy exercise, not real loans, reservations, readers or library services. No accounts, network API, production integration or sensitive input. The original generated illustrative scene does not convey actual controls, real measurements or authority. Never rely on decorative cues for validation.
+
+## Integration
+
+Serve the entire edition using a local HTTP server:
+
+```sh
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+Open `loan-desk/examples/index.html` in that origin. To pack from an illustrated source checkout and install the existing archive offline:
+
+```sh
+npm pack ./loan-desk --offline --ignore-scripts --pack-destination .
+npm install --offline ./brajesh31-dev-yume-loan-desk-0.1.0.tgz --ignore-scripts
+```
+
+Package and registry verification are pending and were deliberately not run in this source-only candidate. After a separately authorized code-only version has actually been published to GitHub Packages and you authenticate for that registry, the package command is:
+
+```sh
+npm install @brajesh31-dev/yume-loan-desk@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
+```
+
+The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original illustrated WebP, while the software license exclusion remains.
