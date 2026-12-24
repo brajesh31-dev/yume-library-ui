@@ -1,0 +1,3 @@
+'use strict';
+const assert=require('node:assert/strict');
+module.exports={name:"archive-stamp-pages",run:async(page,base)=>{await page.goto(base+'/archive-stamp-pages/examples/index.html');await page.locator('#run').waitFor();await page.waitForFunction(()=>!document.querySelector('#run').disabled);await page.locator('#run').click();await page.waitForFunction(()=>document.querySelector('#result').dataset.pass!==undefined);assert.equal(await page.locator('#result').getAttribute('data-pass'),'true');assert.equal(await page.locator('#result').textContent(),"PASS: 1/8 MARKED");assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true)}};
