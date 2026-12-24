@@ -1,0 +1,23 @@
+{
+  "component": "archive-caption-notes",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "named",
+      "selector": "Remove 2"
+    },
+    {
+      "kind": "value",
+      "selector": "#caption",
+      "value": ""
+    },
+    {
+      "kind": "click",
+      "selector": "#add"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "1 CAPTIONS"
+  }
+}
