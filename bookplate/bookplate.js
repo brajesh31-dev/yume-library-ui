@@ -15,8 +15,19 @@
       t.setAttribute('lengthAdjust', 'spacingAndGlyphs');
     }
     t.setAttribute('fill', ink);
-    q('#motif-use').setAttribute('href', '#' + motif);
-    q('#motif-use').setAttribute('stroke', ink);
+    // Select only a fixed local SVG symbol; never reinterpret a DOM option as a URL.
+    const motifUse = q('#motif-use');
+    switch (motif) {
+      case 'moon':
+        motifUse.setAttribute('href', '#moon');
+        break;
+      case 'book':
+        motifUse.setAttribute('href', '#book');
+        break;
+      default:
+        motifUse.setAttribute('href', '#leaf');
+    }
+    motifUse.setAttribute('stroke', ink);
     q('#border').setAttribute('stroke', ink);
     q('#border').setAttribute('stroke-dasharray', style === 'dotted' ? '3 5' : 'none');
     q('#speech').textContent = '“A bookplate for ' + name + '. ”';
