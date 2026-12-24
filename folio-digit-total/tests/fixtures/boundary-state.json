@@ -1,0 +1,15 @@
+{
+  "component": "folio-digit-total",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#digits",
+      "value": "123"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "Invalid sample"
+  }
+}
