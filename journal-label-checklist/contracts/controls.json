@@ -1,0 +1,11 @@
+{
+  "component": "journal-label-checklist",
+  "controls": [
+    {
+      "id": "clear",
+      "tag": "button",
+      "attributes": {},
+      "label": "Clear marks"
+    }
+  ]
+}
