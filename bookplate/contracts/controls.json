@@ -1,0 +1,76 @@
+{
+  "component": "bookplate",
+  "controls": [
+    {
+      "id": "name",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "45",
+        "value": "My little library"
+      }
+    },
+    {
+      "id": "motif",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "leaf",
+          "label": "Leaf",
+          "selected": false
+        },
+        {
+          "value": "moon",
+          "label": "Moon",
+          "selected": false
+        },
+        {
+          "value": "book",
+          "label": "Open book",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "ink",
+      "tag": "input",
+      "attributes": {
+        "type": "color",
+        "value": "#874d58"
+      }
+    },
+    {
+      "id": "border-style",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "solid",
+          "label": "Solid",
+          "selected": false
+        },
+        {
+          "value": "dotted",
+          "label": "Dotted",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "export",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Download SVG"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Restore bookplate"
+    }
+  ]
+}
