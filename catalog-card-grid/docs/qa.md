@@ -1,6 +1,6 @@
 # Catalog Card Grid: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#summary` → **12 CARDS** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#summary` → **12 CARDS** after the actions below.
 
 1. Value `#cols` with value `4`.
 2. Value `#rows` with value `3`.
