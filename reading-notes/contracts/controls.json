@@ -1,0 +1,71 @@
+{
+  "component": "reading-notes",
+  "controls": [
+    {
+      "id": "book",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "60",
+        "placeholder": "My current book"
+      }
+    },
+    {
+      "id": "page",
+      "tag": "input",
+      "attributes": {
+        "type": "number",
+        "min": "0",
+        "max": "2000",
+        "placeholder": "Page"
+      }
+    },
+    {
+      "id": "text",
+      "tag": "textarea",
+      "attributes": {
+        "maxlength": "500",
+        "placeholder": "Write your own thought…"
+      }
+    },
+    {
+      "id": "save",
+      "tag": "button",
+      "attributes": {
+        "type": "submit"
+      },
+      "label": "Add note"
+    },
+    {
+      "id": "cancel",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Cancel edit"
+    },
+    {
+      "id": "search",
+      "tag": "input",
+      "attributes": {
+        "type": "search",
+        "placeholder": "Book or reflection"
+      }
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Undo removal"
+    },
+    {
+      "id": "download",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Download notes"
+    }
+  ]
+}
