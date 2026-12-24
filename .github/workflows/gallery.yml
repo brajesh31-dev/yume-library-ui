@@ -12,11 +12,19 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - name: Verify complete source contracts and edition tally
+        run: |
+          node tools/verify-premium-contracts.cjs
+          node tools/verify-doc-links.cjs
+          node tools/verify-security.cjs
+          node tools/verify-new-models.cjs
+          node tools/verify-fixture-inputs.cjs
+          node tools/verify-directory-snapshot.cjs
       - name: Install browser test runtime
         run: |
           npm install --prefix "$RUNNER_TEMP/yume-browser" --ignore-scripts --no-audit --no-fund playwright@1.56.0
@@ -25,12 +33,19 @@ jobs:
         run: |
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/yume-browser/node_modules/playwright"
           node tools/verify-all.cjs
+          node tools/test-premium-new-controls.cjs
+          node tools/test-premium-examples.cjs
       - name: Verify clean package installs
         run: bash tools/verify-pack.sh
       - name: Assemble gallery
         run: |
           mkdir _site
           node -e 'const fs=require("node:fs");for(const file of require("./package.json").files)fs.cpSync(file,"_site/"+file,{recursive:true})'
+      - name: Verify actual assembled gallery interactions
+        run: |
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/yume-browser/node_modules/playwright"
+          COMPONENT_ROOT="$PWD/_site" node tools/test-premium-new-controls.cjs
+          EXAMPLE_ROOT="$PWD/_site" node tools/test-premium-examples.cjs
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: _site
