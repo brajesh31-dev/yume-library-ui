@@ -1,0 +1,34 @@
+{
+  "component": "paper-swatch-index",
+  "controls": [
+    {
+      "id": "query",
+      "tag": "input",
+      "attributes": {
+        "type": "search"
+      }
+    },
+    {
+      "id": "shade",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "All",
+          "label": "All",
+          "selected": false
+        },
+        {
+          "value": "Blue",
+          "label": "Blue",
+          "selected": false
+        },
+        {
+          "value": "Rose",
+          "label": "Rose",
+          "selected": false
+        }
+      ]
+    }
+  ]
+}
