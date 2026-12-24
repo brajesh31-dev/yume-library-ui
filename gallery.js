@@ -115,6 +115,57 @@
     q('#count').textContent =
       count + ' ' + (count === 1 ? 'chapter' : 'chapters') + (term ? ' found' : '');
   });
+  // The public collection index is separate from the six local chapter cards.
+  // Filter existing static links; never interpret search text as markup or a URL.
+  const collectionSearch = q('#collection-search');
+  const collectionGroup = q('#collection-group');
+  const collectionReset = q('#collection-reset');
+  const collectionSections = [...document.querySelectorAll('.collection-wave')];
+  const normalizeSearch = (value) =>
+    value
+      .normalize('NFKD')
+      .replace(/\p{M}/gu, '')
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}]+/gu, ' ')
+      .trim();
+  const collectionItems = collectionSections.flatMap((section) =>
+    [...section.querySelectorAll('[data-library]')].map((element) => ({
+      element,
+      group: section.id === 'collection-original' ? 'original' : 'trending',
+      searchable: normalizeSearch(element.dataset.library + ' ' + element.textContent),
+      controls: Number(element.dataset.controls)
+    }))
+  );
+  function filterCollection() {
+    const terms = normalizeSearch(collectionSearch.value).split(' ').filter(Boolean);
+    let count = 0;
+    let controls = 0;
+    for (const item of collectionItems) {
+      const inGroup = collectionGroup.value === 'all' || collectionGroup.value === item.group;
+      const match = inGroup && terms.every((term) => item.searchable.includes(term));
+      item.element.hidden = !match;
+      if (match) {
+        count++;
+        controls += item.controls;
+      }
+    }
+    for (const section of collectionSections) {
+      section.hidden = !section.querySelector('[data-library]:not([hidden])');
+    }
+    q('#collection-count').textContent =
+      count + (count === 1 ? ' library' : ' libraries') + ' · ' +
+      controls.toLocaleString('en-US') + (controls === 1 ? ' control' : ' controls');
+    q('#collection-empty').hidden = count !== 0;
+  }
+  collectionSearch.addEventListener('input', filterCollection);
+  collectionGroup.addEventListener('change', filterCollection);
+  collectionReset.addEventListener('click', () => {
+    collectionSearch.value = '';
+    collectionGroup.value = 'all';
+    filterCollection();
+    collectionSearch.focus();
+  });
+  filterCollection();
   function fit() {
     try {
       const doc = iframe.contentDocument;
