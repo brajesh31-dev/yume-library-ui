@@ -1,6 +1,6 @@
 # Reading Lamp: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#size-out` → **24 px** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#size-out` → **24 px** after the actions below.
 
 1. Value `#size` with value `24`.
 
