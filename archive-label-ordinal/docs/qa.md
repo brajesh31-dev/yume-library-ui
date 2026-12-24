@@ -1,6 +1,6 @@
 # Archive Label Ordinal: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#list .card` → **Leaf slip / 1** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#list .card` → **Leaf slip / 1** after the actions below.
 
 1. Value `#sort` with value `number`.
 
