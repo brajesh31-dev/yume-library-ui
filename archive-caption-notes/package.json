@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-archive-caption-notes",
+  "version": "0.1.0",
+  "description": "Add, remove and restore purely fictional decorative paper captions.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "archive-caption-notes.css",
+    "archive-caption-notes.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "archive-caption-notes"
+  }
+}
