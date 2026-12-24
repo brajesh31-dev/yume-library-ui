@@ -1,0 +1,8 @@
+{
+  "component": "exhibit-emblem-conflict",
+  "controlDefaults": {
+    "first": {},
+    "second": {}
+  },
+  "stateDescription": "Two independently selected motifs must be distinct; equality reports conflict without changing values."
+}
