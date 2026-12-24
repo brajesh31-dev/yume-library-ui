@@ -1,0 +1,20 @@
+{
+  "name": "@brajesh31-dev/yume-paper-ribbon-comparison",
+  "version": "0.1.0",
+  "description": "Compare two decorative paper ribbon lengths and signed difference.",
+  "license": "MIT",
+  "private": true,
+  "files": [
+    "index.html",
+    "paper-ribbon-comparison.css",
+    "paper-ribbon-comparison.js",
+    "README.md",
+    "LICENSE",
+    "assets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brajesh31-dev/yume-library-ui.git",
+    "directory": "paper-ribbon-comparison"
+  }
+}
