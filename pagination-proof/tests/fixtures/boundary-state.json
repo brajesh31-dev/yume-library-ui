@@ -1,0 +1,15 @@
+{
+  "component": "pagination-proof",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#group",
+      "value": "4"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "No such group"
+  }
+}
