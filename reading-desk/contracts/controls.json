@@ -1,0 +1,96 @@
+{
+  "component": "reading-desk",
+  "controls": [
+    {
+      "id": "size",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "14",
+        "max": "28",
+        "value": "18"
+      }
+    },
+    {
+      "id": "line",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "1.2",
+        "max": "2.2",
+        "step": ".1",
+        "value": "1.6"
+      }
+    },
+    {
+      "id": "width",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "24",
+        "max": "60",
+        "value": "44"
+      }
+    },
+    {
+      "id": "font",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "serif",
+          "label": "Serif",
+          "selected": false
+        },
+        {
+          "value": "sans",
+          "label": "Sans-serif",
+          "selected": false
+        },
+        {
+          "value": "mono",
+          "label": "Monospace",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "theme",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "paper",
+          "label": "Warm paper",
+          "selected": false
+        },
+        {
+          "value": "night",
+          "label": "Night",
+          "selected": false
+        },
+        {
+          "value": "contrast",
+          "label": "High contrast",
+          "selected": false
+        }
+      ]
+    },
+    {
+      "id": "download",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Download CSS"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {
+        "type": "button"
+      },
+      "label": "Restore page"
+    }
+  ]
+}
