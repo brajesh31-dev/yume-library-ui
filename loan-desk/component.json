@@ -1,0 +1,17 @@
+{
+  "slug": "loan-desk",
+  "title": "Loan Slip",
+  "category": "Calendar model",
+  "description": "Create a fictional loan with calculated due date, return and undo.",
+  "package": "@brajesh31-dev/yume-loan-desk",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "loan-desk.css",
+  "script": "loan-desk.js",
+  "art": "assets/loan-librarian.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
