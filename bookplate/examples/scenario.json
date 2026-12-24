@@ -1,0 +1,16 @@
+{
+  "component": "bookplate",
+  "title": "Bookplate Press",
+  "description": "Set fictional label Moon paper; owner text becomes Moon paper. Try only imaginary text.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#name",
+      "value": "Moon paper"
+    }
+  ],
+  "expected": {
+    "selector": "#owner",
+    "text": "Moon paper"
+  }
+}
