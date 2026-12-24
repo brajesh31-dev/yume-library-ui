@@ -1,0 +1,16 @@
+{
+  "component": "reading-notes",
+  "title": "Margin Notes",
+  "description": "Search nonexistent fictional sample for zero of two notes; clear to restore both. Never use real private reading notes.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#search",
+      "value": "nonexistent sample"
+    }
+  ],
+  "expected": {
+    "selector": "#count",
+    "text": "0 / 2 NOTES"
+  }
+}
