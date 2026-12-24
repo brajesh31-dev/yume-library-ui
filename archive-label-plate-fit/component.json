@@ -1,0 +1,17 @@
+{
+  "slug": "archive-label-plate-fit",
+  "title": "Archive Label Plate Fit",
+  "category": "Print / geometry",
+  "description": "Check whether sample paper label fits a plate with optional rotation.",
+  "package": "@brajesh31-dev/yume-archive-label-plate-fit",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "archive-label-plate-fit.css",
+  "script": "archive-label-plate-fit.js",
+  "art": "assets/archive-label-plate-fit.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
