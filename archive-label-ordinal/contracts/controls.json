@@ -1,0 +1,22 @@
+{
+  "component": "archive-label-ordinal",
+  "controls": [
+    {
+      "id": "sort",
+      "tag": "select",
+      "attributes": {},
+      "options": [
+        {
+          "value": "title",
+          "label": "Title",
+          "selected": false
+        },
+        {
+          "value": "number",
+          "label": "Ordinal",
+          "selected": false
+        }
+      ]
+    }
+  ]
+}
