@@ -1,0 +1,27 @@
+{
+  "component": "archive-caption-notes",
+  "controls": [
+    {
+      "id": "caption",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "40",
+        "value": "Moon paper"
+      }
+    },
+    {
+      "id": "add",
+      "tag": "button",
+      "attributes": {},
+      "label": "Add caption"
+    },
+    {
+      "id": "undo",
+      "tag": "button",
+      "attributes": {
+        "disabled": null
+      },
+      "label": "Restore removal"
+    }
+  ]
+}
