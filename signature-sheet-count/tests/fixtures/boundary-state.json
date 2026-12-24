@@ -1,0 +1,15 @@
+{
+  "component": "signature-sheet-count",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#pages",
+      "value": "16"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "2 signatures / 0 blanks"
+  }
+}
