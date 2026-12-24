@@ -1,0 +1,13 @@
+{
+  "component": "folio-digit-total",
+  "controls": [
+    {
+      "id": "digits",
+      "tag": "input",
+      "attributes": {
+        "maxlength": "4",
+        "value": "1234"
+      }
+    }
+  ]
+}
