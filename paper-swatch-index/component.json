@@ -1,0 +1,17 @@
+{
+  "slug": "paper-swatch-index",
+  "title": "Paper Swatch Index",
+  "category": "Archive / paper",
+  "description": "Filter fixed sample paper swatch labels by shade and literal title.",
+  "package": "@brajesh31-dev/yume-paper-swatch-index",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "paper-swatch-index.css",
+  "script": "paper-swatch-index.js",
+  "art": "assets/paper-swatch-index.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
