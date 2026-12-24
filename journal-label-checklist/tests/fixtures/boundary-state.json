@@ -1,0 +1,14 @@
+{
+  "component": "journal-label-checklist",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#clear"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "0/5 READY"
+  }
+}
