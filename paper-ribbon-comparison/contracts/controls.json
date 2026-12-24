@@ -1,0 +1,25 @@
+{
+  "component": "paper-ribbon-comparison",
+  "controls": [
+    {
+      "id": "a",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "10",
+        "max": "100",
+        "value": "60"
+      }
+    },
+    {
+      "id": "b",
+      "tag": "input",
+      "attributes": {
+        "type": "range",
+        "min": "10",
+        "max": "100",
+        "value": "45"
+      }
+    }
+  ]
+}
