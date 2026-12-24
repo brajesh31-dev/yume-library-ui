@@ -1,0 +1,16 @@
+{
+  "component": "shelf-index",
+  "title": "Shelf Index",
+  "description": "Enter aria moss into search, observe two of six fictional titles. Reset filters restores six.",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#search",
+      "value": "aria moss"
+    }
+  ],
+  "expected": {
+    "selector": "#count",
+    "text": "2 / 6 BOOKS"
+  }
+}
