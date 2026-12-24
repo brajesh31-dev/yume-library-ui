@@ -10,7 +10,15 @@
     "catalog-card-grid.js",
     "README.md",
     "LICENSE",
-    "assets"
+    "assets",
+    "component.json",
+    "API.md",
+    "contracts",
+    "types",
+    "design",
+    "docs",
+    "examples",
+    "tests"
   ],
   "repository": {
     "type": "git",
