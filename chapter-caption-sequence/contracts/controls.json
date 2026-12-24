@@ -1,0 +1,17 @@
+{
+  "component": "chapter-caption-sequence",
+  "controls": [
+    {
+      "id": "check",
+      "tag": "button",
+      "attributes": {},
+      "label": "Check order"
+    },
+    {
+      "id": "reset",
+      "tag": "button",
+      "attributes": {},
+      "label": "Restore shuffle"
+    }
+  ]
+}
