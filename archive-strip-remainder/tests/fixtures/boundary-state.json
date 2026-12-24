@@ -1,0 +1,15 @@
+{
+  "component": "archive-strip-remainder",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#sheet",
+      "value": "60"
+    }
+  ],
+  "expected": {
+    "selector": "#result",
+    "text": "5 strips / 0 mm left"
+  }
+}
