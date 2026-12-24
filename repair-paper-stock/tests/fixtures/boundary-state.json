@@ -1,0 +1,15 @@
+{
+  "component": "repair-paper-stock",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "value",
+      "selector": "#sheets",
+      "value": "25"
+    }
+  ],
+  "expected": {
+    "selector": "#remain",
+    "text": "7 sheets over"
+  }
+}
