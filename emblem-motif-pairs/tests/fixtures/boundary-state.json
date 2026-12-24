@@ -1,0 +1,14 @@
+{
+  "component": "emblem-motif-pairs",
+  "after": "examples/scenario.json",
+  "actions": [
+    {
+      "kind": "click",
+      "selector": "#reset"
+    }
+  ],
+  "expected": {
+    "selector": "#summary",
+    "text": "0/3 PAIRS"
+  }
+}
