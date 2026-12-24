@@ -1,6 +1,6 @@
 # Ribbon Mark: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#progress-text` → **25.0% READ** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#progress-text` → **25.0% READ** after the actions below.
 
 1. Value `#total` with value `200`.
 2. Value `#current` with value `50`.
