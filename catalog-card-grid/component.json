@@ -1,0 +1,17 @@
+{
+  "slug": "catalog-card-grid",
+  "title": "Catalog Card Grid",
+  "category": "Print / layout",
+  "description": "Arrange fictional catalog card proof in rectangular grid.",
+  "package": "@brajesh31-dev/yume-catalog-card-grid",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "style": "catalog-card-grid.css",
+  "script": "catalog-card-grid.js",
+  "art": "assets/catalog-card-grid.webp",
+  "example": "examples/index.html",
+  "exampleScenario": "examples/scenario.json",
+  "contracts": "contracts/controls.json",
+  "browserTest": "tests/example.cjs",
+  "staticTest": "tests/contract.test.cjs"
+}
