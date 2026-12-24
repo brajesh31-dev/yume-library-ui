@@ -1,6 +1,6 @@
 # Jacket Margin Proof: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#result` → **4800 mm²** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#result` → **4800 mm²** after the actions below.
 
 1. Value `#width` with value `100`.
 2. Value `#height` with value `80`.
