@@ -1,6 +1,6 @@
 # Binding Ribbon Allocation: actual verification checklist
 
-Target existing scenario plus independent example. The original browser test suite remains unchanged. New example target is `#left` → **9 cm remaining** after the actions below.
+Target existing scenario plus independent example. The original six functional tests remain unchanged. New example target is `#left` → **9 cm remaining** after the actions below.
 
 1. Value `#rose` with value `12`.
 2. Value `#blue` with value `9`.
