@@ -1,17 +1,17 @@
 {
   "approvedHead": "ce1381a72bc758f89d8c46160d73ff0dbfa6924e",
   "originalMain": "a1b92d7eec6fb5ab9146d436c72140ca87586d23",
-  "directoryHtmlSha256": "0cdd73202885e4db850b2a940634cc885c969973e53b72174b3367ddc902fdf7",
+  "directoryHtmlSha256": "31d311fb48666fbfdaf208c99247809c88a0c99db6e58842c2e220b36b23a33a",
   "directoryJsSha256": "520cc6adaafec12e8182ec6e56ebb260ee2629074f9c1334e136ab246bdcd84d",
-  "directoryReadmeSha256": "cb9febae432758c92faf6c451f0af464e7bfc432ef73fa819bf226822d90b57e",
-  "approvedTestSha256": "2ecfd59227fdd5a6a46de21a6c068722213caaa5aec8790d5a63512c7f135d91",
+  "directoryReadmeSha256": "04350bc1100db4b1c6a7fe6719fde95fc26dd7c903bbf5be1445fb90313941c2",
+  "approvedTestSha256": "0b1665eddf079279fc90f0cb13e3fd37657de142cfcd1435f48b2408d0f61695",
   "galleryCssSha256": "fd5b7cd9cddacba9cf753f696a5f981f7525f4f0f7afd769cd52982ba3100f66",
   "libraries": 41,
-  "controls": 1129,
+  "controls": 1157,
   "originalLibraries": 10,
   "originalControls": 265,
   "trendingLibraries": 31,
-  "trendingControls": 864,
+  "trendingControls": 892,
   "localCandidateControls": 25,
   "unpublishedNewControls": 19,
   "priorApproved": {
@@ -28,7 +28,7 @@
     "trendingLibraries": 30,
     "trendingControls": 789
   },
-  "actualPublishedDirectoryHead": "07f7ec322542ee6550e4216f51dc09017fab2489",
+  "actualPublishedDirectoryHead": "bd72a31918dfaf09b66d93da33f4b3cb3283f186",
   "directoryDeploymentPending": true,
   "plannedFinalControls": 97,
   "editionOne": {
@@ -75,6 +75,15 @@
       "addedLibraries": 0,
       "pagesRun": 51771381423,
       "deployedHead": "4057ab4273dfcb3f76572f4df37d2e3ee04d892b"
+    },
+    {
+      "slug": "witch-letter-atelier-fan-ui",
+      "before": 69,
+      "after": 97,
+      "addedLibraries": 0,
+      "pagesRun": 51788504811,
+      "deployedHead": "e2584b15450580b865066db356fbb3fb65d6bd62",
+      "productionReleasePending": true
     }
   ],
   "priorDirectorySnapshot": {
@@ -95,5 +104,24 @@
     "deployedHead": "07f7ec322542ee6550e4216f51dc09017fab2489",
     "pagesRun": 51758604197
   },
-  "snapshotTimeUtc": "2026-12-25T10:40:14Z"
+  "snapshotTimeUtc": "2026-12-25T13:05:29Z",
+  "latestPriorDirectorySnapshot": {
+    "directoryHtmlSha256": "0cdd73202885e4db850b2a940634cc885c969973e53b72174b3367ddc902fdf7",
+    "directoryJsSha256": "520cc6adaafec12e8182ec6e56ebb260ee2629074f9c1334e136ab246bdcd84d",
+    "directoryReadmeSha256": "cb9febae432758c92faf6c451f0af464e7bfc432ef73fa819bf226822d90b57e",
+    "approvedTestSha256": "2ecfd59227fdd5a6a46de21a6c068722213caaa5aec8790d5a63512c7f135d91",
+    "galleryCssSha256": "fd5b7cd9cddacba9cf753f696a5f981f7525f4f0f7afd769cd52982ba3100f66",
+    "libraries": 41,
+    "controls": 1129,
+    "originalLibraries": 10,
+    "originalControls": 265,
+    "trendingLibraries": 31,
+    "trendingControls": 864,
+    "snapshotDate": "2026-12-25",
+    "snapshotTimeUtc": "2026-12-25T10:40:14Z",
+    "actualPublishedDirectoryHead": "07f7ec322542ee6550e4216f51dc09017fab2489",
+    "directoryDeploymentPending": true,
+    "deployedHead": "bd72a31918dfaf09b66d93da33f4b3cb3283f186",
+    "pagesRun": 51772389237
+  }
 }
