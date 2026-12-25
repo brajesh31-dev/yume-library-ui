@@ -1,17 +1,17 @@
 {
   "approvedHead": "ce1381a72bc758f89d8c46160d73ff0dbfa6924e",
   "originalMain": "a1b92d7eec6fb5ab9146d436c72140ca87586d23",
-  "directoryHtmlSha256": "d7830f20a50f37f0c514440ecd36debe4b2e48d719734cd1b9cf067c49bb0e56",
+  "directoryHtmlSha256": "3865d2cb0c2d5a9e5bb24be0195dce7443fd73d2d466d188ef79b4e6004b0d21",
   "directoryJsSha256": "520cc6adaafec12e8182ec6e56ebb260ee2629074f9c1334e136ab246bdcd84d",
-  "directoryReadmeSha256": "c37a197b1df53eccd4d79a7bd693bbed8e3a26d306b1cb4d0776cee6f7135f59",
-  "approvedTestSha256": "53d41388e053abec43ca62503bb2716f0768ca78de2a5442bbc30dd451620912",
+  "directoryReadmeSha256": "833ca39c58c135d49a928b41e1095b2176dd565b405eab6f517c4c2403ab2d16",
+  "approvedTestSha256": "065e7423de47bdfcc8f367893d89c17261f397ce5882303bf87d6bd7fc9e81ac",
   "galleryCssSha256": "fd5b7cd9cddacba9cf753f696a5f981f7525f4f0f7afd769cd52982ba3100f66",
-  "libraries": 40,
-  "controls": 1054,
+  "libraries": 41,
+  "controls": 1094,
   "originalLibraries": 10,
   "originalControls": 265,
-  "trendingLibraries": 30,
-  "trendingControls": 789,
+  "trendingLibraries": 31,
+  "trendingControls": 829,
   "localCandidateControls": 25,
   "unpublishedNewControls": 19,
   "priorApproved": {
@@ -28,7 +28,37 @@
     "trendingLibraries": 30,
     "trendingControls": 789
   },
-  "actualPublishedDirectoryHead": "addfc0c8c0f849a61f14748ccb23433b64792849",
+  "actualPublishedDirectoryHead": "0a83486f3a03f97e178ced2d472e502afa605099",
   "directoryDeploymentPending": true,
-  "plannedFinalControls": 97
+  "plannedFinalControls": 97,
+  "editionOne": {
+    "directoryHtmlSha256": "d7830f20a50f37f0c514440ecd36debe4b2e48d719734cd1b9cf067c49bb0e56",
+    "directoryJsSha256": "520cc6adaafec12e8182ec6e56ebb260ee2629074f9c1334e136ab246bdcd84d",
+    "directoryReadmeSha256": "c37a197b1df53eccd4d79a7bd693bbed8e3a26d306b1cb4d0776cee6f7135f59",
+    "approvedTestSha256": "53d41388e053abec43ca62503bb2716f0768ca78de2a5442bbc30dd451620912",
+    "galleryCssSha256": "fd5b7cd9cddacba9cf753f696a5f981f7525f4f0f7afd769cd52982ba3100f66",
+    "libraries": 40,
+    "controls": 1054,
+    "originalLibraries": 10,
+    "originalControls": 265,
+    "trendingLibraries": 30,
+    "trendingControls": 789
+  },
+  "snapshotDate": "2026-12-25",
+  "verifiedIncrements": [
+    {
+      "slug": "polar-opposites-fan-ui",
+      "before": 25,
+      "after": 29,
+      "addedLibraries": 0,
+      "pagesRun": 51640982040
+    },
+    {
+      "slug": "witch-letter-atelier-fan-ui",
+      "before": 0,
+      "after": 36,
+      "addedLibraries": 1,
+      "pagesRun": 51757760364
+    }
+  ]
 }
