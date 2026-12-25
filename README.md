@@ -4,7 +4,7 @@
 
 **Edition 1: 25 independently functioning source controls · 26 original generated manga illustrations · static local software with no runtime dependencies**
 
-**Edition 1 contains 25 controls toward the planned final 97-control library. The 40-repository directory will total 1,054 live controls only after this edition passes its gated Pages deployment; prior live snapshot was 1,035.**
+**Edition 1 contains 25 controls toward the planned final 97-control library. The independently verified collection snapshot dated 25 December 2026 covers 41 public galleries with 1,094 interactive controls; the refreshed directory itself remains subject to its gated Pages deployment.**
 
 [Live gallery](https://brajesh31-dev.github.io/yume-library-ui/) · [Source repository](https://github.com/brajesh31-dev/yume-library-ui)
 
@@ -390,7 +390,7 @@ The existing Pages workflow retains the original browser and clean archive gates
 
 ## Collection directory
 
-[Open the illustrated collection index](https://brajesh31-dev.github.io/yume-library-ui/#collection-title). This edition’s directory snapshot contains 40 repositories and 1,054 working controls on successful deployment: 10 original manga libraries (265 controls) and 30 trending-anime fan libraries (789 controls). The preceding verified-live snapshot contained 1,035; this change adds only Yume’s 19 new controls. Each entry has a text design reference, its public live gallery, its source repository, and the actual component count.
+[Open the illustrated collection index](https://brajesh31-dev.github.io/yume-library-ui/#collection-title). The collection snapshot dated 25 December 2026 records 41 independently verified public galleries and 1,094 working controls: 10 original manga libraries (265 controls) and 31 trending-anime fan libraries (829 controls). The previously approved snapshot contained 40 galleries and 1,035 controls; Yume’s edition added 19 (40 / 1,054), then Polar Opposites added four verified controls (40 / 1,058), and Witch Letter Atelier added one verified gallery with 36 controls (41 / 1,094). Prepared or unpublished controls, including additional Witch Letter Atelier work not yet deployed, Second Chance Guild Hall, and the separate Rumble Press collection, are excluded. The refreshed directory is only published after its own verification and deployment gates pass. Each entry has a text design reference, its public live gallery, its source repository, and the actual component count.
 
 Filter the original/trending wave or search by title, repository slug, or visual theme; the count of matching libraries and their total controls updates immediately. Clear collection filters restores all entries. The full link directory remains readable without scripting. The six original Yume controls retain their independent search and live preview alongside nineteen added distinct paper models. This directory does not claim unfinished upgrades or package/release availability for the linked repositories.
 
