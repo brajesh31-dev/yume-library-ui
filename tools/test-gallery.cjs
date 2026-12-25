@@ -70,7 +70,7 @@ const root = path.resolve(__dirname, '..'),
         ['love-unseen-fan-ui', 25],
         ['classroom-of-the-elite-fan-ui', 25],
         ['agents-of-four-seasons-fan-ui', 25],
-        ['polar-opposites-fan-ui', 25],
+        ['polar-opposites-fan-ui', 29],
         ['inept-villainess-fan-ui', 25],
         ['jaadugar-fan-ui', 25],
         ['akane-banashi-fan-ui', 25],
@@ -82,9 +82,10 @@ const root = path.resolve(__dirname, '..'),
         ['cold-sato-san-fan-ui', 25],
         ['detective-is-already-dead-fan-ui', 58],
         ['wild-last-boss-fan-ui', 31],
+        ['witch-letter-atelier-fan-ui', 36],
       ];
       const collectionItems = page.locator('.collection-list > li');
-      assert.equal(await collectionItems.count(), 40);
+      assert.equal(await collectionItems.count(), 41);
       const actualLibraries = await collectionItems.evaluateAll((items) =>
         items.map((item) => ({
           slug: item.dataset.library,
@@ -99,11 +100,15 @@ const root = path.resolve(__dirname, '..'),
         demo: 'https://brajesh31-dev.github.io/' + slug + '/',
         source: 'https://github.com/brajesh31-dev/' + slug
       })));
-      assert.equal(await page.locator('.collection-demo').count(), 40);
-      assert.equal(await page.locator('.collection-source').count(), 40);
-      assert.equal(await page.locator('#collection-count').textContent(), '40 libraries · 1,054 controls');
+      assert.equal(new Set(actualLibraries.map((row) => row.slug)).size, 41);
+      assert.equal(new Set(actualLibraries.map((row) => row.demo)).size, 41);
+      assert.equal(new Set(actualLibraries.map((row) => row.source)).size, 41);
+      assert.equal(actualLibraries.some((row) => /laid-off-mage|second-chance-guild|rumble-press/.test(row.slug)), false);
+      assert.equal(await page.locator('.collection-demo').count(), 41);
+      assert.equal(await page.locator('.collection-source').count(), 41);
+      assert.equal(await page.locator('#collection-count').textContent(), '41 libraries · 1,094 controls');
       assert.equal(await page.locator('#collection-original li').count(), 10);
-      assert.equal(await page.locator('#collection-trending li').count(), 30);
+      assert.equal(await page.locator('#collection-trending li').count(), 31);
       assert.equal(
         await page.locator('img').evaluateAll(async (imgs) => {
           imgs.forEach((i) => (i.loading = 'eager'));
@@ -131,8 +136,8 @@ const root = path.resolve(__dirname, '..'),
       assert.equal(await page.locator('#collection-empty').isVisible(), true);
       assert.equal(await page.locator('#collection-count').textContent(), '0 libraries · 0 controls');
       await collectionSearch.fill('');
-      assert.equal(await page.locator('.collection-list > li:visible').count(), 30);
-      assert.equal(await page.locator('#collection-count').textContent(), '30 libraries · 789 controls');
+      assert.equal(await page.locator('.collection-list > li:visible').count(), 31);
+      assert.equal(await page.locator('#collection-count').textContent(), '31 libraries · 829 controls');
       await collectionSearch.fill('Detective');
       assert.equal(await page.locator('#collection-count').textContent(), '1 library · 58 controls');
       assert.equal(await page.locator('.collection-source:visible').getAttribute('href'),
@@ -142,14 +147,22 @@ const root = path.resolve(__dirname, '..'),
       assert.equal(await page.locator('.collection-source:visible').getAttribute('href'),
         'https://github.com/brajesh31-dev/wild-last-boss-fan-ui');
       assert.equal(await page.locator('#collection-empty').isVisible(), false);
+      await collectionSearch.fill('Witch Letter Atelier');
+      assert.equal(await page.locator('#collection-count').textContent(), '1 library · 36 controls');
+      assert.equal(await page.locator('.collection-demo:visible').getAttribute('href'),
+        'https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/');
+      await collectionSearch.fill('Polar Opposites');
+      assert.equal(await page.locator('#collection-count').textContent(), '1 library · 29 controls');
+      assert.equal(await page.locator('.collection-source:visible').getAttribute('href'),
+        'https://github.com/brajesh31-dev/polar-opposites-fan-ui');
       await collectionSearch.fill('no matching collection title');
       assert.equal(await page.locator('#collection-empty').isVisible(), true);
       assert.equal(await page.locator('#collection-count').textContent(), '0 libraries · 0 controls');
       await page.getByRole('button', { name: 'Clear collection filters' }).press('Enter');
       assert.equal(await collectionSearch.inputValue(), '');
       assert.equal(await collectionGroup.inputValue(), 'all');
-      assert.equal(await page.locator('#collection-count').textContent(), '40 libraries · 1,054 controls');
-      assert.equal(await page.locator('.collection-list > li:visible').count(), 40);
+      assert.equal(await page.locator('#collection-count').textContent(), '41 libraries · 1,094 controls');
+      assert.equal(await page.locator('.collection-list > li:visible').count(), 41);
       assert.equal(await page.evaluate(() => document.activeElement.id), 'collection-search');
       assert.equal(await page.locator('.card:visible').count(), 25);
       await page.getByLabel('Find a chapter').fill('typography');
