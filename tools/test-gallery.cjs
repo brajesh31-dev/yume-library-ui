@@ -55,7 +55,7 @@ const root = path.resolve(__dirname, '..'),
         ['apothecary-diaries-fan-ui', 25],
         ['blue-box-fan-ui', 25],
         ['ranma-half-fan-ui', 25],
-        ['frieren-fan-ui', 25],
+        ['frieren-fan-ui', 27],
         ['black-clover-fan-ui', 25],
         ['dragon-ball-super-fan-ui', 25],
         ['firefly-wedding-fan-ui', 25],
@@ -82,7 +82,7 @@ const root = path.resolve(__dirname, '..'),
         ['cold-sato-san-fan-ui', 25],
         ['detective-is-already-dead-fan-ui', 58],
         ['wild-last-boss-fan-ui', 31],
-        ['witch-letter-atelier-fan-ui', 36],
+        ['witch-letter-atelier-fan-ui', 69],
       ];
       const collectionItems = page.locator('.collection-list > li');
       assert.equal(await collectionItems.count(), 41);
@@ -106,7 +106,7 @@ const root = path.resolve(__dirname, '..'),
       assert.equal(actualLibraries.some((row) => /laid-off-mage|second-chance-guild|rumble-press/.test(row.slug)), false);
       assert.equal(await page.locator('.collection-demo').count(), 41);
       assert.equal(await page.locator('.collection-source').count(), 41);
-      assert.equal(await page.locator('#collection-count').textContent(), '41 libraries · 1,094 controls');
+      assert.equal(await page.locator('#collection-count').textContent(), '41 libraries · 1,129 controls');
       assert.equal(await page.locator('#collection-original li').count(), 10);
       assert.equal(await page.locator('#collection-trending li').count(), 31);
       assert.equal(
@@ -137,7 +137,7 @@ const root = path.resolve(__dirname, '..'),
       assert.equal(await page.locator('#collection-count').textContent(), '0 libraries · 0 controls');
       await collectionSearch.fill('');
       assert.equal(await page.locator('.collection-list > li:visible').count(), 31);
-      assert.equal(await page.locator('#collection-count').textContent(), '31 libraries · 829 controls');
+      assert.equal(await page.locator('#collection-count').textContent(), '31 libraries · 864 controls');
       await collectionSearch.fill('Detective');
       assert.equal(await page.locator('#collection-count').textContent(), '1 library · 58 controls');
       assert.equal(await page.locator('.collection-source:visible').getAttribute('href'),
@@ -148,9 +148,16 @@ const root = path.resolve(__dirname, '..'),
         'https://github.com/brajesh31-dev/wild-last-boss-fan-ui');
       assert.equal(await page.locator('#collection-empty').isVisible(), false);
       await collectionSearch.fill('Witch Letter Atelier');
-      assert.equal(await page.locator('#collection-count').textContent(), '1 library · 36 controls');
+      assert.equal(await page.locator('#collection-count').textContent(), '1 library · 69 controls');
       assert.equal(await page.locator('.collection-demo:visible').getAttribute('href'),
         'https://brajesh31-dev.github.io/witch-letter-atelier-fan-ui/');
+      await collectionSearch.fill('Frieren');
+      assert.equal(await page.locator('.collection-list > li:visible').count(), 1);
+      assert.equal(await page.locator('#collection-count').textContent(), '1 library · 27 controls');
+      assert.equal(await page.locator('.collection-demo:visible').getAttribute('href'),
+        'https://brajesh31-dev.github.io/frieren-fan-ui/');
+      assert.equal(await page.locator('.collection-source:visible').getAttribute('href'),
+        'https://github.com/brajesh31-dev/frieren-fan-ui');
       await collectionSearch.fill('Polar Opposites');
       assert.equal(await page.locator('#collection-count').textContent(), '1 library · 29 controls');
       assert.equal(await page.locator('.collection-source:visible').getAttribute('href'),
@@ -161,7 +168,7 @@ const root = path.resolve(__dirname, '..'),
       await page.getByRole('button', { name: 'Clear collection filters' }).press('Enter');
       assert.equal(await collectionSearch.inputValue(), '');
       assert.equal(await collectionGroup.inputValue(), 'all');
-      assert.equal(await page.locator('#collection-count').textContent(), '41 libraries · 1,094 controls');
+      assert.equal(await page.locator('#collection-count').textContent(), '41 libraries · 1,129 controls');
       assert.equal(await page.locator('.collection-list > li:visible').count(), 41);
       assert.equal(await page.evaluate(() => document.activeElement.id), 'collection-search');
       assert.equal(await page.locator('.card:visible').count(), 25);
