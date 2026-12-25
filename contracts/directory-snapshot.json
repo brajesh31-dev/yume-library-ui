@@ -1,17 +1,17 @@
 {
   "approvedHead": "ce1381a72bc758f89d8c46160d73ff0dbfa6924e",
   "originalMain": "a1b92d7eec6fb5ab9146d436c72140ca87586d23",
-  "directoryHtmlSha256": "3865d2cb0c2d5a9e5bb24be0195dce7443fd73d2d466d188ef79b4e6004b0d21",
+  "directoryHtmlSha256": "0cdd73202885e4db850b2a940634cc885c969973e53b72174b3367ddc902fdf7",
   "directoryJsSha256": "520cc6adaafec12e8182ec6e56ebb260ee2629074f9c1334e136ab246bdcd84d",
-  "directoryReadmeSha256": "833ca39c58c135d49a928b41e1095b2176dd565b405eab6f517c4c2403ab2d16",
-  "approvedTestSha256": "065e7423de47bdfcc8f367893d89c17261f397ce5882303bf87d6bd7fc9e81ac",
+  "directoryReadmeSha256": "cb9febae432758c92faf6c451f0af464e7bfc432ef73fa819bf226822d90b57e",
+  "approvedTestSha256": "2ecfd59227fdd5a6a46de21a6c068722213caaa5aec8790d5a63512c7f135d91",
   "galleryCssSha256": "fd5b7cd9cddacba9cf753f696a5f981f7525f4f0f7afd769cd52982ba3100f66",
   "libraries": 41,
-  "controls": 1094,
+  "controls": 1129,
   "originalLibraries": 10,
   "originalControls": 265,
   "trendingLibraries": 31,
-  "trendingControls": 829,
+  "trendingControls": 864,
   "localCandidateControls": 25,
   "unpublishedNewControls": 19,
   "priorApproved": {
@@ -28,7 +28,7 @@
     "trendingLibraries": 30,
     "trendingControls": 789
   },
-  "actualPublishedDirectoryHead": "0a83486f3a03f97e178ced2d472e502afa605099",
+  "actualPublishedDirectoryHead": "07f7ec322542ee6550e4216f51dc09017fab2489",
   "directoryDeploymentPending": true,
   "plannedFinalControls": 97,
   "editionOne": {
@@ -59,6 +59,41 @@
       "after": 36,
       "addedLibraries": 1,
       "pagesRun": 51757760364
+    },
+    {
+      "slug": "frieren-fan-ui",
+      "before": 25,
+      "after": 27,
+      "addedLibraries": 0,
+      "pagesRun": 51770340060,
+      "deployedHead": "59b95839ade035f9b05ab1751e4d3e773096fc34"
+    },
+    {
+      "slug": "witch-letter-atelier-fan-ui",
+      "before": 36,
+      "after": 69,
+      "addedLibraries": 0,
+      "pagesRun": 51771381423,
+      "deployedHead": "4057ab4273dfcb3f76572f4df37d2e3ee04d892b"
     }
-  ]
+  ],
+  "priorDirectorySnapshot": {
+    "directoryHtmlSha256": "3865d2cb0c2d5a9e5bb24be0195dce7443fd73d2d466d188ef79b4e6004b0d21",
+    "directoryJsSha256": "520cc6adaafec12e8182ec6e56ebb260ee2629074f9c1334e136ab246bdcd84d",
+    "directoryReadmeSha256": "833ca39c58c135d49a928b41e1095b2176dd565b405eab6f517c4c2403ab2d16",
+    "approvedTestSha256": "065e7423de47bdfcc8f367893d89c17261f397ce5882303bf87d6bd7fc9e81ac",
+    "galleryCssSha256": "fd5b7cd9cddacba9cf753f696a5f981f7525f4f0f7afd769cd52982ba3100f66",
+    "libraries": 41,
+    "controls": 1094,
+    "originalLibraries": 10,
+    "originalControls": 265,
+    "trendingLibraries": 31,
+    "trendingControls": 829,
+    "snapshotDate": "2026-12-25",
+    "actualPublishedDirectoryHead": "0a83486f3a03f97e178ced2d472e502afa605099",
+    "directoryDeploymentPending": true,
+    "deployedHead": "07f7ec322542ee6550e4216f51dc09017fab2489",
+    "pagesRun": 51758604197
+  },
+  "snapshotTimeUtc": "2026-12-25T10:40:14Z"
 }
