@@ -1,0 +1,482 @@
+{
+  "version": "0.1.0",
+  "reviewedSourceCommit": "49a8bbe9f247db0bb757c57623a6bb5916febadb",
+  "controls": [
+    {
+      "slug": "shelf-index",
+      "name": "Shelf Index",
+      "description": "Search fictional book titles and authors, filter genres, sort actual page counts and toggle favorites. No real library records.",
+      "files": [
+        {
+          "path": "shelf-index/shelf-index.js",
+          "sha256": "5820e1ccd8c23891c77e681c83a25cfb50764edd5d8d6eca7f438644ee402a6b"
+        },
+        {
+          "path": "shelf-index/shelf-index.css",
+          "sha256": "a6d8f8d6f54763ada26dd2172a852d21201b5a20c488baa48a4a4274a9bd92bd"
+        },
+        {
+          "path": "shelf-index/types/component.d.ts",
+          "sha256": "c923590d2b721150c9c3c82c3270ac09c1790762c0c6864c4a75423d8cb53aa1"
+        }
+      ]
+    },
+    {
+      "slug": "page-marker",
+      "name": "Ribbon Mark",
+      "description": "Track bounded page count and real progress, save and restore a local session mark and export JSON.",
+      "files": [
+        {
+          "path": "page-marker/page-marker.js",
+          "sha256": "f23b79ebdd9e16af449455a3a741ec4e97146b14e0dc2018b14aa50d7195bb24"
+        },
+        {
+          "path": "page-marker/page-marker.css",
+          "sha256": "a08c8cddd75662534f1c4a91ea2a3192a50e0ea0df5af082cd9f04cc384d869a"
+        },
+        {
+          "path": "page-marker/types/component.d.ts",
+          "sha256": "831ce0a58c8c7e875da59ecbab1c969039dc59b193df906d3543dd1e4574395d"
+        }
+      ]
+    },
+    {
+      "slug": "loan-desk",
+      "name": "Loan Slip",
+      "description": "Fictional local checkout, actual UTC calendar day addition, return, undo and JSON export. No real library transaction.",
+      "files": [
+        {
+          "path": "loan-desk/loan-desk.js",
+          "sha256": "9188ed01c9fc690d1c9ca7388b67bc8b8e2d63f6cca9dbee36915ea70b3864d4"
+        },
+        {
+          "path": "loan-desk/loan-desk.css",
+          "sha256": "47070150ece30146fbe40e3dd470b44501ec40aa9db16807fe4f7062d05cf7db"
+        },
+        {
+          "path": "loan-desk/types/component.d.ts",
+          "sha256": "aea5ef0756040e4f5260ebdaff4be6ac7c6bedda0d21383f3b4b2b10e7fbfed4"
+        }
+      ]
+    },
+    {
+      "slug": "reading-desk",
+      "name": "Reading Lamp",
+      "description": "Adjust real typography, line spacing, text width, and paper contrast on an original passage; CSS export matches the actual settings.",
+      "files": [
+        {
+          "path": "reading-desk/reading-desk.js",
+          "sha256": "91d376c655a214c5f058fb5663ed18e022c6e87804bd2b5d4214cbd5872d3a2a"
+        },
+        {
+          "path": "reading-desk/reading-desk.css",
+          "sha256": "5ee5c865bdfd58535dff909ddffe9c7c83d4c6649c6cd022bf7e00aa828130ac"
+        },
+        {
+          "path": "reading-desk/types/component.d.ts",
+          "sha256": "68dcf389227ef38d2bc837f3eca90fcf329aa1f57c0c69d67aaf08c8dbcada5f"
+        }
+      ]
+    },
+    {
+      "slug": "bookplate",
+      "name": "Bookplate Press",
+      "description": "Personalize an original decorative bookplate with name, emblem, ink and border. Export self-contained SVG, no real credential.",
+      "files": [
+        {
+          "path": "bookplate/bookplate.js",
+          "sha256": "5eaa342b4e7ad56540a94b2f1ff8852745c18de5da19fb2aaf114f9128b625f8"
+        },
+        {
+          "path": "bookplate/bookplate.css",
+          "sha256": "93991389823b4bf2f721aa54438766257f18cd5733c7a9b5a64aa744c5fd884c"
+        },
+        {
+          "path": "bookplate/types/component.d.ts",
+          "sha256": "cea19474930c3d903ea66a953b4196b0ecd9cdf3c9e2a4b3ac22f8507c86376d"
+        }
+      ]
+    },
+    {
+      "slug": "reading-notes",
+      "name": "Margin Notes",
+      "description": "Create, edit and search local notes, remove and undo, export actual UTF8 personal reflections. Original fictional examples; data in memory.",
+      "files": [
+        {
+          "path": "reading-notes/reading-notes.js",
+          "sha256": "6dbdaf5552f5a885ea073dd6f3d9bdd06513fc776036f68bca4f92488289fa1f"
+        },
+        {
+          "path": "reading-notes/reading-notes.css",
+          "sha256": "5ac6f24b73373a207d3a9b070af23a179bd15e5fbfbeec72d5bbb09cc0eae63d"
+        },
+        {
+          "path": "reading-notes/types/component.d.ts",
+          "sha256": "fc749e985677e810dc43e77b39ab7f2fa41bb002db59079b58cf9515051eb775"
+        }
+      ]
+    },
+    {
+      "slug": "jacket-margin-proof",
+      "name": "Jacket Margin Proof",
+      "description": "Calculate usable cover rectangle after symmetric paper trim.",
+      "files": [
+        {
+          "path": "jacket-margin-proof/jacket-margin-proof.js",
+          "sha256": "80eb208a3d70af4e57ab4b0ffd2b38912a8515c7eea684f616251b832731e3cf"
+        },
+        {
+          "path": "jacket-margin-proof/jacket-margin-proof.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "jacket-margin-proof/types/component.d.ts",
+          "sha256": "a8e7fd7686aae8f22acc03d09887ed9cc841a5d3a997d744a846028ad4d51e54"
+        }
+      ]
+    },
+    {
+      "slug": "signature-sheet-count",
+      "name": "Signature Sheet Count",
+      "description": "Calculate whole toy booklet signatures and blank paper slots.",
+      "files": [
+        {
+          "path": "signature-sheet-count/signature-sheet-count.js",
+          "sha256": "080350c4c64c586edba06ccfb783173b5eec6c8f72f70ddad41859d4eefc774a"
+        },
+        {
+          "path": "signature-sheet-count/signature-sheet-count.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "signature-sheet-count/types/component.d.ts",
+          "sha256": "9cfa1d72c1b2ef763f1c5ba45a8e28f1294ba1f1497ab54598586ecce535fd64"
+        }
+      ]
+    },
+    {
+      "slug": "paper-swatch-index",
+      "name": "Paper Swatch Index",
+      "description": "Filter fixed sample paper swatch labels by shade and literal title.",
+      "files": [
+        {
+          "path": "paper-swatch-index/paper-swatch-index.js",
+          "sha256": "1c17964bf49823de9876c82efb70000f34c038fc0462f0b6328b9b38da0979c8"
+        },
+        {
+          "path": "paper-swatch-index/paper-swatch-index.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "paper-swatch-index/types/component.d.ts",
+          "sha256": "9ce4ab7a77e65c22f0216d478b65449ffa5425ba503e898dd870a2c8eccae9f7"
+        }
+      ]
+    },
+    {
+      "slug": "archive-stamp-pages",
+      "name": "Archive Stamp Pages",
+      "description": "Decorate eight local paper pages with named motif and undo.",
+      "files": [
+        {
+          "path": "archive-stamp-pages/archive-stamp-pages.js",
+          "sha256": "e2da941c7339008329416ca7f83da8b3783cfb78b96f85c4dc4118fa58fe8b54"
+        },
+        {
+          "path": "archive-stamp-pages/archive-stamp-pages.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "archive-stamp-pages/types/component.d.ts",
+          "sha256": "48b9f82e280c49c1b91b30ac5effe826d36178cbff4558699cdce03d435d0070"
+        }
+      ]
+    },
+    {
+      "slug": "archive-label-ordinal",
+      "name": "Archive Label Ordinal",
+      "description": "Sort a static set of fictional paper labels alphabetically or by ordinal.",
+      "files": [
+        {
+          "path": "archive-label-ordinal/archive-label-ordinal.js",
+          "sha256": "18cb261d70ee6e27e3570fc8b3df504d4a2a85225f70039b05c7832462aadab3"
+        },
+        {
+          "path": "archive-label-ordinal/archive-label-ordinal.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "archive-label-ordinal/types/component.d.ts",
+          "sha256": "455013cbdb4234ffee8a4b299973bd3c283b72ad0a27ba43c981df70bb4ff0d8"
+        }
+      ]
+    },
+    {
+      "slug": "catalog-card-grid",
+      "name": "Catalog Card Grid",
+      "description": "Arrange fictional catalog card proof in rectangular grid.",
+      "files": [
+        {
+          "path": "catalog-card-grid/catalog-card-grid.js",
+          "sha256": "d753ce141af9a61094d022457e3f1064a5c4d4260adf61dc3c6e623df787abf0"
+        },
+        {
+          "path": "catalog-card-grid/catalog-card-grid.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "catalog-card-grid/types/component.d.ts",
+          "sha256": "e07fa2aad003fe8b8efcc3b048399e41070a8ffd13cf1c29175bb6af6ffd198d"
+        }
+      ]
+    },
+    {
+      "slug": "binding-ribbon-allocation",
+      "name": "Binding Ribbon Allocation",
+      "description": "Allocate decorative paper ribbon length between two motifs and remainder.",
+      "files": [
+        {
+          "path": "binding-ribbon-allocation/binding-ribbon-allocation.js",
+          "sha256": "675a22b28feb2855c3c590de9c9dbba0277e82e3116de3c3279f5b2d6a2fde33"
+        },
+        {
+          "path": "binding-ribbon-allocation/binding-ribbon-allocation.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "binding-ribbon-allocation/types/component.d.ts",
+          "sha256": "a151d41d3701a2c9d7a5b1f9e9999fb50d46d2037427f3eafccaff064d0a5adc"
+        }
+      ]
+    },
+    {
+      "slug": "spine-ink-sample",
+      "name": "Spine Ink Sample",
+      "description": "Interpolate three-channel digital spine color between two fixed swatches.",
+      "files": [
+        {
+          "path": "spine-ink-sample/spine-ink-sample.js",
+          "sha256": "505085e530eba86d3e83612b4ca328b643e8f5deaefc541a98f4b803316a498c"
+        },
+        {
+          "path": "spine-ink-sample/spine-ink-sample.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "spine-ink-sample/types/component.d.ts",
+          "sha256": "40a8bb45756279bec7e2dbb47ee113f7212cf9d754bf40287fd166659a241353"
+        }
+      ]
+    },
+    {
+      "slug": "pagination-proof",
+      "name": "Pagination Proof",
+      "description": "Display correct start and end page range for a selected mock print section.",
+      "files": [
+        {
+          "path": "pagination-proof/pagination-proof.js",
+          "sha256": "0afb10df56768b9d0c2b2c755d5707b16a1fc01c4747b262a3c118c0d038be61"
+        },
+        {
+          "path": "pagination-proof/pagination-proof.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "pagination-proof/types/component.d.ts",
+          "sha256": "06280eb453aebbaa8f2e6766b79292161edcd095ea30ce8fdd5692808bdf9e9c"
+        }
+      ]
+    },
+    {
+      "slug": "chapter-caption-sequence",
+      "name": "Chapter Caption Sequence",
+      "description": "Reorder three original paper-work captions and check sample sequence.",
+      "files": [
+        {
+          "path": "chapter-caption-sequence/chapter-caption-sequence.js",
+          "sha256": "48032a775578fd2d893ff74fd2925a7d67b465efd06967195db28da6a7d143fe"
+        },
+        {
+          "path": "chapter-caption-sequence/chapter-caption-sequence.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "chapter-caption-sequence/types/component.d.ts",
+          "sha256": "2cfdecffd88856b1b9477d75ec2af3a4533cd35bf3b4306b67a37ea52d1c0c36"
+        }
+      ]
+    },
+    {
+      "slug": "emblem-motif-pairs",
+      "name": "Emblem Motif Pairs",
+      "description": "Match three pairs of abstract paper motif cards.",
+      "files": [
+        {
+          "path": "emblem-motif-pairs/emblem-motif-pairs.js",
+          "sha256": "1cce48c9cf4061c68419ba358d9098429a635aa25eba4db8db7b581c199e3b52"
+        },
+        {
+          "path": "emblem-motif-pairs/emblem-motif-pairs.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "emblem-motif-pairs/types/component.d.ts",
+          "sha256": "427ee10a483f013c85eeed33e379aaacb267e2ed19965fe6c493ea1ff2c585c4"
+        }
+      ]
+    },
+    {
+      "slug": "journal-label-checklist",
+      "name": "Journal Label Checklist",
+      "description": "Mark fixed fictional journal design checklist and clear flags.",
+      "files": [
+        {
+          "path": "journal-label-checklist/journal-label-checklist.js",
+          "sha256": "542ac8488ce519216a5be0b480e46a043924a6ad27db94f53bfabbc0109e9061"
+        },
+        {
+          "path": "journal-label-checklist/journal-label-checklist.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "journal-label-checklist/types/component.d.ts",
+          "sha256": "99e9cac3f5897058244cca0040eb733c54a9b5e163d64929331dfb070693b25d"
+        }
+      ]
+    },
+    {
+      "slug": "repair-paper-stock",
+      "name": "Repair Paper Stock",
+      "description": "Compare fictional sheet storage count and spare capacity.",
+      "files": [
+        {
+          "path": "repair-paper-stock/repair-paper-stock.js",
+          "sha256": "1422fc8df7fa2965ab9304513d172e0e14988f196922cdb07e150bbe9bea4c01"
+        },
+        {
+          "path": "repair-paper-stock/repair-paper-stock.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "repair-paper-stock/types/component.d.ts",
+          "sha256": "5f79cac8b8d4007bef60f70fb2cc6953202e948854142a4f780cdfe42a3408f4"
+        }
+      ]
+    },
+    {
+      "slug": "folio-digit-total",
+      "name": "Folio Digit Total",
+      "description": "Compute a toy sum of four decorative sample digits.",
+      "files": [
+        {
+          "path": "folio-digit-total/folio-digit-total.js",
+          "sha256": "ba806a849a298045bc63bc393796a548fb4f859106d6270058c2910383961e4e"
+        },
+        {
+          "path": "folio-digit-total/folio-digit-total.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "folio-digit-total/types/component.d.ts",
+          "sha256": "ab877cf8f1ad25657fb5a7f9a793b976e6dec561cfd2519f7458ed70574b2063"
+        }
+      ]
+    },
+    {
+      "slug": "archive-strip-remainder",
+      "name": "Archive Strip Remainder",
+      "description": "Count whole narrow strips from a sample paper sheet and remainder.",
+      "files": [
+        {
+          "path": "archive-strip-remainder/archive-strip-remainder.js",
+          "sha256": "886d3108ee6737a2fc5308c29a6ab8e9e5ef65f42e9a1941265029cb614300dc"
+        },
+        {
+          "path": "archive-strip-remainder/archive-strip-remainder.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "archive-strip-remainder/types/component.d.ts",
+          "sha256": "24a74f48f899ef6fb2a5638a93df9367cf459007c9d6472360eb97a255cebc13"
+        }
+      ]
+    },
+    {
+      "slug": "archive-caption-notes",
+      "name": "Archive Caption Notes",
+      "description": "Add, remove and restore purely fictional decorative paper captions.",
+      "files": [
+        {
+          "path": "archive-caption-notes/archive-caption-notes.js",
+          "sha256": "6f070bc3737bb056c082bd8eb4805205d992820bdcef8e675561758b0e0daa81"
+        },
+        {
+          "path": "archive-caption-notes/archive-caption-notes.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "archive-caption-notes/types/component.d.ts",
+          "sha256": "7edcbddfb2310071c6bfc9b972ca689ad2a57164d374a594c7d1c31418af4f77"
+        }
+      ]
+    },
+    {
+      "slug": "exhibit-emblem-conflict",
+      "name": "Exhibit Emblem Conflict",
+      "description": "Compare two exhibit paper emblem choices and mark duplicate conflict.",
+      "files": [
+        {
+          "path": "exhibit-emblem-conflict/exhibit-emblem-conflict.js",
+          "sha256": "5a5337dcd0bbbe1b7d6874324e1897ace4690340c624b647e7cc49419421c0ca"
+        },
+        {
+          "path": "exhibit-emblem-conflict/exhibit-emblem-conflict.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "exhibit-emblem-conflict/types/component.d.ts",
+          "sha256": "9b22cac53c17d0a36a1c6e8cd609670d18218de15a7e6a1ac81ac4e4d05108e9"
+        }
+      ]
+    },
+    {
+      "slug": "paper-ribbon-comparison",
+      "name": "Paper Ribbon Comparison",
+      "description": "Compare two decorative paper ribbon lengths and signed difference.",
+      "files": [
+        {
+          "path": "paper-ribbon-comparison/paper-ribbon-comparison.js",
+          "sha256": "d8460327e1ec468926e5f5b10e8961df7887eab78a463fc6fc4bb290ca2aacd6"
+        },
+        {
+          "path": "paper-ribbon-comparison/paper-ribbon-comparison.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "paper-ribbon-comparison/types/component.d.ts",
+          "sha256": "1d1b1f75f61d74e8b89a258264f2ff7d592c7abdd2da0fb0b4aeb7bb0b48f174"
+        }
+      ]
+    },
+    {
+      "slug": "archive-label-plate-fit",
+      "name": "Archive Label Plate Fit",
+      "description": "Check whether sample paper label fits a plate with optional rotation.",
+      "files": [
+        {
+          "path": "archive-label-plate-fit/archive-label-plate-fit.js",
+          "sha256": "d3e61f682c00812a540ba2dab4d4135a9a74e6021d343c8cbbb69028ca7860a5"
+        },
+        {
+          "path": "archive-label-plate-fit/archive-label-plate-fit.css",
+          "sha256": "de61c8820e77af1b4e3f08969b88c5e3028950ae973b1569dfce4f24969131dc"
+        },
+        {
+          "path": "archive-label-plate-fit/types/component.d.ts",
+          "sha256": "d6fd528163f134127eed5174bcf5364d5c3777fd918362099db3a0c3ecd0d0f2"
+        }
+      ]
+    }
+  ],
+  "held": {}
+}
