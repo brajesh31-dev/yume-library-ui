@@ -12,6 +12,10 @@ Choose Blue and search River, one matching swatch. Unknown query gives zero.
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Query matching is case-insensitive against the swatch name only and does not trim whitespace; the exact shade filter is independent. An unknown query or extra literal whitespace can result in zero matching entries.
+
 ### Input targets
 
 - `#query` — input search; declared attributes {"type": "search"}
