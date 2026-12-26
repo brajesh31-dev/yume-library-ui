@@ -11,7 +11,7 @@ The fictional walnut paper desk uses cream paper, indigo ink, burgundy and brass
 
 ### Local model and visual caveat
 
-Decorative owner label assigned as text; predefined motif toggles and ink/border settings derive artwork. Existing runtime unchanged, no new SVG remote sources.
+Decorative owner label assigned as text; predefined motif selection and ink/border settings derive artwork. Existing runtime unchanged, no new SVG remote sources.
 
 Native labels and exact text output, decorative vector shape not sole representation.
 
