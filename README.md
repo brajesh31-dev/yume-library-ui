@@ -4,7 +4,7 @@
 
 **Edition 1: 25 independently functioning source controls · 26 original generated manga illustrations · static local software with no runtime dependencies**
 
-**Edition 1 contains 25 controls toward the planned final 97-control library. The independently verified collection snapshot as of 13:05:29 UTC on 25 December 2026 covers 41 public galleries with 1,129 interactive controls; the directory refresh is published only after its gated Pages verification passes.**
+**Maintained source edition: 25 existing controls (six original reading models and nineteen existing paper/record/puzzle models). Current maintenance preserves this scope, rather than expanding the collection. The frozen historical directory snapshot at 13:05:29 UTC on 25 December 2026 contains 41 public galleries with 1,157 interactive controls; the preceding 10:40:14 UTC snapshot contains 1,129. These dated directory totals are not current collection-wide counts or proof of the current Pages deployment.**
 
 [Live gallery](https://brajesh31-dev.github.io/yume-library-ui/) · [Source repository](https://github.com/brajesh31-dev/yume-library-ui)
 
@@ -28,7 +28,7 @@ This independent fictional library manga collection uses original generated illu
 
 Begin with **Shelf Index**, one of the six original fictional local models. Search for aria moss to see two of six invented titles, then reset filters. In Jacket Margin Proof, choose width100 mm, height80 mm and trim10 mm to see 4800 square millimeters. In Pagination Proof, select a group beyond the fictional total and observe explicit empty-state feedback.
 
-The catalog groups independent interactions across the original six reading models and nineteen new paper/record/puzzle models. The gallery supports native search text, counts and a same-origin embedded preview. Select a card's Try chapter action to load its real standalone page, or open the standalone link in a separate browser. Every page can be used independently. No cross-component record store or account is required.
+The catalog groups independent interactions across the original six reading models and nineteen existing paper/record/puzzle models. The gallery supports native search text, counts and a same-origin embedded preview. Select a card's Try chapter action to load its real standalone page, or open the standalone link in a separate browser. Every page can be used independently. No cross-component record store or account is required.
 
 Original illustrations frame the live model but never act as input validation. The source is intended for learning local state, native form behavior, selection, arithmetic, constraint handling, SVG geometry, and explicit local export. Numerical examples are fictional model units or decorative arithmetic, not actual travel, nutrition, safety, engineering or financial instructions.
 
@@ -44,24 +44,25 @@ python3 -m http.server 8080 --bind 127.0.0.1
 
 Open http://127.0.0.1:8080/ and select a chapter. Standalone component HTML can also be opened from disk. Fixture-backed examples need same-origin HTTP to load the local scenario JSON. Press Run sample when Ready appears; it applies native events into the actual component iframe and checks the specified live model. Reload panel before repeating. Each independent component provides a local operating guide, state contract, keyboard review, integration directions, design token inventory, QA check, API selector documentation and troubleshooting case.
 
-Illustrated source packages are private npm manifests to avoid accidental registry publication. Package operations were not performed for this local candidate. A future authorized offline pack/install check can use:
+All 26 illustrated source manifests (root plus 25 components) are private to avoid accidental registry publication. The following commands are for local source archives, which retain artwork and are not code-only distribution files. Use an isolated temporary installation directory; offline archive installation does not contact a public registry. For example:
 
 ```sh
-npm pack . --offline --ignore-scripts --pack-destination .
-npm install --offline ./brajesh31-dev-yume-library-ui-0.1.0.tgz --ignore-scripts
+npm pack . --offline --ignore-scripts --pack-destination /tmp
+# In a separate local test directory, install the exact generated archive:
+npm install --offline --ignore-scripts /tmp/brajesh31-dev-yume-library-ui-0.1.0.tgz
 ```
 
-For future original-software distribution, a separately reviewed staging candidate would substitute neutral SVG decoration for fan WebP, retains underlying IP exclusions, and must validate exact archives offline before publication. Once an authorized maintainer actually publishes the corresponding code-only version to GitHub Packages and you authenticate for that registry:
+For original-software distribution, a separate reviewed staging allowlist includes exact eligible original chapter JavaScript, CSS and TypeScript declaration files, with package metadata and software notices; it excludes chapter and gallery HTML, all artwork/media and generated decorative replacements. Retain original-software attribution and license boundaries and verify exact archive bytes independently. The code-only archive is software for an authorized consumer-provided markup integration, not the illustrated standalone gallery. The planned coordinates keep the existing source names and version 0.1.0 where eligible; this does not establish that the name/version has been published or that a full-source archive is eligible. Consult the distribution inventory in the forthcoming `docs/DISTRIBUTION.md`, together with [Installation](docs/INSTALLATION.md) and [Release](docs/RELEASE.md). Once an authorized maintainer actually publishes an eligible corresponding code-only version to GitHub Packages and you authenticate for that registry:
 
 ```sh
 npm install @brajesh31-dev/yume-library-ui@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-This is a conditional command, not a claim of publication. Each component below has an independent package name and exact local install directions in its guide. No public npm registry publication is instructed.
+This is a conditional command, not a claim of publication. The 25 catalog commands below are likewise source-manifest coordinates, conditional on actual eligible archive publication, package visibility and authentication. Check the authoritative release inventory for the exact artifact and current registry availability before installing; absence of a published version is not an installation failure in the source. Never publish the private illustrated source or any archive to npmjs.org. A local archive can be installed without registry access. Each chapter has its own local source install directions in its guide.
 
 ## Component catalog
 
-Each entry below links the illustration, actual standalone implementation, source-specific state/accessibility guide and executable example. Expected fixture outcomes come from the actual source and existing browser assertions; static checks alone do not establish browser passing status.
+Each entry below links the illustration, actual standalone implementation, source-specific state/accessibility guide and executable example. Expected fixture outcomes come from the actual source and existing browser assertions; static checks alone do not establish browser passing status. All package coordinates are conditional, as explained in the installation section; the illustrated demonstration remains a separate source edition.
 
 ### Fictional catalog
 
@@ -365,7 +366,7 @@ node tools/verify-fixture-inputs.cjs
 node tools/verify-directory-snapshot.cjs
 ```
 
-The original browser suite still tests the original six and gallery at 930, 390 and 320 CSS pixels. The old gallery contains three chapter-card count expectations now corrected from six to 25 under explicit approval, preserving all original functional, accessibility and security checks. The existing official Pages CI gates deployment on all old six and gallery tests plus all 19 new native interaction and example tests. Deployment remains unverified until CI and live bytes are observed. The independent example suite is defined to check each real iframe at all three widths once the runtime is available, including reduced motion. Static contracts exercise file integrity, not actual browser behavior. Package installations remain untested here. A future neutral code-only stage and the current built Pages artifact need their own actual browser checks. If the locked browser cannot install or start, record this as a blocker; do not assume static assertions prove behavior or report browser tests as passed.
+The existing browser suite tests the original six and gallery at 930, 390 and 320 CSS pixels. The earlier edition corrected three gallery chapter-card count expectations from six to 25 under explicit approval, preserving original functional, accessibility and security checks. Pages verification includes the original six and gallery tests, 19 additional native interaction tests, all 25 example fixtures, source archives and assembled artifact checks. The read-only maintenance audit of the 49a8bbe baseline confirmed all 25 standalone contracts, 26 distinct illustrated assets, 274 Markdown documents and 1,106 local links/anchors, 26 private zero-runtime-dependency manifests and the frozen directory contract. Those exact baseline checks are not a new deployed or code-only distribution result. Current browser, archive, advisory, deployment and distribution evidence must be recorded separately. The independent example suite checks actual iframes at three widths including reduced motion; if the locked browser cannot install or start, record this as a blocker rather than infer browser correctness from static tests.
 
 ## Accessibility and design
 
@@ -373,11 +374,11 @@ Use native labels and visible focus rings. Textual status, counts, validation an
 
 ## Security and release boundaries
 
-All production components are dependency-free and local. They do not send data externally, make payments, open real locks, create real reading records or perform actual event booking. Some provide explicit offline JSON or decorative SVG downloads. Never enter private data. Preserve the software-only license and neutral archive boundary.
+All production components are dependency-free and local. They do not send data externally, make payments, open real locks, create real reading records or perform actual event booking. Some provide explicit offline JSON or decorative SVG downloads. Never enter private data. Preserve the software-only license and code-only archive boundary.
 
-The new development-only browser runtime is integrity-locked; current advisory checks and actual browser QA are still required. The original Pages workflow is strengthened to gate publication on both original and new responsive suites. The original six component tests are byte-identical. Only the independently verified inventory expectations in the original gallery test were corrected under explicit approval. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. The repository preference for a maintained main history is not a reason to weaken protections. A future reviewed current advisory check complements, not replaces, real security remediation. No advisory audit was executed in this source-only candidate.
+The development-only browser runtime is integrity-locked; current advisory checks and actual browser QA are separate evidence. The existing Pages workflow gates publication on both original and additional responsive suites. The original six component tests are preserved; the earlier edition corrected independently verified inventory expectations in the original gallery under explicit approval. Retain automated security alerts, legitimate security update proposals and private vulnerability reporting wherever available. A maintained main history is not a reason to weaken protections. A current advisory check complements, not replaces, actual remediation. The documentation/source-contract audit alone does not establish a clean current advisory result.
 
-The existing Pages workflow retains the original browser and clean archive gates and adds new native source/browser checks at all three widths, followed by built artifact interaction checks. The independent source-only workflow is read-only. No new registry workflow is enabled. Actual CI and live verification are required before this edition is described as deployed. No local browser, package or registry work was performed for this edition. Future release and GitHub Packages workflows require explicit manual confirmation and separate authorized publication; none are activated here. No package release is implied by local verification; visibility and billing are separate account-level facts. Package distribution must not include illustrated raster art. No real library affiliation, real reading records or protected third-party material is included.
+The Pages workflow retains browser and clean illustrated-source archive gates, followed by assembled artifact interaction checks. The independent source-check workflow is read-only. A current successful exact CI run and observed public routes are required for any current deployment claim; the frozen collection directory history below remains unchanged. GitHub Releases and GitHub Packages are separate operations requiring reviewed code-only allowlists, integrity and clean installation gates, eligible original software and actual authorized publication. The intended registry is GitHub Packages only; public npm submission is excluded. No release or registry availability is implied by local source checks, and GitHub-generated source archives may include existing illustrated material. Only explicitly verified code-only artifacts can be described as excluding it. Visibility, access and billing are separate account-level facts. No real library affiliation or real reading records are involved.
 
 ## Developer documentation
 
@@ -387,6 +388,10 @@ The existing Pages workflow retains the original browser and clean archive gates
 - [Privacy](docs/PRIVACY.md) · [Threat model](docs/THREAT_MODEL.md) · [Security](SECURITY.md) · [Dependency policy](docs/DEPENDENCIES.md)
 - [Release](docs/RELEASE.md) · [Maintenance](docs/MAINTAINERS.md) · [Contribution](CONTRIBUTING.md) · [Support](SUPPORT.md) · [Conduct](CODE_OF_CONDUCT.md) · [Changelog](CHANGELOG.md) · [Notice](NOTICE.md)
 
+
+## Original code-only package previews
+
+The [code-only distribution guide](docs/DISTRIBUTION.md) records all 25 exact individual install coordinates, umbrella entry points, retained selector contracts, package verification and explicit npm deferral. The original illustrated gallery and frozen historical directory are separate; no art is bundled, and public availability is claimed only after verification.
 
 ## Collection directory
 
