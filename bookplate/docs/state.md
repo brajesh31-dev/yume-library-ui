@@ -2,7 +2,7 @@
 
 The original component owns a private browser closure. Its public boundary is the real DOM, not an exported JavaScript constructor.
 
-Decorative owner label assigned as text; predefined motif toggles and ink/border settings derive artwork. Existing runtime unchanged, no new SVG remote sources.
+Decorative owner label assigned as text; predefined motif selection and ink/border settings derive artwork. Existing runtime unchanged, no new SVG remote sources.
 
 ### Observable baseline and scenario
 
@@ -11,6 +11,10 @@ The [initial fixture](../tests/fixtures/initial-state.json) captures actual decl
 Set fictional label Moon paper; owner text becomes Moon paper. Try only imaginary text.
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
+
+### Source-specific edge behavior
+
+The motif is a native select, not multiple toggles. The runtime maps known moon/book choices explicitly to local SVG symbol references and defaults to the leaf symbol; it never treats a select value as a remote URL. Download serializes the current decorative SVG including its local symbols, not the separate gallery illustration. The owner field is fictional and should not be used for real ownership claims.
 
 ### Input targets
 
