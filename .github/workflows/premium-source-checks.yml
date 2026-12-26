@@ -26,3 +26,8 @@ jobs:
           node tools/verify-fixture-inputs.cjs
           node tools/verify-directory-snapshot.cjs
           node tools/build-pages.cjs _site
+          node tools/add-pages-seo.cjs _site
+      - name: Validate existing 25 selector and fixture declarations
+        run: |
+          npm install --prefix "$RUNNER_TEMP/yume-types" --ignore-scripts --no-audit --no-fund typescript@5.6.3
+          "$RUNNER_TEMP/yume-types/node_modules/.bin/tsc" --noEmit --strict --lib ES2022,DOM --module NodeNext --moduleResolution NodeNext */types/component.d.ts
