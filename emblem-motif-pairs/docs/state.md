@@ -12,6 +12,10 @@ Open Card1 and Card4 to match Leaf; one pair. Reset zero.
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+A mismatched pair remains visible and disabled until another enabled card is selected. That next action hides both mismatched cards and begins a new pair. Matched cards stay revealed and disabled; there is no timeout-based automatic hide.
+
 ### Input targets
 
 - `#reset` — button ; declared attributes {}
