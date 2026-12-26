@@ -12,6 +12,10 @@ Enter aria moss into search, observe two of six fictional titles. Reset filters 
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Reset filters clears query, genre, sort and the favorites-only checkbox, but it does not remove favorite flags. Favorite button state persists for the current document session. The button label remains available when list rows are rebuilt; a host should not assume a previously stored button node still represents the current list.
+
 ### Input targets
 
 - `#search` — input search; declared attributes {"type": "search", "placeholder": "Moon, Aria…"}
