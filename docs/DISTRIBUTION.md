@@ -82,3 +82,7 @@ The owner deferred public npm staged submission. Archive preparation does not up
 ## Source rights and local privacy
 
 Original software and existing declarations retain their MIT notice. Fan-inspired artwork, underlying properties, example/gallery markup and third-party tools/media are not redistributed or relicensed through these code-only packages. Local fictional loan dates, notebook text and other state may be personal if a user enters real data; use synthetic values in examples, review local downloads before sharing. The library and paper controls are fictional digital models, not actual service transactions, reading records, official publications or production-print guarantees. [NOTICE](../NOTICE.md) · [SECURITY](../SECURITY.md) · [privacy](PRIVACY.md) · [installation](INSTALLATION.md) · [testing](TESTING.md) · [release process](RELEASE.md). Hashes verify bytes, not third-party rights.
+
+## Verified v0.1.0 distribution evidence
+
+The pinned source commit `c0ceebc079ef2464568027b50ff099c927b07a4d` passed premium source/type, gallery/Pages, installed-package browser and default CodeQL checks. All 26 public GitHub Packages and 26 named preview releases were verified, with 78 attachments matching size and SHA-256. The [scope-specific inventory](STAGING-INVENTORY.md) records all 78 offline-installed code-only archives, including 52 public npm archives prepared but not submitted. Existing artwork and gallery markup remain outside the package payload. Direct CDN verification remains deferred.
