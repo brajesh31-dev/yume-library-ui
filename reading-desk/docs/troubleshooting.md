@@ -6,6 +6,6 @@ The expected independent fixture result is 24 px; inspect `#size-out` after nati
 
 **Host integration issue:** if standalone works but iframe does not, check local HTTP origin, relative paths and that fixture JSON loads. A value assignment alone does not dispatch an input/change event. Review actual control IDs in [API](../API.md).
 
-**Visual issue:** verify decode of the component WebP or neutral SVG replacement and actual scroll width. Do not remove labels, disabled states or focus outlines just to fit a layout. Native inputs and textual display size, accessible layout requires later browser checks.
+**Visual issue:** for the illustrated source, verify decode of the original component WebP and actual scroll width. For the separate code-only edition, no HTML, WebP or neutral replacement artwork ships; inspect the consumer-provided compatible markup, loaded stylesheet and actual geometry instead. Do not remove labels, disabled states or focus outlines just to fit a layout. Native inputs and textual display size, accessible layout requires later browser checks.
 
 **Local export limit:** Original sample reading display only; no protected text, reading logs or external data. Do not send any personal details or simulate actual service calls. Preserve exact test failure logs and viewport rather than changing assertions simply to get passing output.
