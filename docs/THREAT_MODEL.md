@@ -1,6 +1,6 @@
 # Threat model and scope
 
-Important boundaries are public static source, local data, browser origin, neutral archive and manual publication tokens. Treat input as untrusted and preserve textContent or fixed safe SVG elements, avoid arbitrary HTML/network sinks. No real services, auth or payment. Keep security updates and alerts enabled; assess exact locked dependency advisories and review real repair proposals.
+Important boundaries are public static source, local data, browser origin, explicit code-only archive and manual publication tokens. Original illustrated source manifests remain private; the separate reviewed payload is JS/CSS/TypeScript declarations with software notices, omitting HTML and all art/media. Consumer markup is a separate integration trust boundary. Treat input as untrusted and preserve textContent or fixed safe SVG elements, avoid arbitrary HTML/network sinks. No real services, auth or payment. Keep security updates and alerts enabled; assess exact locked dependency advisories and review real repair proposals.
 
 ## Shelf Index
 
