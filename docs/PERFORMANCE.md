@@ -1,6 +1,6 @@
 # Performance and local verification limits
 
-The runtime uses no external packages or service requests. Assess actual image decode, horizontal overflow and console errors. Compare timings on the same device; no benchmark grade is asserted. Small in-memory states are not production-scale storage. Artwork and neutral placeholder paths must remain correct.
+The runtime uses no external packages or service requests. Assess actual image decode, horizontal overflow and console errors. Compare timings on the same device; no benchmark grade is asserted. Small in-memory states are not production-scale storage. Original illustrated source image paths must remain correct. Separate code-only archives omit all HTML and artwork; assess their script/style behavior with compatible consumer markup instead of claiming image or standalone-page tests for omitted assets.
 
 ## Shelf Index
 
