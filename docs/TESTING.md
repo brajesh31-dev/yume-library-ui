@@ -1,6 +1,19 @@
 # Verification methods and honest evidence
 
-Run static contract, security, document link and offline package checks independently. Install the integrity-locked development browser shell from official Playwright. Source, neutral staged and built examples run real browser actions. If the shell is unavailable, document blocker and keep deployment held until CI verifies. No fabricated pass or weakened test.
+Run static contract, security, document link and offline package checks independently. Install the integrity-locked development browser shell from official Playwright. Source and built examples require actual browser actions; any separate code-only package integration requires testing its exact shipped entrypoints. If the shell is unavailable, document blocker and keep deployment held until CI verifies. No fabricated pass or weakened test.
+
+### Evidence layers for the current edition
+
+The read-only source audit of baseline 49a8bbe verified 25 standalone source/package/fixture contracts, 26 distinct illustrated assets, 274 Markdown documents with 1,106 local links/anchors, 26 private zero-runtime-dependency manifests, and the exact historical directory contract. Those are baseline-specific static gates, not current browser, security-advisory or distribution evidence.
+
+- Source manifest/catalog, fixture and native selector contracts: run the existing source scripts and check counts/actual outputs.
+- Native browser behavior: original six and gallery, nineteen additional controls, 25 iframe examples, at actual desktop/mobile viewport sizes. Capture actual interaction, output and no page errors, not static screenshots alone.
+- Illustrated source archive: [verify-pack](../tools/verify-pack.sh) requires chapter artwork and installs locally in clean temporary directories; it does not establish code-only eligibility.
+- Assembled artifact and current published Pages: verify assembled source interactions, exact hosted run and observed public routes separately. Frozen historical directory source hashes remain intact; current deployment evidence is independent.
+- Code-only artifact: review actual eligible files, exclude existing illustrated media, verify filename/version/checksums/npm integrity, install exact archives cleanly offline and exercise intended packaged entrypoints. Release and registry response/integrity are separate verified operations; do not infer availability from local source coordinates.
+- Security: assess current locked dependency advisory results and existing protections. Document actual command, scope, time and limitations.
+
+Keep the current scope at 25 source controls; no additional controls, audio or public npm submission. See [release](RELEASE.md) and [installation](INSTALLATION.md).
 
 ## Shelf Index
 
