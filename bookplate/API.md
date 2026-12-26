@@ -23,7 +23,7 @@ The script expects its companion HTML. Native selectors, safe text/SVG projectio
 
 ## Model and exact expected fixture
 
-Decorative owner label assigned as text; predefined motif toggles and ink/border settings derive artwork. Existing runtime unchanged, no new SVG remote sources.
+Decorative owner label assigned as text; predefined motif selection and ink/border settings derive artwork. Existing runtime unchanged, no new SVG remote sources.
 
 Set fictional label Moon paper; owner text becomes Moon paper. Try only imaginary text.
 
