@@ -1,6 +1,6 @@
 # Theme and design token overrides
 
-Every component CSS contains actual tokens recorded in design/tokens.json. Override only after preserving focus, disabled boundary, labels and text feedback, and never hide invalid output just for visual appearance. Test actual geometry at desktop/mobile. Neutral geometric placeholder design excludes fan art.
+Every component CSS contains actual tokens recorded in design/tokens.json. Override only after preserving focus, disabled boundary, labels and text feedback, and never hide invalid output just for visual appearance. Test actual geometry at desktop/mobile. The planned code-only archive contains exact JS/CSS/TypeScript declarations and software notices, not HTML or artwork; no neutral geometric placeholders are shipped. Supply compatible authorized markup and, if desired, independently authorized art. Preserve the original illustrated source unchanged.
 
 ## Shelf Index
 
