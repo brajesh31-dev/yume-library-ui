@@ -12,6 +12,10 @@ Set sample size24 and observe 24 px output. Restore page to default18. Do not su
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Download produces CSS selectors .reader-sheet and .reader-text reflecting current theme and typography, not copied sample text or artwork. The theme is represented by a fixed data-theme in the demo; the returned style values remain inside the private render function and are not an exported API.
+
 ### Input targets
 
 - `#size` — input range; declared attributes {"type": "range", "min": "14", "max": "28", "value": "18"}
