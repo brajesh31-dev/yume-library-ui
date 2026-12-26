@@ -12,6 +12,10 @@ Move Choose paper up; check correct. Reset and check yields try again.
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Each Up button performs a single adjacent swap; the first item is disabled. Reordering updates the summary to CHECK ORDER, and only explicit Check evaluates the current permutation. Do not infer success from order-change alone.
+
 ### Input targets
 
 - `#check` — button ; declared attributes {}
