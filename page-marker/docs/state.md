@@ -12,6 +12,10 @@ Set total200 current50; read 25.0% READ; use only imaginary progress.
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Save stores the trimmed title (Untitled if blank), bounded total and current page as one in-memory snapshot. Restore updates all three fields. The existing JSON download uses current displayed state, not necessarily the previously saved marker; saving and downloading are distinct. The total value is normalized to a whole number between 1 and 2,000 on change and current is clamped to the accepted total.
+
 ### Input targets
 
 - `#title` — input ; declared attributes {"maxlength": "60", "value": "Lanterns at Dawn"}
