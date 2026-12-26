@@ -12,6 +12,10 @@ Use imaginary date 2028-02-25 and seven days, create model loan; one of four loa
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+The due date is UTC date addition to the selected fictional checkout date; it handles a leap day as arithmetic only. Rendering reconstructs book options and selects the first available book. Undo restores only the most recently returned loan and is disabled if that title already has a new loan; it does not skip past a blocked history entry. The JSON download contains all current model loans, not returned history or a real service request.
+
 ### Input targets
 
 - `#book` — select ; declared attributes {}
