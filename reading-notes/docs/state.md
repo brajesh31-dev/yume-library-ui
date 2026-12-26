@@ -12,6 +12,10 @@ Search nonexistent fictional sample for zero of two notes; clear to restore both
 
 Preserve accepted state when a rejected input is tried. A visual redraw is a projection of the model, not independent data. Review changes to state and validation together. The browser scenario must compare the output after a meaningful transition.
 
+### Source-specific edge behavior
+
+Search changes only visible note rows and count; Download exports all current saved entries, even those hidden by the search, not just the visible cards. Unsubmitted form drafts and removed notes are excluded. Undo restores only the most recently deleted record, not an earlier edit. Optional page is either null or a whole 0–2,000. Do not enter or export private reading records or protected excerpts.
+
 ### Input targets
 
 - `#book` — input ; declared attributes {"maxlength": "60", "placeholder": "My current book"}
