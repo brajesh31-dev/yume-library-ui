@@ -41,6 +41,8 @@ jobs:
         run: |
           mkdir _site
           node -e 'const fs=require("node:fs");for(const file of require("./package.json").files)fs.cpSync(file,"_site/"+file,{recursive:true})'
+      - name: Add canonical and social metadata to assembled output
+        run: node tools/add-pages-seo.cjs _site
       - name: Verify actual assembled gallery interactions
         run: |
           export PLAYWRIGHT_MODULE="$RUNNER_TEMP/yume-browser/node_modules/playwright"
