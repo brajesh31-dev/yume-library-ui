@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-The current maintained release line is 0.1.x. The default branch is `main`; only fixes assessed and tested against it are supported. Check the release listing for published versions.
+The current maintained **source** line is 0.1.x; the 25 independent controls and the root manifest identify version 0.1.0. The default branch is `main`; fixes must be assessed and tested against it. A manifest version does not establish a public release or registry package. Check the actual release listing and code-only inventory for published, eligible versions and integrity evidence.
 
 ## Report a suspected vulnerability privately
 
