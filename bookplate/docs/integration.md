@@ -19,11 +19,11 @@ Package and registry verification are pending and were deliberately not run in t
 npm install @brajesh31-dev/yume-bookplate@0.1.0 --registry=https://npm.pkg.github.com --ignore-scripts
 ```
 
-The registry command is conditional; this documentation does not claim publication. Keep the independent HTML, CSS, JS and asset directory together. The illustrated package is private to avoid accidental registry publication. Neutral code-only decoration replaces the original illustrated WebP, while the software license exclusion remains.
+The registry command is conditional; this documentation does not claim publication. In this illustrated source checkout, preserve the component HTML, CSS, JavaScript and relative asset directory. Its existing private package manifest includes that artwork and is not an approved public code-only artifact. The proposed code-only distribution must omit original raster artwork, use an independently authorized neutral decoration where the host requires one, and verify the resulting paths and exact archive before publication. Do not attempt public npm publication. The existing runtime is a classic DOM script, not an importable framework module; the included selector types document the DOM contract, and this baseline manifest has no automatic main, exports, or types entrypoint.
 
 ### Real interaction integration
 
-Decorative owner label assigned as text; predefined motif toggles and ink/border settings derive artwork. Existing runtime unchanged, no new SVG remote sources.
+Decorative owner label assigned as text; predefined motif selection and ink/border settings derive artwork. Existing runtime unchanged, no new SVG remote sources.
 
 The example is a same-origin iframe loading the actual browser page. It reads local scenario JSON, dispatches native input/change or click events, and compares `#owner` against Moon paper. Reload the panel before repeating, because controls hold local state. Its script is not an exported library function. A cross-origin host cannot inspect the component DOM; copy the folder or use the public standalone link rather than assuming a messaging API.
 
